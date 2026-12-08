@@ -25,7 +25,10 @@
       "source": "https://cms.visitefloripa.com.br/wp-content/uploads/2023/06/Parque-da-Luz-2_VisiteFloripa.jpg",
       "width": 900,
       "height": 405
-    }
+    },
+    "category": "Parque urbano",
+    "duration": "20–40 min",
+    "advice": "Faça o passeio pela manhã se for seguir a pé ao Mercado. Use a entrada no fim da Felipe Schmidt para encontrar a cabeceira insular sem contornar o parque."
   },
   {
     "slug": "forte-de-santana",
@@ -53,7 +56,10 @@
       "source": "https://cms.visitefloripa.com.br/wp-content/uploads/2023/08/Forte-Santana-3-rotated.jpg",
       "width": 900,
       "height": 1602
-    }
+    },
+    "category": "Fortificação histórica",
+    "duration": "20–40 min no exterior",
+    "advice": "Use o passeio à beira-mar para chegar ao forte. Para ver a diferença de altura entre a muralha e a ponte, comece pela orla e deixe a cabeceira para o fim."
   },
   {
     "slug": "mercado-publico",
@@ -81,7 +87,10 @@
       "source": "https://cms.visitefloripa.com.br/wp-content/uploads/2023/05/Mercado-Publico-1_SITE.jpg",
       "width": 900,
       "height": 506
-    }
+    },
+    "category": "Mercado histórico",
+    "duration": "45–90 min",
+    "advice": "Para comprar e almoçar, chegue antes do pico do almoço. Combine com a Casa da Alfândega pela saída para o Largo."
   },
   {
     "slug": "praca-xv-de-novembro",
@@ -109,7 +118,10 @@
       "source": "https://cms.visitefloripa.com.br/wp-content/uploads/2023/06/Praca-Xv-de-Novembro-7_VisiteFloripa.jpg",
       "width": 900,
       "height": 505
-    }
+    },
+    "category": "Praça histórica",
+    "duration": "20–35 min",
+    "advice": "Comece pela figueira e suba pelo lado da Catedral. Reserve mais tempo se quiser visitar um dos museus do entorno."
   },
   {
     "slug": "catedral-de-nossa-senhora-do-desterro",
@@ -137,7 +149,10 @@
       "source": "https://cms.visitefloripa.com.br/wp-content/uploads/2023/05/Catedral_SITE-2.jpeg",
       "width": 900,
       "height": 405
-    }
+    },
+    "category": "Catedral",
+    "duration": "20–40 min",
+    "advice": "Faça a leitura da fachada da Praça XV antes de entrar; programe a visita ao interior entre as celebrações."
   },
   {
     "slug": "casa-da-alfandega",
@@ -165,7 +180,10 @@
       "source": "https://cms.visitefloripa.com.br/wp-content/uploads/2024/05/Casa-da-Alfandega-3.jpeg",
       "width": 720,
       "height": 1600
-    }
+    },
+    "category": "Galeria de artesanato",
+    "duration": "25–45 min",
+    "advice": "Entre pelo Largo antes de parar para comer no Mercado. Deixe tempo para comparar cerâmica, renda e outros trabalhos que estiverem expostos."
   },
   {
     "slug": "capela-menino-deus",
@@ -193,7 +211,10 @@
       "source": "https://cms.visitefloripa.com.br/wp-content/uploads/2024/06/Capela-Menino-Deus-5.png",
       "width": 900,
       "height": 506
-    }
+    },
+    "category": "Capela histórica",
+    "duration": "15–30 min",
+    "advice": "Vá pela Rua Menino Deus e deixe livre a circulação do hospital. Encaixe a visita entre a caminhada pelo Centro e o retorno à Praça XV."
   },
   {
     "slug": "capela-do-divino-espirito-santo",
@@ -221,7 +242,10 @@
       "source": "https://cms.visitefloripa.com.br/wp-content/uploads/2024/06/Capela-do-Divino-Espirito-Santo-3.jpg",
       "width": 900,
       "height": 506
-    }
+    },
+    "category": "Capela histórica",
+    "duration": "15–30 min",
+    "advice": "Reserve tempo primeiro para a praça. Para conhecer o interior, organize a saída em torno do horário da capela indicado abaixo."
   },
   {
     "slug": "casa-da-literatura-poeta-cruz-e-souza",
@@ -249,7 +273,10 @@
       "source": "https://cms.visitefloripa.com.br/wp-content/uploads/2023/07/Casa-da-Literatura-Poeta-Cruz-e-Souza-6-1-scaled.jpeg",
       "width": 900,
       "height": 675
-    }
+    },
+    "category": "Espaço literário",
+    "duration": "30–60 min",
+    "advice": "Escolha a atividade pela agenda se quiser assistir a um encontro. Para uma passagem breve, combine o sobrado com o entorno do Palácio."
   },
   {
     "slug": "igreja-de-nossa-senhora-do-rosario",
@@ -277,7 +304,10 @@
       "source": "https://cms.visitefloripa.com.br/wp-content/uploads/2024/05/Igreja-de-N-S-do-Rosario-1.jpg",
       "width": 900,
       "height": 507
-    }
+    },
+    "category": "Igreja histórica",
+    "duration": "15–30 min",
+    "advice": "Conte com degraus para o acesso principal. Se preferir evitar a subida, observe o conjunto a partir da rua antes de seguir ao teatro."
   },
   {
     "slug": "igreja-sao-francisco",
@@ -305,7 +335,10 @@
       "source": "https://cms.visitefloripa.com.br/wp-content/uploads/2024/05/Igreja-da-Ordem-Terceira-Sao-Francisco-14-scaled.jpg",
       "width": 900,
       "height": 405
-    }
+    },
+    "category": "Igreja histórica",
+    "duration": "15–30 min",
+    "advice": "Inclua a parada entre o Mercado e o calçadão da Felipe Schmidt. Deixe a observação do interior para fora do horário de culto."
   },
   {
     "slug": "igreja-presbiteriana",
@@ -333,7 +366,10 @@
       "source": "https://cms.visitefloripa.com.br/wp-content/uploads/2024/06/Igreja-Presbiteriana-7.jpg",
       "width": 898,
       "height": 898
-    }
+    },
+    "category": "Templo em atividade",
+    "duration": "15–30 min",
+    "advice": "Combine a fachada com a Praça dos Bombeiros. Para uma visita interna, confira a agenda da congregação antes da saída."
   },
   {
     "slug": "museu-da-escola-catarinense",
@@ -361,7 +397,10 @@
       "source": "https://cms.visitefloripa.com.br/wp-content/uploads/2024/05/Museu-da-Escola-Catarinense-7-scaled.jpg",
       "width": 900,
       "height": 405
-    }
+    },
+    "category": "Museu de educação",
+    "duration": "45–75 min",
+    "advice": "Separe a visita em duas partes: o edifício da antiga escola e as exposições. Em um passeio curto, priorize uma delas."
   },
   {
     "slug": "museu-de-florianopolis",
@@ -389,7 +428,10 @@
       "source": "https://cms.visitefloripa.com.br/wp-content/uploads/2023/05/Museu-de-Florianopolis-19_SITE.jpg",
       "width": 900,
       "height": 506
-    }
+    },
+    "category": "Museu da cidade",
+    "duration": "60–90 min",
+    "advice": "Comece pela história do próprio prédio e depois siga pela exposição. Faça a pausa na Praça XV depois da visita."
   },
   {
     "slug": "museu-do-homem-do-sambaqui",
@@ -417,7 +459,10 @@
       "source": "https://cms.visitefloripa.com.br/wp-content/uploads/2024/05/Museu-do-Homem-do-Sambaqui-15-scaled.jpg",
       "width": 900,
       "height": 506
-    }
+    },
+    "category": "Museu arqueológico",
+    "duration": "45–75 min",
+    "advice": "Organize o agendamento antes de montar o passeio. A entrada pelo colégio pede mais tempo do que uma parada de fachada."
   },
   {
     "slug": "museu-historico-de-santa-catarina",
@@ -445,7 +490,10 @@
       "source": "https://cms.visitefloripa.com.br/wp-content/uploads/2023/05/Museu-Historico-de-SC-2.jpeg",
       "width": 900,
       "height": 405
-    }
+    },
+    "category": "Museu em palácio histórico",
+    "duration": "45–75 min",
+    "advice": "Observe primeiro a fachada da Praça XV. Reserve a visita interna para o horário do museu e deixe a Catedral como parada seguinte."
   },
   {
     "slug": "museu-victor-meirelles",
@@ -473,7 +521,10 @@
       "source": "https://cms.visitefloripa.com.br/wp-content/uploads/2023/06/Museu-Victor-Meirelles-6_VisiteFloripa.jpg",
       "width": 900,
       "height": 675
-    }
+    },
+    "category": "Museu de arte",
+    "duration": "35–60 min",
+    "advice": "Leia a programação antes de definir a ordem do passeio. O sobrado cabe entre a Praça XV e o Museu da Escola Catarinense."
   },
   {
     "slug": "teatro-alvaro-de-carvalho-tac",
@@ -501,7 +552,10 @@
       "source": "https://cms.visitefloripa.com.br/wp-content/uploads/2024/05/Teatro-Alvaro-de-Carvalho-2.jpg",
       "width": 900,
       "height": 506
-    }
+    },
+    "category": "Teatro histórico",
+    "duration": "15–25 min no exterior",
+    "advice": "Se for a um espetáculo, reserve o tempo da sessão à parte. Chegue mais cedo para ver a fachada e subir até o Rosário."
   },
   {
     "slug": "praca-dos-bombeiros-getulio-vargas",
@@ -529,7 +583,10 @@
       "source": "https://cms.visitefloripa.com.br/wp-content/uploads/2024/05/Praca-dos-Bombeiros-5.jpg",
       "width": 900,
       "height": 675
-    }
+    },
+    "category": "Praça pública",
+    "duration": "15–30 min",
+    "advice": "Faça a pausa pelo interior do jardim. Termine pelo lado da capela, sem precisar atravessar a praça duas vezes."
   },
   {
     "slug": "praca-celso-ramos",
@@ -557,7 +614,10 @@
       "source": "https://cms.visitefloripa.com.br/wp-content/uploads/2024/05/Praca-Governador-Celso-Ramos-8-2.jpg",
       "width": 898,
       "height": 898
-    }
+    },
+    "category": "Praça pública",
+    "duration": "15–30 min",
+    "advice": "Use a praça como intervalo em uma caminhada pela Beira-Mar Norte. Para continuar na orla, atravesse a avenida no cruzamento sinalizado."
   },
   {
     "slug": "mirante-do-morro-da-cruz",
@@ -585,7 +645,10 @@
       "source": "https://cms.visitefloripa.com.br/wp-content/uploads/2023/06/Mirante-do-Morro-da-Cruz-12_VisiteFloripa.jpg",
       "width": 900,
       "height": 505
-    }
+    },
+    "category": "Mirante urbano",
+    "duration": "20–40 min no alto",
+    "advice": "Reserve a subida e a descida separadamente. Em dia de boa visibilidade, localize primeiro as pontes e depois as duas baías."
   },
   {
     "slug": "parque-de-coqueiros",
@@ -613,7 +676,10 @@
       "source": "https://cms.visitefloripa.com.br/wp-content/uploads/2023/05/Parque-de-Coqueiros-20.jpg",
       "width": 900,
       "height": 405
-    }
+    },
+    "category": "Parque de orla",
+    "duration": "35–60 min",
+    "advice": "Faça o circuito junto à água antes de sair para a Via Gastronômica. Quem quer uma saída curta pode voltar pela entrada da Max de Souza."
   },
   {
     "slug": "praia-de-itaguacu",
@@ -641,7 +707,10 @@
       "source": "https://cms.visitefloripa.com.br/wp-content/uploads/2023/05/Praia-de-Itaguacu-5_SITE.jpg",
       "width": 900,
       "height": 505
-    }
+    },
+    "category": "Praia de baía",
+    "duration": "25–45 min",
+    "advice": "Vá pela Via Gastronômica e deixe a parada à beira da água para depois do almoço. Para fotografar as pedras, use a calçada."
   },
   {
     "slug": "praia-do-bom-abrigo",
@@ -669,7 +738,10 @@
       "source": "https://cms.visitefloripa.com.br/wp-content/uploads/2024/05/Praia-do-Bom-Abrigo-4.jpg",
       "width": 900,
       "height": 505
-    }
+    },
+    "category": "Enseada urbana",
+    "duration": "20–40 min",
+    "advice": "Escolha uma das extremidades para observar a curva da enseada. Se vier de Coqueiros, deixe o transporte de volta planejado para depois da última parada."
   },
   {
     "slug": "praia-das-palmeiras",
@@ -697,7 +769,10 @@
       "source": "https://cms.visitefloripa.com.br/wp-content/uploads/2024/07/Mirante-da-Praia-das-Palmeiras-9-scaled.jpg",
       "width": 900,
       "height": 506
-    }
+    },
+    "category": "Praia e mirante",
+    "duration": "20–35 min",
+    "advice": "Use o mirante como última parada do percurso por Itaguaçu. A vista já vale o passeio para quem prefere ficar no nível da rua."
   },
   {
     "slug": "jardim-botanico-de-florianopolis",
@@ -725,7 +800,10 @@
       "source": "https://cms.visitefloripa.com.br/wp-content/uploads/2023/05/Jardim-Botanico-9_SITE.jpg",
       "width": 900,
       "height": 405
-    }
+    },
+    "category": "Jardim botânico",
+    "duration": "45–75 min",
+    "advice": "Planeje um passeio circular a partir do acesso da Admar Gonzaga. Calçado fechado ajuda nos caminhos de terra."
   },
   {
     "slug": "parque-ecologico-corrego-grande",
@@ -753,7 +831,10 @@
       "source": "https://cms.visitefloripa.com.br/wp-content/uploads/2024/05/Parque-Municipal-do-Corrego-Grande-4.jpg",
       "width": 900,
       "height": 405
-    }
+    },
+    "category": "Parque ecológico",
+    "duration": "40–70 min",
+    "advice": "Comece pelos caminhos principais e deixe as paradas mais longas para os trechos sombreados. Observe os animais do próprio caminho."
   },
   {
     "slug": "centro-integrado-de-cultura-cic",
@@ -781,7 +862,10 @@
       "source": "https://cms.visitefloripa.com.br/wp-content/uploads/2024/05/CIC-2-scaled.jpg",
       "width": 900,
       "height": 405
-    }
+    },
+    "category": "Centro cultural",
+    "duration": "60–120 min",
+    "advice": "Escolha primeiro a exposição, filme ou espetáculo. Horário de sessão e tempo de visita mudam conforme o espaço escolhido."
   },
   {
     "slug": "praia-do-cacupe",
@@ -809,7 +893,10 @@
       "source": "https://cms.visitefloripa.com.br/wp-content/uploads/2023/05/Praia-do-Cacupe-4_SITE.jpg",
       "width": 900,
       "height": 506
-    }
+    },
+    "category": "Praia de baía",
+    "duration": "25–45 min",
+    "advice": "Faça uma parada de paisagem antes de seguir a Sambaqui. Combine o horário de retorno com o tempo de espera do transporte escolhido."
   },
   {
     "slug": "ponta-do-sambaqui",
@@ -837,7 +924,10 @@
       "source": "https://cms.visitefloripa.com.br/wp-content/uploads/2023/05/Ponta-do-Sambaqui-8_SITE.jpg",
       "width": 900,
       "height": 506
-    }
+    },
+    "category": "Ponta costeira",
+    "duration": "25–45 min",
+    "advice": "Chegue pela Rafael da Rocha Pires e siga a margem a pé. Reserve a refeição e a caminhada como paradas separadas."
   },
   {
     "slug": "projeto-tamar",
@@ -865,7 +955,10 @@
       "source": "https://cms.visitefloripa.com.br/wp-content/uploads/2023/05/Projeto-Tamar-4.jpeg",
       "width": 900,
       "height": 675
-    }
+    },
+    "category": "Centro de conservação",
+    "duration": "60–90 min",
+    "advice": "Comece pelos painéis antes dos tanques e deixe a praia da Barra da Lagoa para depois. Conte o tempo de deslocamento do Centro separadamente."
   },
   {
     "slug": "fortaleza-de-sao-jose-da-ponta-grossa",
@@ -893,7 +986,10 @@
       "source": "https://cms.visitefloripa.com.br/wp-content/uploads/2023/05/Forte-Sao-Jose-da-Ponta-Grossa-3_SITE.jpg",
       "width": 900,
       "height": 506
-    }
+    },
+    "category": "Fortaleza histórica",
+    "duration": "60–90 min",
+    "advice": "Use calçado firme na subida e nos trechos de pedra. Reserve tempo para observar cada pátio antes de voltar à Praia do Forte."
   },
   {
     "slug": "praia-da-joaquina",
@@ -921,6 +1017,9 @@
       "source": "https://cms.visitefloripa.com.br/wp-content/uploads/2023/05/Praia-da-Joaquina-7.jpeg",
       "width": 900,
       "height": 405
-    }
+    },
+    "category": "Praia oceânica",
+    "duration": "60–120 min",
+    "advice": "Comece pelo acesso principal, veja o mar a partir da areia e deixe as dunas para uma segunda parada pelos acessos indicados."
   }
 ]
