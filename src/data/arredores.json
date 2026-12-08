@@ -12,7 +12,20 @@
     "tip": "Entre pela Felipe Schmidt, siga pelos caminhos do parque e fotografe a torre a partir do lado da ilha.",
     "manager": "Prefeitura de Florianópolis",
     "group": "Centro",
-    "photo": "/images/arredores/parque-da-luz.webp"
+    "photo": "/images/arredores/parque-da-luz.webp",
+    "history": "O parque ocupa a cabeceira insular da Hercílio Luz. A área já abrigou o antigo cemitério público e hoje funciona como jardim e passagem entre a Felipe Schmidt e a ponte.",
+    "features": "As alamedas sombreadas contrastam com o vão aberto da travessia. Repare na torre a partir do parque antes de seguir para o estreito.",
+    "walk": "Da borda do parque voltada para a ponte, use a vegetação como moldura para a torre. Na saída, siga pela Felipe Schmidt rumo ao Mercado Público.",
+    "question": "Cabe em uma parada curta antes da travessia?",
+    "answer": "Sim. Faça primeiro o trecho junto à cabeceira e deixe a volta pelas alamedas para quando tiver mais tempo.",
+    "managerSource": "",
+    "publicShore": false,
+    "extraPhoto": {
+      "path": "/images/arredores/parque-da-luz-2.webp",
+      "source": "https://cms.visitefloripa.com.br/wp-content/uploads/2023/06/Parque-da-Luz-2_VisiteFloripa.jpg",
+      "width": 900,
+      "height": 405
+    }
   },
   {
     "slug": "forte-de-santana",
@@ -25,9 +38,22 @@
     "price": "Gratuito",
     "highlight": "A fortificação de 1761 ocupa a margem abaixo da ponte e ajuda a entender como o antigo Desterro defendia a entrada da baía.",
     "tip": "Comece pelo exterior e enquadre a muralha com a estrutura metálica da ponte; confira no portal a situação do museu.",
-    "manager": "",
+    "manager": "Polícia Militar de Santa Catarina",
     "group": "Centro",
-    "photo": "/images/arredores/forte-de-santana.webp"
+    "photo": "/images/arredores/forte-de-santana.webp",
+    "history": "Construído no século XVIII, o forte guardava o estreito de acesso às baías de Desterro. A Polícia Militar de Santa Catarina recebeu as chaves do conjunto do Iphan em 2022.",
+    "features": "A posição rente à água explica a função da bateria. Compare a muralha baixa com o tabuleiro da ponte, construído em outra época e a outra altura.",
+    "walk": "Comece no passeio da orla abaixo da ponte e fotografe a muralha com o tabuleiro acima. A partir dali, vale seguir até a cabeceira insular.",
+    "question": "A visita ao exterior e ao museu é a mesma coisa?",
+    "answer": "São duas experiências: observe a muralha da orla e consulte a PMSC para saber sobre o acesso ao Museu de Armas.",
+    "managerSource": "https://pm.sc.gov.br/noticias/pmsc-recebe-do-iphan-sc-chaves-do-forte-santana-em-florianopolis",
+    "publicShore": false,
+    "extraPhoto": {
+      "path": "/images/arredores/forte-de-santana-2.webp",
+      "source": "https://cms.visitefloripa.com.br/wp-content/uploads/2023/08/Forte-Santana-3-rotated.jpg",
+      "width": 900,
+      "height": 1602
+    }
   },
   {
     "slug": "mercado-publico",
@@ -42,7 +68,20 @@
     "tip": "Entre pelo lado da Conselheiro Mafra, atravesse o vão central e consulte o horário do box que pretende visitar.",
     "manager": "Prefeitura de Florianópolis",
     "group": "Centro",
-    "photo": "/images/arredores/mercado-publico.webp"
+    "photo": "/images/arredores/mercado-publico.webp",
+    "history": "As alas do Mercado Público organizaram o comércio junto ao antigo porto de Desterro. O vão entre elas continua sendo um ponto de encontro, com lojas, peixarias e mesas.",
+    "features": "Compare as fachadas das alas antes de entrar e observe como o vão conecta o movimento dos boxes com o Largo da Alfândega.",
+    "walk": "Use uma das entradas do vão para enquadrar as duas alas em perspectiva. Após a pausa para comer, atravesse o Largo em direção à Casa da Alfândega.",
+    "question": "Vale chegar antes do almoço?",
+    "answer": "Sim. Você pode ver peixarias e lojas primeiro e escolher onde comer depois. Os boxes seguem horários próprios.",
+    "managerSource": "",
+    "publicShore": false,
+    "extraPhoto": {
+      "path": "/images/arredores/mercado-publico-2.webp",
+      "source": "https://cms.visitefloripa.com.br/wp-content/uploads/2023/05/Mercado-Publico-1_SITE.jpg",
+      "width": 900,
+      "height": 506
+    }
   },
   {
     "slug": "praca-xv-de-novembro",
@@ -57,7 +96,20 @@
     "tip": "Passe sob a copa antes de subir em direção à Catedral; fotografe o conjunto da borda da praça.",
     "manager": "Prefeitura de Florianópolis",
     "group": "Centro",
-    "photo": "/images/arredores/praca-xv-de-novembro.webp"
+    "photo": "/images/arredores/praca-xv-de-novembro.webp",
+    "history": "A praça concentra marcos do antigo Desterro e funciona como ponto de passagem entre o comércio, a Catedral e o antigo palácio de governo.",
+    "features": "A figueira marca o centro do passeio; a posição elevada da Catedral e a fachada do Palácio Cruz e Sousa revelam a organização do entorno cívico.",
+    "walk": "Fotografe a copa de fora da área sombreada para enquadrá-la inteira. Depois suba em direção à Catedral para ver a praça de cima.",
+    "question": "Qual parada combina melhor com a praça em pouco tempo?",
+    "answer": "A Catedral fica na parte alta da praça. Para uma visita de interior mais longa, escolha o Museu Histórico ou o Museu de Florianópolis.",
+    "managerSource": "",
+    "publicShore": false,
+    "extraPhoto": {
+      "path": "/images/arredores/praca-xv-de-novembro-2.webp",
+      "source": "https://cms.visitefloripa.com.br/wp-content/uploads/2023/06/Praca-Xv-de-Novembro-7_VisiteFloripa.jpg",
+      "width": 900,
+      "height": 505
+    }
   },
   {
     "slug": "catedral-de-nossa-senhora-do-desterro",
@@ -72,7 +124,20 @@
     "tip": "Veja a fachada da praça e entre nos horários de visita, respeitando as celebrações.",
     "manager": "Arquidiocese de Florianópolis",
     "group": "Centro",
-    "photo": "/images/arredores/catedral-de-nossa-senhora-do-desterro.webp"
+    "photo": "/images/arredores/catedral-de-nossa-senhora-do-desterro.webp",
+    "history": "A Catedral ocupa o núcleo religioso de Desterro. A devoção a Nossa Senhora do Desterro dá nome ao templo e ajuda a entender o nome histórico da cidade.",
+    "features": "Veja as torres e o corpo central a partir da Praça XV. No interior, quando aberto à visita, observe como a nave conduz o olhar para o altar.",
+    "walk": "Enquadre a fachada a partir da praça para incluir as duas torres. Termine a caminhada no Palácio Cruz e Sousa, do outro lado do jardim.",
+    "question": "Posso fazer a visita durante uma missa?",
+    "answer": "Planeje a visita arquitetônica fora das celebrações. Durante o culto, mantenha silêncio e siga a orientação da equipe paroquial.",
+    "managerSource": "",
+    "publicShore": false,
+    "extraPhoto": {
+      "path": "/images/arredores/catedral-de-nossa-senhora-do-desterro-2.webp",
+      "source": "https://cms.visitefloripa.com.br/wp-content/uploads/2023/05/Catedral_SITE-2.jpeg",
+      "width": 900,
+      "height": 405
+    }
   },
   {
     "slug": "casa-da-alfandega",
@@ -87,7 +152,20 @@
     "tip": "Comece pelo Largo da Alfândega para ver a fachada e reserve tempo para comparar peças e técnicas da galeria.",
     "manager": "Fundação Catarinense de Cultura",
     "group": "Centro",
-    "photo": "/images/arredores/casa-da-alfandega.webp"
+    "photo": "/images/arredores/casa-da-alfandega.webp",
+    "history": "A antiga Alfândega, inaugurada no século XIX, lembra o período em que o porto se estendia pelo centro da cidade. O edifício abriga a Galeria do Artesanato Catarinense.",
+    "features": "Observe a sequência de vãos e a composição simétrica da fachada. Dentro, dedique tempo aos materiais e técnicas do artesanato exposto.",
+    "walk": "Fotografe o edifício do Largo, onde há espaço para enquadrar a fachada. Na sequência, entre na galeria e termine no Mercado Público.",
+    "question": "Dá para visitar a Casa e o Mercado na mesma caminhada?",
+    "answer": "Sim. Os dois ficam junto ao Largo da Alfândega. Reserve tempo para a galeria antes de escolher onde comer.",
+    "managerSource": "",
+    "publicShore": false,
+    "extraPhoto": {
+      "path": "/images/arredores/casa-da-alfandega-2.webp",
+      "source": "https://cms.visitefloripa.com.br/wp-content/uploads/2024/05/Casa-da-Alfandega-3.jpeg",
+      "width": 720,
+      "height": 1600
+    }
   },
   {
     "slug": "capela-menino-deus",
@@ -102,7 +180,20 @@
     "tip": "Chegue pela Rua Menino Deus e observe a fachada antes de entrar; deixe a passagem livre para quem segue ao hospital.",
     "manager": "Irmandade do Senhor Jesus dos Passos",
     "group": "Centro",
-    "photo": "/images/arredores/capela-menino-deus.webp"
+    "photo": "/images/arredores/capela-menino-deus.webp",
+    "history": "A capela integra o conjunto da Irmandade do Senhor Jesus dos Passos. Sua ligação com a história hospitalar e religiosa da cidade explica o movimento no entorno.",
+    "features": "Na rua, observe a relação entre as entradas da capela e do conjunto hospitalar. No interior, veja a nave e o altar sem interferir na circulação de fiéis.",
+    "walk": "Enquadre o portal a partir da calçada oposta onde houver espaço. Após a visita, volte pela Rua Menino Deus em direção ao Centro.",
+    "question": "Onde aguardar para entrar sem bloquear a passagem?",
+    "answer": "Fique junto à fachada, mantendo livres as entradas e o trajeto de acesso ao hospital.",
+    "managerSource": "",
+    "publicShore": false,
+    "extraPhoto": {
+      "path": "/images/arredores/capela-menino-deus-2.webp",
+      "source": "https://cms.visitefloripa.com.br/wp-content/uploads/2024/06/Capela-Menino-Deus-5.png",
+      "width": 900,
+      "height": 506
+    }
   },
   {
     "slug": "capela-do-divino-espirito-santo",
@@ -117,7 +208,20 @@
     "tip": "Faça a primeira parada na praça, de onde se vê a fachada, e consulte a programação antes de planejar a visita interna.",
     "manager": "Irmandade do Divino Espírito Santo",
     "group": "Centro",
-    "photo": "/images/arredores/capela-do-divino-espirito-santo.webp"
+    "photo": "/images/arredores/capela-do-divino-espirito-santo.webp",
+    "history": "A capela integra a obra da Irmandade do Divino Espírito Santo na Praça Getúlio Vargas e guarda a memória de uma devoção que atravessa gerações na cidade.",
+    "features": "A escala do templo se percebe melhor a partir da praça. Compare o recuo e o tamanho da capela com os outros edifícios da quadra.",
+    "walk": "Fotografe a fachada a partir da borda do jardim. Atravesse a praça para fazer a volta da quadra sem repetir o mesmo enquadramento.",
+    "question": "O que fazer se a capela estiver fechada?",
+    "answer": "Observe a fachada pelo lado da praça e faça o passeio pelo jardim. Planeje a visita interna com a agenda da Irmandade.",
+    "managerSource": "",
+    "publicShore": false,
+    "extraPhoto": {
+      "path": "/images/arredores/capela-do-divino-espirito-santo-2.webp",
+      "source": "https://cms.visitefloripa.com.br/wp-content/uploads/2024/06/Capela-do-Divino-Espirito-Santo-3.jpg",
+      "width": 900,
+      "height": 506
+    }
   },
   {
     "slug": "casa-da-literatura-poeta-cruz-e-souza",
@@ -130,9 +234,22 @@
     "price": "Gratuito",
     "highlight": "A Casa da Literatura oferece uma parada dedicada à escrita catarinense junto à Praça XV.",
     "tip": "Consulte a programação de leitura e eventos e combine com o Museu Histórico, do outro lado da praça.",
-    "manager": "",
+    "manager": "Fundação Catarinense de Cultura",
     "group": "Centro",
-    "photo": "/images/arredores/casa-da-literatura-poeta-cruz-e-souza.webp"
+    "photo": "/images/arredores/casa-da-literatura-poeta-cruz-e-souza.webp",
+    "history": "Aberta em 2022, a Casa da Literatura homenageia Cruz e Sousa e recebe atividades dedicadas à produção literária catarinense.",
+    "features": "Leia o conjunto em relação à praça e ao Palácio Cruz e Sousa. O foco desta parada é a programação de literatura e o espaço que a abriga.",
+    "walk": "Veja a fachada a partir do passeio da Praça XV e, ao sair, procure as referências ao poeta no entorno do Palácio.",
+    "question": "A Casa da Literatura fica dentro do Palácio Cruz e Sousa?",
+    "answer": "São espaços distintos no entorno da Praça XV. Use a entrada no número 270 para a programação literária.",
+    "managerSource": "https://portal.doe.sea.sc.gov.br/repositorio/2025/20250930/Jornal/22609.pdf#page=63",
+    "publicShore": false,
+    "extraPhoto": {
+      "path": "/images/arredores/casa-da-literatura-poeta-cruz-e-souza-2.webp",
+      "source": "https://cms.visitefloripa.com.br/wp-content/uploads/2023/07/Casa-da-Literatura-Poeta-Cruz-e-Souza-6-1-scaled.jpeg",
+      "width": 900,
+      "height": 675
+    }
   },
   {
     "slug": "igreja-de-nossa-senhora-do-rosario",
@@ -145,9 +262,22 @@
     "price": "Gratuito",
     "highlight": "A escadaria da Igreja do Rosário liga o casario central a um templo associado à história das irmandades negras de Desterro.",
     "tip": "Observe a sequência de degraus e fachada a partir da rua; para o interior, use o contato de agendamento da ficha.",
-    "manager": "",
+    "manager": "Irmandade de Nossa Senhora do Rosário e São Benedito dos Homens Pretos",
     "group": "Centro",
-    "photo": "/images/arredores/igreja-de-nossa-senhora-do-rosario.webp"
+    "photo": "/images/arredores/igreja-de-nossa-senhora-do-rosario.webp",
+    "history": "A igreja preserva a memória da Irmandade de Nossa Senhora do Rosário e São Benedito dos Homens Pretos e da organização das comunidades negras em Desterro.",
+    "features": "A escadaria valoriza a implantação elevada do templo. Observe como a fachada funciona como ponto de referência na Rua Marechal Guilherme.",
+    "walk": "Enquadre a igreja do pé da escadaria e depois suba para observar a rua do alto. Continue pela Marechal Guilherme até o Teatro Álvaro de Carvalho.",
+    "question": "Como visitar o interior fora do culto?",
+    "answer": "Use o contato de agendamento na ficha da igreja. A escadaria e a fachada rendem uma parada mesmo em dia sem visita interna.",
+    "managerSource": "",
+    "publicShore": false,
+    "extraPhoto": {
+      "path": "/images/arredores/igreja-de-nossa-senhora-do-rosario-2.webp",
+      "source": "https://cms.visitefloripa.com.br/wp-content/uploads/2024/05/Igreja-de-N-S-do-Rosario-1.jpg",
+      "width": 900,
+      "height": 507
+    }
   },
   {
     "slug": "igreja-sao-francisco",
@@ -160,9 +290,22 @@
     "price": "Gratuito",
     "highlight": "A Igreja São Francisco ocupa a Rua Deodoro, perto do comércio e das passagens de pedestres do Centro.",
     "tip": "Acrescente uma parada breve entre o Mercado e a Felipe Schmidt e visite o interior nos intervalos das celebrações.",
-    "manager": "",
+    "manager": "Ordem Terceira de São Francisco da Penitência",
     "group": "Centro",
-    "photo": "/images/arredores/igreja-sao-francisco.webp"
+    "photo": "/images/arredores/igreja-sao-francisco.webp",
+    "history": "O templo está ligado à Ordem Terceira de São Francisco da Penitência. Sua presença na Rua Deodoro registra a história das irmandades no antigo centro comercial.",
+    "features": "Veja o desenho dos vãos e do portal a partir da calçada. A rua estreita aproxima a fachada religiosa das lojas e do fluxo diário de pedestres.",
+    "walk": "Para fotografar a fachada, procure espaço na calçada oposta. Siga pela Deodoro para combinar a visita com o Mercado Público.",
+    "question": "Vale incluir a igreja entre o Mercado e a Felipe Schmidt?",
+    "answer": "Sim. Faça desta uma parada breve na Rua Deodoro e confira o horário se quiser conhecer o interior.",
+    "managerSource": "",
+    "publicShore": false,
+    "extraPhoto": {
+      "path": "/images/arredores/igreja-sao-francisco-2.webp",
+      "source": "https://cms.visitefloripa.com.br/wp-content/uploads/2024/05/Igreja-da-Ordem-Terceira-Sao-Francisco-14-scaled.jpg",
+      "width": 900,
+      "height": 405
+    }
   },
   {
     "slug": "igreja-presbiteriana",
@@ -177,7 +320,20 @@
     "tip": "Veja o conjunto desde a calçada e confira a agenda da igreja se quiser entrar.",
     "manager": "Igreja Presbiteriana de Florianópolis",
     "group": "Centro",
-    "photo": "/images/arredores/igreja-presbiteriana.webp"
+    "photo": "/images/arredores/igreja-presbiteriana.webp",
+    "history": "O templo do Centro registra a presença presbiteriana na formação religiosa de Florianópolis e segue servindo à congregação local.",
+    "features": "Observe o volume da igreja e seus vãos a partir da Rua Visconde de Ouro Preto; o entorno residencial ajuda a perceber sua escala.",
+    "walk": "Comece com um enquadramento diagonal da entrada e caminhe depois em direção à Praça Getúlio Vargas.",
+    "question": "Como separar a visita do horário de culto?",
+    "answer": "Confira a agenda da congregação e deixe o passeio arquitetônico para um intervalo entre os cultos.",
+    "managerSource": "",
+    "publicShore": false,
+    "extraPhoto": {
+      "path": "/images/arredores/igreja-presbiteriana-2.webp",
+      "source": "https://cms.visitefloripa.com.br/wp-content/uploads/2024/06/Igreja-Presbiteriana-7.jpg",
+      "width": 898,
+      "height": 898
+    }
   },
   {
     "slug": "museu-da-escola-catarinense",
@@ -192,7 +348,20 @@
     "tip": "Reserve tempo para o edifício e para as salas em cartaz; combine a visita com a casa de Victor Meirelles.",
     "manager": "Universidade do Estado de Santa Catarina",
     "group": "Centro",
-    "photo": "/images/arredores/museu-da-escola-catarinense.webp"
+    "photo": "/images/arredores/museu-da-escola-catarinense.webp",
+    "history": "A Udesc mantém o MESC no edifício que abrigou a Escola Normal, ligado à formação de professores em Santa Catarina.",
+    "features": "A própria distribuição do edifício faz parte da visita. Repare nas circulações e na escala das salas antes de observar mobiliário e materiais de ensino.",
+    "walk": "Comece com a fachada pela Rua Saldanha Marinho. Depois da visita, siga pelas ruas do Centro em direção ao Museu Victor Meirelles.",
+    "question": "O que priorizar em uma visita curta?",
+    "answer": "Escolha a exposição sobre educação e reserve alguns minutos para observar como as salas se organizam no edifício.",
+    "managerSource": "",
+    "publicShore": false,
+    "extraPhoto": {
+      "path": "/images/arredores/museu-da-escola-catarinense-2.webp",
+      "source": "https://cms.visitefloripa.com.br/wp-content/uploads/2024/05/Museu-da-Escola-Catarinense-7-scaled.jpg",
+      "width": 900,
+      "height": 405
+    }
   },
   {
     "slug": "museu-de-florianopolis",
@@ -207,7 +376,20 @@
     "tip": "Comece pela fachada cívica e deixe tempo para percorrer as exposições antes de voltar à praça.",
     "manager": "Sesc Santa Catarina",
     "group": "Centro",
-    "photo": "/images/arredores/museu-de-florianopolis.webp"
+    "photo": "/images/arredores/museu-de-florianopolis.webp",
+    "history": "O museu ocupa a antiga Casa de Câmara e Cadeia. O uso anterior do prédio reúne dois aspectos do governo local, a administração e a detenção.",
+    "features": "Compare a fachada cívica com a organização interna e procure nas exposições os vestígios dos diferentes usos do edifício.",
+    "walk": "Da Praça XV, fotografe o prédio no contexto do conjunto histórico. Prossiga pelo jardim até a Catedral ou o Palácio.",
+    "question": "Qual diferença em relação ao Museu Histórico de Santa Catarina?",
+    "answer": "Este museu apresenta Florianópolis na antiga Câmara e Cadeia. O Museu Histórico ocupa o antigo palácio do governo estadual.",
+    "managerSource": "",
+    "publicShore": false,
+    "extraPhoto": {
+      "path": "/images/arredores/museu-de-florianopolis-2.webp",
+      "source": "https://cms.visitefloripa.com.br/wp-content/uploads/2023/05/Museu-de-Florianopolis-19_SITE.jpg",
+      "width": 900,
+      "height": 506
+    }
   },
   {
     "slug": "museu-do-homem-do-sambaqui",
@@ -222,7 +404,20 @@
     "tip": "Entre pelo endereço do Colégio Catarinense e confirme com a recepção o acesso ao acervo em exposição.",
     "manager": "Colégio Catarinense",
     "group": "Centro",
-    "photo": "/images/arredores/museu-do-homem-do-sambaqui.webp"
+    "photo": "/images/arredores/museu-do-homem-do-sambaqui.webp",
+    "history": "O museu no Colégio Catarinense reúne vestígios dos povos que construíram sambaquis no litoral. As peças situam a ocupação da ilha muito antes da formação de Desterro.",
+    "features": "Comece pelas legendas que ligam os objetos aos sítios arqueológicos. Observe materiais e formas para perceber como as peças eram usadas.",
+    "walk": "Registre o acesso pela Rua Esteves Júnior. Dentro da exposição, confirme a regra de fotografia antes de registrar as vitrines.",
+    "question": "Posso chegar direto ao acervo?",
+    "answer": "Planeje com o agendamento indicado na ficha e apresente-se na recepção do Colégio Catarinense.",
+    "managerSource": "",
+    "publicShore": false,
+    "extraPhoto": {
+      "path": "/images/arredores/museu-do-homem-do-sambaqui-2.webp",
+      "source": "https://cms.visitefloripa.com.br/wp-content/uploads/2024/05/Museu-do-Homem-do-Sambaqui-15-scaled.jpg",
+      "width": 900,
+      "height": 506
+    }
   },
   {
     "slug": "museu-historico-de-santa-catarina",
@@ -237,7 +432,20 @@
     "tip": "Veja a fachada a partir da Praça XV e confira quais salas estão abertas antes de marcar a visita.",
     "manager": "Fundação Catarinense de Cultura",
     "group": "Centro",
-    "photo": "/images/arredores/museu-historico-de-santa-catarina.webp"
+    "photo": "/images/arredores/museu-historico-de-santa-catarina.webp",
+    "history": "O Palácio Cruz e Sousa foi sede do governo estadual e hoje abriga o Museu Histórico de Santa Catarina. Sua posição na Praça XV ajuda a ler o antigo centro de poder.",
+    "features": "Comece pelo desenho da fachada e compare sua ornamentação com os edifícios vizinhos. No interior, observe a disposição das salas cerimoniais abertas à visita.",
+    "walk": "Fotografe a fachada do lado da Praça XV, com espaço para incluir o volume inteiro. Depois atravesse o jardim em direção à Catedral.",
+    "question": "Onde ver o conjunto do palácio mesmo em uma visita rápida?",
+    "answer": "A melhor leitura inicial é feita da praça. Depois, suba alguns degraus pela lateral da Catedral para comparar as alturas do conjunto.",
+    "managerSource": "",
+    "publicShore": false,
+    "extraPhoto": {
+      "path": "/images/arredores/museu-historico-de-santa-catarina-2.webp",
+      "source": "https://cms.visitefloripa.com.br/wp-content/uploads/2023/05/Museu-Historico-de-SC-2.jpeg",
+      "width": 900,
+      "height": 405
+    }
   },
   {
     "slug": "museu-victor-meirelles",
@@ -252,7 +460,20 @@
     "tip": "Repare na escala do sobrado em relação à rua e reserve tempo para a exposição em cartaz.",
     "manager": "Instituto Brasileiro de Museus",
     "group": "Centro",
-    "photo": "/images/arredores/museu-victor-meirelles.webp"
+    "photo": "/images/arredores/museu-victor-meirelles.webp",
+    "history": "O sobrado está ligado ao nascimento de Victor Meirelles e abriga exposições do Instituto Brasileiro de Museus. É uma parada para ligar a obra do pintor à cidade onde cresceu.",
+    "features": "Observe a escala doméstica do sobrado e a relação direta entre portas, janelas e calçada. Dentro, comece pela exposição em cartaz.",
+    "walk": "Enquadre o sobrado a partir da calçada oposta sem bloquear a rua. Prossiga para o MESC ou volte à Praça XV por uma rua paralela.",
+    "question": "Encontro sempre as mesmas obras em exposição?",
+    "answer": "A programação muda. Consulte a agenda do museu antes de ir em busca de uma obra ou mostra específica.",
+    "managerSource": "",
+    "publicShore": false,
+    "extraPhoto": {
+      "path": "/images/arredores/museu-victor-meirelles-2.webp",
+      "source": "https://cms.visitefloripa.com.br/wp-content/uploads/2023/06/Museu-Victor-Meirelles-6_VisiteFloripa.jpg",
+      "width": 900,
+      "height": 675
+    }
   },
   {
     "slug": "teatro-alvaro-de-carvalho-tac",
@@ -267,7 +488,20 @@
     "tip": "Consulte a programação antes de comprar ingresso e chegue com tempo para observar a fachada.",
     "manager": "Fundação Catarinense de Cultura",
     "group": "Centro",
-    "photo": "/images/arredores/teatro-alvaro-de-carvalho-tac.webp"
+    "photo": "/images/arredores/teatro-alvaro-de-carvalho-tac.webp",
+    "history": "O teatro do século XIX integra o circuito cultural do Centro e segue em uso para espetáculos. A visita muda conforme a programação da sala.",
+    "features": "Comece pela fachada da Marechal Guilherme. Se for a uma apresentação, repare na relação entre plateia, palco e balcões.",
+    "walk": "Procure uma posição lateral na calçada para incluir o edifício sem entrar na via. Antes do espetáculo, faça a parada na escadaria do Rosário.",
+    "question": "Dá para planejar a entrada sem comprar ingresso?",
+    "answer": "Use a agenda para verificar sessões e atividades abertas. A fachada pode ser vista durante a caminhada pelo Centro.",
+    "managerSource": "",
+    "publicShore": false,
+    "extraPhoto": {
+      "path": "/images/arredores/teatro-alvaro-de-carvalho-tac-2.webp",
+      "source": "https://cms.visitefloripa.com.br/wp-content/uploads/2024/05/Teatro-Alvaro-de-Carvalho-2.jpg",
+      "width": 900,
+      "height": 506
+    }
   },
   {
     "slug": "praca-dos-bombeiros-getulio-vargas",
@@ -282,7 +516,20 @@
     "tip": "Atravesse o jardim pelo passeio interno e use a lateral da capela como referência na saída.",
     "manager": "Prefeitura de Florianópolis",
     "group": "Centro",
-    "photo": "/images/arredores/praca-dos-bombeiros-getulio-vargas.webp"
+    "photo": "/images/arredores/praca-dos-bombeiros-getulio-vargas.webp",
+    "history": "A Praça Getúlio Vargas é conhecida como Praça dos Bombeiros. Seu jardim serve de pausa entre ruas de comércio, moradia e equipamentos religiosos.",
+    "features": "Observe como os caminhos atravessam a área arborizada e fazem a transição para a Capela do Divino Espírito Santo.",
+    "walk": "Enquadre os caminhos a partir do lado do jardim e termine pelo passeio voltado à capela.",
+    "question": "Qual a melhor combinação para uma parada breve?",
+    "answer": "Faça o passeio interno da praça e siga à Capela do Divino, na borda do jardim.",
+    "managerSource": "",
+    "publicShore": false,
+    "extraPhoto": {
+      "path": "/images/arredores/praca-dos-bombeiros-getulio-vargas-2.webp",
+      "source": "https://cms.visitefloripa.com.br/wp-content/uploads/2024/05/Praca-dos-Bombeiros-5.jpg",
+      "width": 900,
+      "height": 675
+    }
   },
   {
     "slug": "praca-celso-ramos",
@@ -297,7 +544,20 @@
     "tip": "Combine os caminhos da praça com um trecho da orla e planeje o retorno antes de seguir para o Centro.",
     "manager": "Prefeitura de Florianópolis",
     "group": "Outros bairros da ilha",
-    "photo": "/images/arredores/praca-celso-ramos.webp"
+    "photo": "/images/arredores/praca-celso-ramos.webp",
+    "history": "A praça da Agronômica se insere no eixo urbano da Beira-Mar Norte, onde as áreas verdes de bairro se conectam aos passeios da orla.",
+    "features": "Observe o contraste entre os caminhos do jardim e a escala dos prédios e da avenida próximos.",
+    "walk": "Fotografe a partir da parte sombreada, com o caminho em primeiro plano. Saia pelo lado da orla e siga pelos cruzamentos sinalizados.",
+    "question": "É preciso voltar ao Centro para continuar o passeio?",
+    "answer": "Você pode seguir pela Beira-Mar Norte a partir da Agronômica e escolher um ponto de retorno na própria avenida.",
+    "managerSource": "",
+    "publicShore": false,
+    "extraPhoto": {
+      "path": "/images/arredores/praca-celso-ramos-2.webp",
+      "source": "https://cms.visitefloripa.com.br/wp-content/uploads/2024/05/Praca-Governador-Celso-Ramos-8-2.jpg",
+      "width": 898,
+      "height": 898
+    }
   },
   {
     "slug": "mirante-do-morro-da-cruz",
@@ -310,9 +570,22 @@
     "price": "Gratuito",
     "highlight": "Do alto do Morro da Cruz, a vista ajuda a localizar o Centro, as baías e as pontes.",
     "tip": "Vá em dia de boa visibilidade e comece pela leitura da paisagem antes de tentar enquadrar a ponte.",
-    "manager": "",
+    "manager": "Prefeitura de Florianópolis · planejamento do Parque Natural Municipal do Morro da Cruz",
     "group": "Outros bairros da ilha",
-    "photo": "/images/arredores/mirante-do-morro-da-cruz.webp"
+    "photo": "/images/arredores/mirante-do-morro-da-cruz.webp",
+    "history": "O Morro da Cruz é um marco do relevo da ilha. Do alto, a diferença entre a estreita ligação ao continente e a extensão das duas baías fica visível.",
+    "features": "Identifique primeiro a malha do Centro e depois as pontes. Nuvens baixas mudam a leitura da paisagem, mesmo quando a cidade está visível da orla.",
+    "walk": "Use a linha das pontes para orientar uma panorâmica. Solte o zoom para incluir a baía e planeje a descida pela Avenida do Antão.",
+    "question": "Convém subir a pé desde a ponte?",
+    "answer": "A subida é uma etapa separada, íngreme. Para uma visita curta, planeje a ida e a volta de carro ou aplicativo.",
+    "managerSource": "https://redeplanejamento.pmf.sc.gov.br/pt-BR/documentos/plano-de-manejo-pnm-morrocruz",
+    "publicShore": false,
+    "extraPhoto": {
+      "path": "/images/arredores/mirante-do-morro-da-cruz-2.webp",
+      "source": "https://cms.visitefloripa.com.br/wp-content/uploads/2023/06/Mirante-do-Morro-da-Cruz-12_VisiteFloripa.jpg",
+      "width": 900,
+      "height": 505
+    }
   },
   {
     "slug": "parque-de-coqueiros",
@@ -327,7 +600,20 @@
     "tip": "Entre pela Avenida Engenheiro Max de Souza e siga pelo passeio junto à água antes de continuar pela orla.",
     "manager": "Prefeitura de Florianópolis",
     "group": "Continente",
-    "photo": "/images/arredores/parque-de-coqueiros.webp"
+    "photo": "/images/arredores/parque-de-coqueiros.webp",
+    "history": "O parque organiza a visita à orla continental de Coqueiros, com caminhos junto à Baía Sul. É o ponto de partida para seguir em direção à Via Gastronômica.",
+    "features": "Observe a margem a partir do passeio e veja como a ilha fecha o horizonte do outro lado da água.",
+    "walk": "Fotografe da curva próxima da água e depois saia rumo à Rua Desembargador Pedro Silva para continuar até Itaguaçu.",
+    "question": "Onde começar a rota Coqueiros–Itaguaçu?",
+    "answer": "Comece no parque, pela Avenida Engenheiro Max de Souza. Deixe a pausa para comer para o trecho da Via Gastronômica.",
+    "managerSource": "",
+    "publicShore": false,
+    "extraPhoto": {
+      "path": "/images/arredores/parque-de-coqueiros-2.webp",
+      "source": "https://cms.visitefloripa.com.br/wp-content/uploads/2023/05/Parque-de-Coqueiros-20.jpg",
+      "width": 900,
+      "height": 405
+    }
   },
   {
     "slug": "praia-de-itaguacu",
@@ -342,7 +628,20 @@
     "tip": "Olhe os blocos de pedra a partir do passeio junto à Rua Desembargador Pedro Silva; faça as fotos da margem.",
     "manager": "",
     "group": "Continente",
-    "photo": "/images/arredores/praia-de-itaguacu.webp"
+    "photo": "/images/arredores/praia-de-itaguacu.webp",
+    "history": "Itaguaçu integra a faixa de enseadas do lado continental e cresceu junto ao corredor urbano que hoje abriga a Via Gastronômica.",
+    "features": "Os blocos de pedra na água são o detalhe que distingue esta parada. Compare os contornos dos blocos com a linha baixa da baía.",
+    "walk": "Fotografe da calçada da Desembargador Pedro Silva, mudando de ângulo para separar as pedras no enquadramento. Continue até a Praia das Palmeiras se houver tempo.",
+    "question": "É preciso descer à areia para ver as pedras?",
+    "answer": "A margem oferece boa vista dos blocos. O passeio permite apreciar a enseada sem pisar nas pedras ou entrar na água.",
+    "managerSource": "",
+    "publicShore": true,
+    "extraPhoto": {
+      "path": "/images/arredores/praia-de-itaguacu-2.webp",
+      "source": "https://cms.visitefloripa.com.br/wp-content/uploads/2023/05/Praia-de-Itaguacu-5_SITE.jpg",
+      "width": 900,
+      "height": 505
+    }
   },
   {
     "slug": "praia-do-bom-abrigo",
@@ -357,7 +656,20 @@
     "tip": "Chegue pela Rua Theófilo de Almeida e siga à beira da enseada para observar a curva da margem.",
     "manager": "",
     "group": "Continente",
-    "photo": "/images/arredores/praia-do-bom-abrigo.webp"
+    "photo": "/images/arredores/praia-do-bom-abrigo.webp",
+    "history": "O Bom Abrigo fica na orla residencial continental. A enseada oferece outra leitura da margem, entre os passeios urbanos de Coqueiros e Itaguaçu.",
+    "features": "Observe a curva da praia e as casas voltadas para a baía, em contraste com o perfil mais alto do lado insular.",
+    "walk": "Use uma das extremidades da margem para enquadrar a curva da enseada. Volte pela Rua Theófilo de Almeida para retomar o percurso pelas ruas do bairro.",
+    "question": "Vale visitar na mesma saída de Itaguaçu?",
+    "answer": "Sim, como extensão da orla continental. Se estiver fazendo o roteiro curto, organize o retorno a partir de Itaguaçu.",
+    "managerSource": "",
+    "publicShore": true,
+    "extraPhoto": {
+      "path": "/images/arredores/praia-do-bom-abrigo-2.webp",
+      "source": "https://cms.visitefloripa.com.br/wp-content/uploads/2024/05/Praia-do-Bom-Abrigo-4.jpg",
+      "width": 900,
+      "height": 505
+    }
   },
   {
     "slug": "praia-das-palmeiras",
@@ -372,7 +684,20 @@
     "tip": "Use o mirante e os passeios da Rua das Palmeiras para fotografar a paisagem da margem.",
     "manager": "",
     "group": "Continente",
-    "photo": "/images/arredores/praia-das-palmeiras.webp"
+    "photo": "/images/arredores/praia-das-palmeiras.webp",
+    "history": "A Praia das Palmeiras ocupa uma pequena reentrância da orla de Itaguaçu. O mirante dá acesso à paisagem da baía acima do nível da areia.",
+    "features": "Compare o perfil da margem visto do alto com o enquadramento mais baixo de Itaguaçu. A mudança de elevação é o ponto forte da parada.",
+    "walk": "Comece pelo mirante da Rua das Palmeiras, com a encosta no quadro, e use a rua para organizar o retorno a partir do bairro.",
+    "question": "Posso aproveitar a vista sem descer até a praia?",
+    "answer": "Sim. Faça a parada no mirante e permaneça no passeio se quiser manter o roteiro curto.",
+    "managerSource": "",
+    "publicShore": true,
+    "extraPhoto": {
+      "path": "/images/arredores/praia-das-palmeiras-2.webp",
+      "source": "https://cms.visitefloripa.com.br/wp-content/uploads/2024/07/Mirante-da-Praia-das-Palmeiras-9-scaled.jpg",
+      "width": 900,
+      "height": 506
+    }
   },
   {
     "slug": "jardim-botanico-de-florianopolis",
@@ -387,7 +712,20 @@
     "tip": "Comece pelo acesso da Rodovia Admar Gonzaga e escolha um circuito que permita retornar pela mesma entrada.",
     "manager": "Prefeitura de Florianópolis",
     "group": "Outros bairros da ilha",
-    "photo": "/images/arredores/jardim-botanico-de-florianopolis.webp"
+    "photo": "/images/arredores/jardim-botanico-de-florianopolis.webp",
+    "history": "O Jardim Botânico ocupa uma área verde no Itacorubi, em meio a um eixo urbano movimentado. A preservação da vegetação permite percorrer um ambiente bem diferente da orla da ponte.",
+    "features": "Repare no contraste entre árvores antigas, trechos abertos e plantas que crescem sobre os troncos. Observe a vegetação do caminho.",
+    "walk": "Escolha um trecho de alameda com profundidade para fotografar as árvores. Marque o acesso da Admar Gonzaga como ponto de retorno.",
+    "question": "Qual entrada usar para começar e voltar no mesmo local?",
+    "answer": "Use o acesso da Rodovia Admar Gonzaga e monte a caminhada a partir dele.",
+    "managerSource": "",
+    "publicShore": false,
+    "extraPhoto": {
+      "path": "/images/arredores/jardim-botanico-de-florianopolis-2.webp",
+      "source": "https://cms.visitefloripa.com.br/wp-content/uploads/2023/05/Jardim-Botanico-9_SITE.jpg",
+      "width": 900,
+      "height": 405
+    }
   },
   {
     "slug": "parque-ecologico-corrego-grande",
@@ -402,7 +740,20 @@
     "tip": "Entre pela Rua João Pio Duarte Silva e siga os caminhos sinalizados, mantendo distância da fauna.",
     "manager": "Prefeitura de Florianópolis",
     "group": "Outros bairros da ilha",
-    "photo": "/images/arredores/parque-ecologico-corrego-grande.webp"
+    "photo": "/images/arredores/parque-ecologico-corrego-grande.webp",
+    "history": "A área verde municipal do Córrego Grande funciona como espaço de contato com a natureza dentro de um bairro residencial.",
+    "features": "Percorra a transição entre sombra e clareiras e observe o parque a partir dos caminhos sinalizados, sem se aproximar da fauna.",
+    "walk": "Fotografe as passagens e a vegetação dos próprios caminhos. Volte pelo acesso da Rua João Pio Duarte Silva para encontrar o transporte.",
+    "question": "Dá para combinar com o Jardim Botânico?",
+    "answer": "Sim, em duas paradas. Planeje um deslocamento entre o Córrego Grande e o Itacorubi e deixe tempo para caminhar dentro de cada parque.",
+    "managerSource": "",
+    "publicShore": false,
+    "extraPhoto": {
+      "path": "/images/arredores/parque-ecologico-corrego-grande-2.webp",
+      "source": "https://cms.visitefloripa.com.br/wp-content/uploads/2024/05/Parque-Municipal-do-Corrego-Grande-4.jpg",
+      "width": 900,
+      "height": 405
+    }
   },
   {
     "slug": "centro-integrado-de-cultura-cic",
@@ -417,7 +768,20 @@
     "tip": "Escolha antes a exposição ou o espetáculo que pretende ver, pois as agendas internas têm horários próprios.",
     "manager": "Fundação Catarinense de Cultura",
     "group": "Outros bairros da ilha",
-    "photo": "/images/arredores/centro-integrado-de-cultura-cic.webp"
+    "photo": "/images/arredores/centro-integrado-de-cultura-cic.webp",
+    "history": "O CIC reúne equipamentos culturais estaduais em um endereço da Agronômica, incluindo salas de exposição e espaços para apresentações.",
+    "features": "Veja como as áreas comuns distribuem os visitantes entre programação de museus, cinema e espetáculos. Escolha as salas de acordo com a agenda do dia.",
+    "walk": "Use o acesso da Avenida Irineu Bornhausen para registrar a fachada. Em exposições, siga as regras de cada sala.",
+    "question": "O horário geral do CIC vale para todas as salas?",
+    "answer": "Consulte a agenda da exposição, filme ou espetáculo que quer ver. Cada espaço pode operar em horários diferentes.",
+    "managerSource": "",
+    "publicShore": false,
+    "extraPhoto": {
+      "path": "/images/arredores/centro-integrado-de-cultura-cic-2.webp",
+      "source": "https://cms.visitefloripa.com.br/wp-content/uploads/2024/05/CIC-2-scaled.jpg",
+      "width": 900,
+      "height": 405
+    }
   },
   {
     "slug": "praia-do-cacupe",
@@ -432,7 +796,20 @@
     "tip": "Pare na orla para fotografar a baía; combine com Sambaqui no mesmo deslocamento pelo noroeste da ilha.",
     "manager": "",
     "group": "Outros bairros da ilha",
-    "photo": "/images/arredores/praia-do-cacupe.webp"
+    "photo": "/images/arredores/praia-do-cacupe.webp",
+    "history": "O Cacupé está voltado para a Baía Norte e para a margem continental. É uma extensão do passeio pela orla noroeste da ilha, com paisagem de enseada.",
+    "features": "Observe o encontro da margem curva com a água protegida da baía. O cenário difere da arrebentação das praias abertas do leste.",
+    "walk": "Fotografe da margem com a baía e o continente no fundo. Continue pela Estrada Haroldo Soares Glavan se for seguir em direção a Sambaqui.",
+    "question": "Como incluir Cacupé e Sambaqui na mesma tarde?",
+    "answer": "Organize as duas como paradas do mesmo deslocamento no noroeste da ilha, com tempo para caminhar em cada margem.",
+    "managerSource": "",
+    "publicShore": true,
+    "extraPhoto": {
+      "path": "/images/arredores/praia-do-cacupe-2.webp",
+      "source": "https://cms.visitefloripa.com.br/wp-content/uploads/2023/05/Praia-do-Cacupe-4_SITE.jpg",
+      "width": 900,
+      "height": 506
+    }
   },
   {
     "slug": "ponta-do-sambaqui",
@@ -447,7 +824,20 @@
     "tip": "Comece pelo acesso da Rodovia Rafael da Rocha Pires, observando os barcos e o contorno da baía da terra firme.",
     "manager": "",
     "group": "Outros bairros da ilha",
-    "photo": "/images/arredores/ponta-do-sambaqui.webp"
+    "photo": "/images/arredores/ponta-do-sambaqui.webp",
+    "history": "A ponta avança sobre a Baía Norte no bairro de Sambaqui. O passeio revela a relação das pequenas enseadas com as atividades de pesca e navegação da região.",
+    "features": "Observe os barcos e a mudança de ângulo sobre a baía conforme avança pelo acesso terrestre.",
+    "walk": "Enquadre a ponta e os barcos a partir da margem. Volte pela Rodovia Rafael da Rocha Pires para continuar a rota terrestre.",
+    "question": "O que priorizar se eu tiver apenas uma parada curta?",
+    "answer": "Siga primeiro até o ponto de vista da baía e volte pelo mesmo caminho, reservando a refeição para outra parada no bairro.",
+    "managerSource": "",
+    "publicShore": true,
+    "extraPhoto": {
+      "path": "/images/arredores/ponta-do-sambaqui-2.webp",
+      "source": "https://cms.visitefloripa.com.br/wp-content/uploads/2023/05/Ponta-do-Sambaqui-8_SITE.jpg",
+      "width": 900,
+      "height": 506
+    }
   },
   {
     "slug": "projeto-tamar",
@@ -462,7 +852,20 @@
     "tip": "Confira a programação do centro de visitantes e reserve parte do passeio para ler os painéis e observar os tanques.",
     "manager": "Fundação Projeto Tamar",
     "group": "Outros bairros da ilha",
-    "photo": "/images/arredores/projeto-tamar.webp"
+    "photo": "/images/arredores/projeto-tamar.webp",
+    "history": "O centro da Barra da Lagoa apresenta o trabalho de conservação de tartarugas marinhas realizado pelo Projeto Tamar.",
+    "features": "Comece pelos painéis para reconhecer as espécies e entender as ações de conservação, depois observe o movimento dos animais nos tanques.",
+    "walk": "Busque um ângulo que reduza reflexos perto dos tanques e siga as regras de fotografia do centro. A visita pode continuar pela orla da Barra.",
+    "question": "A visita funciona como passeio de praia?",
+    "answer": "O Tamar é uma visita a um centro com ingresso. Reserve tempo próprio para ele e faça a praia como outra etapa, perto dali.",
+    "managerSource": "",
+    "publicShore": false,
+    "extraPhoto": {
+      "path": "/images/arredores/projeto-tamar-2.webp",
+      "source": "https://cms.visitefloripa.com.br/wp-content/uploads/2023/05/Projeto-Tamar-4.jpeg",
+      "width": 900,
+      "height": 675
+    }
   },
   {
     "slug": "fortaleza-de-sao-jose-da-ponta-grossa",
@@ -477,7 +880,20 @@
     "tip": "Suba pelo acesso indicado da fortaleza e percorra os pátios, observando a relação entre as muralhas e a entrada da baía.",
     "manager": "Universidade Federal de Santa Catarina",
     "group": "Outros bairros da ilha",
-    "photo": "/images/arredores/fortaleza-de-sao-jose-da-ponta-grossa.webp"
+    "photo": "/images/arredores/fortaleza-de-sao-jose-da-ponta-grossa.webp",
+    "history": "A fortaleza do século XVIII faz parte do sistema defensivo da Ilha de Santa Catarina e é administrada pela UFSC.",
+    "features": "Observe como os pátios e as muralhas ocupam o terreno em níveis. A vista de cima mostra a posição estratégica na entrada da baía.",
+    "walk": "Do pátio ou trecho autorizado da muralha, enquadre as construções e a água ao fundo. Planeje a descida pelo acesso da Praia do Forte.",
+    "question": "A subida faz parte da visita?",
+    "answer": "Sim. A fortaleza fica numa elevação. Reserve tempo para a subida e consulte a UFSC sobre as condições de acesso antes da visita.",
+    "managerSource": "",
+    "publicShore": false,
+    "extraPhoto": {
+      "path": "/images/arredores/fortaleza-de-sao-jose-da-ponta-grossa-2.webp",
+      "source": "https://cms.visitefloripa.com.br/wp-content/uploads/2023/05/Forte-Sao-Jose-da-Ponta-Grossa-3_SITE.jpg",
+      "width": 900,
+      "height": 506
+    }
   },
   {
     "slug": "praia-da-joaquina",
@@ -492,6 +908,19 @@
     "tip": "Faça a primeira parada no acesso principal e observe a arrebentação da areia; siga as orientações dos guarda-vidas.",
     "manager": "",
     "group": "Outros bairros da ilha",
-    "photo": "/images/arredores/praia-da-joaquina.webp"
+    "photo": "/images/arredores/praia-da-joaquina.webp",
+    "history": "A Joaquina ganhou projeção como praia de surfe e está junto a um conjunto de dunas no leste da ilha. É um passeio de mar aberto, com outra paisagem em relação à baía da ponte.",
+    "features": "Da areia, compare o contorno rochoso dos costões com a arrebentação em mar aberto e veja como o vento trabalha a paisagem das dunas.",
+    "walk": "Use a faixa de areia para enquadrar a arrebentação e o costão. Saia pelo acesso principal para continuar o passeio pelas dunas pelos acessos permitidos.",
+    "question": "Posso encaixar ponte e Joaquina na mesma caminhada?",
+    "answer": "Planeje dois deslocamentos. A ponte fica no Centro e a Joaquina no leste da ilha; reserve tempo para o trajeto e a volta.",
+    "managerSource": "",
+    "publicShore": true,
+    "extraPhoto": {
+      "path": "/images/arredores/praia-da-joaquina-2.webp",
+      "source": "https://cms.visitefloripa.com.br/wp-content/uploads/2023/05/Praia-da-Joaquina-7.jpeg",
+      "width": 900,
+      "height": 405
+    }
   }
 ]

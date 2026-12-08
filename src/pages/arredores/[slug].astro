@@ -8,11 +8,11 @@ export function getStaticPaths() {
 }
 
 const { place } = Astro.props;
-const { slug, name, highlight, address, group, hours, price, manager, source, img, photo, coords, tip } = place;
+const { slug, name, highlight, address, group, hours, price, manager, source, img, photo, coords, tip, history, features, walk, question, answer, managerSource, publicShore, extraPhoto } = place;
 const path = `/arredores/${slug}/`;
 const title = `${name}: visita e como chegar | Florianópolis`;
 const origin = Astro.site!.origin;
-const map = 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(name + ', Florianópolis, SC');
+const map = 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent([name, address, 'Florianópolis, SC'].join(', '));
 const directions = 'https://www.google.com/maps/dir/?api=1&destination=' + encodeURIComponent(coords || address);
 const [latitude, longitude] = coords.split(',').map(Number);
 const access = group === 'Centro'
@@ -25,13 +25,14 @@ const nearby = places.filter(item => item.group === group && item.slug !== slug)
 const schema = [
   webPageSchema(origin, path, title, highlight),
   breadcrumbSchema(origin, [{ name: 'Início', path: '/' }, { name: 'Arredores', path: '/arredores/' }, { name, path }]),
-  { '@context': 'https://schema.org', '@type': 'TouristAttraction', name, description: highlight, url: new URL(path, origin).href, image: new URL(photo, origin).href, address, ...(coords && { geo: { '@type': 'GeoCoordinates', latitude, longitude } }), hasMap: map }
+  { '@context': 'https://schema.org', '@type': 'TouristAttraction', name, description: highlight, url: new URL(path, origin).href, image: [photo, ...(extraPhoto ? [extraPhoto.path] : [])].map(image => new URL(image, origin).href), address, ...(coords && { geo: { '@type': 'GeoCoordinates', latitude, longitude } }), hasMap: map }
 ];
 const faq = [
+  [question, answer],
   ['Onde fica?', address],
   ['Como chegar saindo da ponte?', access],
   ['Qual é o melhor ponto para começar?', tip],
-  ['Onde consultar horários e preços?', 'Abra a ficha do atrativo nas fontes da visita antes de sair, especialmente em feriados.'],
+  ['Onde consultar horários e preços?', [hours, price].filter(Boolean).join(' · ') || 'Use o contato na ficha do atrativo para planejar a visita.'],
   ['Como encaixar no roteiro da ponte?', group === 'Centro' ? 'Combine com outra parada no Centro e deixe a travessia para um trecho separado do passeio a pé.' : 'Separe a visita à ponte do deslocamento até este destino e confira a rota de volta com antecedência.']
 ];
 ---
@@ -41,7 +42,19 @@ const faq = [
     <p class="eyebrow mt-8">Florianópolis · {group}</p>
     <h1 class="mt-4 font-[Georgia] text-4xl md:text-6xl">{name}</h1>
     <p class="mt-6 max-w-3xl text-lg leading-8 text-slate-300">{highlight}</p>
-    <a class="mt-5 inline-block text-[#efbd8d] underline" href={map}>Abrir no Google Maps</a>
+    <a class="mt-5 inline-block text-[#efbd8d] underline" href={map}>Localizar {name} no Google Maps</a>
+  </section>
+  <section class="border-t border-white/10 bg-[#081721] pt-12">
+    <div class="container-shell">
+      <article class="panel rounded-3xl p-7">
+        <h2 class="font-[Georgia] text-3xl">Sobre {name}</h2>
+        <p class="mt-4 leading-8 text-slate-300">
+          {publicShore ? 'A Prefeitura de Florianópolis responde pela limpeza pública da orla, executada pela Comcap.' : <><strong class="text-white">Gestão e atendimento</strong> · {manager}.</>}
+        </p>
+        <p class="mt-3 max-w-4xl leading-8 text-slate-300">{history}</p>
+        {(managerSource || publicShore) && <a class="mt-3 inline-block text-[#efbd8d] underline" href={managerSource || 'https://strapi.redeplanejamento.pmf.sc.gov.br/uploads/Diagnostico_do_PMGIRS_Florianopolis_643aaa52b1.pdf#page=94'}>Fonte sobre a responsabilidade pelo local</a>}
+      </article>
+    </div>
   </section>
   <section class="border-y border-white/10 bg-[#081721] py-16">
     <div class="container-shell grid items-start gap-10 lg:grid-cols-2">
@@ -57,13 +70,17 @@ const faq = [
           <a class="mt-4 inline-block text-[#efbd8d] underline" href={source}>Ficha do atrativo no Visite Floripa</a>
         </article>
         <article class="panel rounded-3xl p-7">
+          <h2 class="font-[Georgia] text-2xl">O que observar</h2>
+          <p class="mt-4 leading-8 text-slate-300">{features}</p>
+        </article>
+        <article class="panel rounded-3xl p-7">
           <h2 class="font-[Georgia] text-2xl">Roteiro da visita</h2>
           <ol class="mt-4 list-decimal space-y-3 pl-5 leading-7 text-slate-300">
             <li>{access}</li>
             <li>{tip}</li>
-            <li>Escolha a próxima parada nos guias do mesmo setor da cidade ou trace o retorno pelo mapa.</li>
+            <li>{walk.split(/(?<=\.) (?=[A-ZÁÉÍÓÚ])/).at(-1)}</li>
           </ol>
-          <a class="mt-4 inline-block text-[#efbd8d] underline" href={directions}>Traçar rota até o endereço</a>
+          <a class="mt-4 inline-block text-[#efbd8d] underline" href={directions}>Traçar rota até {name}</a>
         </article>
       </div>
       <div>
@@ -71,6 +88,14 @@ const faq = [
           <img class="w-full rounded-3xl object-cover" src={photo} alt={name + ' em Florianópolis'} width="960" height="640" />
           <figcaption class="mt-3 text-sm text-slate-400">Foto de {name} · <a class="underline" href={img}>Imagem de origem</a> · <a class="underline" href={source}>Visite Floripa</a></figcaption>
         </figure>
+        {extraPhoto && <figure class="mt-8">
+          <img class="w-full rounded-3xl object-cover" src={extraPhoto.path} alt={name + ' em outra perspectiva'} width={extraPhoto.width} height={extraPhoto.height} loading="lazy" decoding="async" />
+          <figcaption class="mt-3 text-sm text-slate-400"><a class="underline" href={extraPhoto.source}>Foto de {name} no Visite Floripa</a></figcaption>
+        </figure>}
+        <article class="panel mt-8 rounded-3xl p-7">
+          <h2 class="font-[Georgia] text-2xl">Onde fotografar</h2>
+          <p class="mt-4 leading-8 text-slate-300">{walk}</p>
+        </article>
         <a class="mt-6 inline-block text-[#efbd8d] underline" href={map}>Consultar avaliações recentes no Google Maps</a>
       </div>
     </div>
