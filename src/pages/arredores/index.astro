@@ -1,0 +1,24 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import places from '../../data/arredores.json';
+---
+<BaseLayout title="O que visitar perto da Ponte Hercílio Luz | Florianópolis" description="Planeje um roteiro pelo Centro, pelo continente e por outros bairros de Florianópolis, com fotos e mapas de cada parada." path="/arredores/">
+  <section class="container-shell pt-36 pb-20">
+    <nav aria-label="Trilha de navegação"><a class="text-[#efbd8d]" href="/">Início</a> / Arredores</nav>
+    <h1 class="mt-6 font-[Georgia] text-4xl md:text-6xl">O que visitar perto da Ponte Hercílio Luz</h1>
+    <p class="mt-6 max-w-3xl text-lg text-slate-300">Explore as ruas do Centro a pé. Para os bairros continentais e os destinos mais afastados na ilha, planeje um deslocamento próprio.</p>
+    {['Centro', 'Continente', 'Outros bairros da ilha'].map(group => (
+      <section class="mt-12">
+        <h2 class="font-[Georgia] text-3xl">{group}</h2>
+        <ul class="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          {places.filter(place => place.group === group).map(place => (
+            <li class="panel rounded-3xl p-6">
+              <a class="text-xl text-[#efbd8d] underline" href={`/arredores/${place.slug}/`}>{place.name}</a>
+              <p class="mt-3 text-slate-300">{place.highlight}</p>
+            </li>
+          ))}
+        </ul>
+      </section>
+    ))}
+  </section>
+</BaseLayout>

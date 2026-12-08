@@ -9,11 +9,12 @@ interface Props {
   description: string;
   path?: string;
   imagePath?: string;
+  imageAlt?: string;
   schema?: Record<string, unknown> | Array<Record<string, unknown>>;
   noindex?: boolean;
 }
 
-const { title, description, path = '/', imagePath = '/images/ponte-hercilio-luz-hero.jpg', schema, noindex = false } = Astro.props;
+const { title, description, path = '/', imagePath = '/images/ponte-hercilio-luz-hero.jpg', imageAlt = 'Ponte Hercílio Luz, ponte pênsil no Centro de Florianópolis (Santa Catarina, Brasil)', schema, noindex = false } = Astro.props;
 const site = Astro.site;
 const canonical = site ? new URL(path, site).toString() : undefined;
 const ogImage = site ? new URL(imagePath, site).toString() : undefined;
@@ -45,12 +46,12 @@ const schemas = Array.isArray(schema) ? schema : schema ? [schema] : [];
     <meta property="og:description" content={description} />
     {canonical && <meta property="og:url" content={canonical} />}
     {ogImage && <meta property="og:image" content={ogImage} />}
-    {ogImage && <meta property="og:image:alt" content="Ponte Hercílio Luz, ponte pênsil no Centro de Florianópolis (Santa Catarina, Brasil)" />}
+    {ogImage && <meta property="og:image:alt" content={imageAlt} />}
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content={title} />
     <meta name="twitter:description" content={description} />
     {ogImage && <meta name="twitter:image" content={ogImage} />}
-    {ogImage && <meta name="twitter:image:alt" content="Ponte Hercílio Luz, ponte pênsil no Centro de Florianópolis (Santa Catarina, Brasil)" />}
+    {ogImage && <meta name="twitter:image:alt" content={imageAlt} />}
     {schemas.map((item) => <script is:inline type="application/ld+json" set:html={JSON.stringify(item)} />)}
     <script is:inline src="/analytics.js"></script>
     <script is:inline>

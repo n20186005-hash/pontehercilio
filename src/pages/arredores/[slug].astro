@@ -1,0 +1,87 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { breadcrumbSchema, webPageSchema } from '../../lib/schema';
+import places from '../../data/arredores.json';
+
+export function getStaticPaths() {
+  return places.map(place => ({ params: { slug: place.slug }, props: { place } }));
+}
+
+const { place } = Astro.props;
+const { slug, name, highlight, address, group, hours, price, manager, source, img, photo, coords, tip } = place;
+const path = `/arredores/${slug}/`;
+const title = `${name}: visita e como chegar | Florianópolis`;
+const origin = Astro.site!.origin;
+const map = 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(name + ', Florianópolis, SC');
+const directions = 'https://www.google.com/maps/dir/?api=1&destination=' + encodeURIComponent(coords || address);
+const [latitude, longitude] = coords.split(',').map(Number);
+const access = group === 'Centro'
+  ? 'Use o TICEN como referência de chegada ao Centro e trace o trecho final a pé pelo mapa.'
+  : group === 'Continente'
+    ? 'Saindo da ilha, planeje a travessia e siga pelo continente. Confira o itinerário de ônibus ou o trajeto de carro até o ponto marcado.'
+    : 'Reserve um deslocamento a partir do Centro. Confira a rota de ônibus ou de carro até o endereço e organize também a volta.';
+const nearby = places.filter(item => item.group === group && item.slug !== slug).slice(0, 3);
+const schema = [
+  webPageSchema(origin, path, title, highlight),
+  breadcrumbSchema(origin, [{ name: 'Início', path: '/' }, { name: 'Arredores', path: '/arredores/' }, { name, path }]),
+  { '@context': 'https://schema.org', '@type': 'TouristAttraction', name, description: highlight, url: new URL(path, origin).href, image: new URL(photo, origin).href, address, ...(coords && { geo: { '@type': 'GeoCoordinates', latitude, longitude } }), hasMap: map }
+];
+const faq = [
+  ['Onde fica?', address],
+  ['Como chegar saindo da ponte?', access],
+  ['Qual é o melhor ponto para começar?', tip],
+  ['Onde consultar horários e preços?', 'Abra a ficha do atrativo nas fontes da visita antes de sair, especialmente em feriados.'],
+  ['Como encaixar no roteiro da ponte?', group === 'Centro' ? 'Combine com outra parada no Centro e deixe a travessia para um trecho separado do passeio a pé.' : 'Separe a visita à ponte do deslocamento até este destino e confira a rota de volta com antecedência.']
+];
+---
+<BaseLayout {title} description={highlight} {path} imagePath={photo} imageAlt={name} {schema}>
+  <section class="container-shell pt-36 pb-14">
+    <nav aria-label="Trilha de navegação"><a class="text-[#efbd8d]" href="/">Início</a> / <a class="text-[#efbd8d]" href="/arredores/">Arredores</a> / {name}</nav>
+    <p class="eyebrow mt-8">Florianópolis · {group}</p>
+    <h1 class="mt-4 font-[Georgia] text-4xl md:text-6xl">{name}</h1>
+    <p class="mt-6 max-w-3xl text-lg leading-8 text-slate-300">{highlight}</p>
+    <a class="mt-5 inline-block text-[#efbd8d] underline" href={map}>Abrir no Google Maps</a>
+  </section>
+  <section class="border-y border-white/10 bg-[#081721] py-16">
+    <div class="container-shell grid items-start gap-10 lg:grid-cols-2">
+      <div class="space-y-8">
+        <article class="panel rounded-3xl p-7">
+          <h2 class="font-[Georgia] text-2xl">Informações da visita</h2>
+          <dl class="mt-4 space-y-4 text-slate-300">
+            <div><dt class="font-semibold text-white">Endereço</dt><dd>{address}</dd></div>
+            {manager && <div><dt class="font-semibold text-white">Gestão</dt><dd>{manager}</dd></div>}
+            {hours && <div><dt class="font-semibold text-white">Horários</dt><dd>{hours}</dd></div>}
+            {price && <div><dt class="font-semibold text-white">Ingresso</dt><dd>{price}</dd></div>}
+          </dl>
+          <a class="mt-4 inline-block text-[#efbd8d] underline" href={source}>Ficha do atrativo no Visite Floripa</a>
+        </article>
+        <article class="panel rounded-3xl p-7">
+          <h2 class="font-[Georgia] text-2xl">Roteiro da visita</h2>
+          <ol class="mt-4 list-decimal space-y-3 pl-5 leading-7 text-slate-300">
+            <li>{access}</li>
+            <li>{tip}</li>
+            <li>Escolha a próxima parada nos guias do mesmo setor da cidade ou trace o retorno pelo mapa.</li>
+          </ol>
+          <a class="mt-4 inline-block text-[#efbd8d] underline" href={directions}>Traçar rota até o endereço</a>
+        </article>
+      </div>
+      <div>
+        <figure>
+          <img class="w-full rounded-3xl object-cover" src={photo} alt={name + ' em Florianópolis'} width="960" height="640" />
+          <figcaption class="mt-3 text-sm text-slate-400">Foto de {name} · <a class="underline" href={img}>Imagem de origem</a> · <a class="underline" href={source}>Visite Floripa</a></figcaption>
+        </figure>
+        <a class="mt-6 inline-block text-[#efbd8d] underline" href={map}>Consultar avaliações recentes no Google Maps</a>
+      </div>
+    </div>
+  </section>
+  <section class="container-shell py-16">
+    <h2 class="font-[Georgia] text-3xl">Perguntas frequentes</h2>
+    <div class="mt-6 divide-y divide-white/10">
+      {faq.map(([question, answer]) => <details class="py-4"><summary class="cursor-pointer font-semibold">{question}</summary><p class="mt-3 text-slate-300">{answer}</p></details>)}
+    </div>
+    <nav class="mt-10 flex flex-wrap gap-5" aria-label="Outros atrativos">
+      {nearby.map(item => <a class="text-[#efbd8d] underline" href={`/arredores/${item.slug}/`}>{item.name}</a>)}
+      <a class="text-[#efbd8d] underline" href="/arredores/">Todos os atrativos</a>
+    </nav>
+  </section>
+</BaseLayout>
