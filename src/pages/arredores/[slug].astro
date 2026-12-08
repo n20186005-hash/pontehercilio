@@ -20,6 +20,7 @@ const access = group === 'Centro'
   : group === 'Continente'
     ? 'Saindo da ilha, planeje a travessia e siga pelo continente. Confira o itinerário de ônibus ou o trajeto de carro até o ponto marcado.'
     : 'Reserve um deslocamento a partir do Centro. Confira a rota de ônibus ou de carro até o endereço e organize também a volta.';
+const route = group === 'Centro' ? ['centro-historico-a-pe', 'Roteiro pelo Centro Histórico'] : group === 'Continente' ? ['coqueiros-itaguacu', 'Roteiro pela orla continental'] : undefined;
 const nearby = places.filter(item => item.group === group && item.slug !== slug).slice(0, 3);
 const schema = [
   webPageSchema(origin, path, title, highlight),
@@ -81,6 +82,7 @@ const faq = [
     </div>
     <nav class="mt-10 flex flex-wrap gap-5" aria-label="Outros atrativos">
       {nearby.map(item => <a class="text-[#efbd8d] underline" href={`/arredores/${item.slug}/`}>{item.name}</a>)}
+      {route && <a class="text-[#efbd8d] underline" href={`/arredores/#${route[0]}`}>{route[1]}</a>}
       <a class="text-[#efbd8d] underline" href="/arredores/">Todos os atrativos</a>
     </nav>
   </section>

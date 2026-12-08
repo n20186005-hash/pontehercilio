@@ -7,6 +7,31 @@ import places from '../../data/arredores.json';
     <nav aria-label="Trilha de navegação"><a class="text-[#efbd8d]" href="/">Início</a> / Arredores</nav>
     <h1 class="mt-6 font-[Georgia] text-4xl md:text-6xl">O que visitar perto da Ponte Hercílio Luz</h1>
     <p class="mt-6 max-w-3xl text-lg text-slate-300">Explore as ruas do Centro a pé. Para os bairros continentais e os destinos mais afastados na ilha, planeje um deslocamento próprio.</p>
+    <nav class="mt-6 flex flex-wrap gap-x-6 gap-y-2" aria-label="Roteiros de meio dia">
+      <a class="text-[#efbd8d] underline" href="#centro-historico-a-pe">Centro Histórico a pé</a>
+      <a class="text-[#efbd8d] underline" href="#coqueiros-itaguacu">Orla de Coqueiros a Itaguaçu</a>
+    </nav>
+    <div class="mt-10 grid gap-6 lg:grid-cols-2">
+      <section id="centro-historico-a-pe" class="panel scroll-mt-28 rounded-3xl p-7">
+        <h2 class="font-[Georgia] text-3xl">Centro Histórico a pé</h2>
+        <p class="mt-3 text-slate-300">Reserve de 3 a 4 horas, com uma pausa para comer e tempo para uma visita interna. Comece de manhã se quiser encontrar mais boxes abertos no Mercado.</p>
+        <ol class="mt-5 list-decimal space-y-4 pl-5 leading-7 text-slate-300">
+          <li>Comece no <a class="text-[#efbd8d] underline" href="/arredores/parque-da-luz/">Parque da Luz</a>, junto à cabeceira insular da ponte. Veja as torres do parque e siga pela Rua Felipe Schmidt em direção ao Centro.</li>
+          <li>Desça em direção à Rua Conselheiro Mafra. Atravesse o vão do <a class="text-[#efbd8d] underline" href="/arredores/mercado-publico/">Mercado Público</a> e faça a pausa para comer. A <a class="text-[#efbd8d] underline" href="/arredores/casa-da-alfandega/">Casa da Alfândega</a> fica ao lado e vale uma parada pelo artesanato catarinense.</li>
+          <li>Siga até a <a class="text-[#efbd8d] underline" href="/arredores/praca-xv-de-novembro/">Praça XV</a>. Passe pela figueira e suba até a <a class="text-[#efbd8d] underline" href="/arredores/catedral-de-nossa-senhora-do-desterro/">Catedral</a>. Observe a fachada da praça e consulte os horários se quiser entrar.</li>
+          <li>Se houver tempo para um museu, escolha entre o <a class="text-[#efbd8d] underline" href="/arredores/museu-historico-de-santa-catarina/">Palácio Cruz e Sousa</a>, na praça, e o <a class="text-[#efbd8d] underline" href="/arredores/museu-victor-meirelles/">Museu Victor Meirelles</a>, no sobrado da rua de mesmo nome. Termine no Centro, com retorno a pé ou pelo TICEN.</li>
+        </ol>
+      </section>
+      <section id="coqueiros-itaguacu" class="panel scroll-mt-28 rounded-3xl p-7">
+        <h2 class="font-[Georgia] text-3xl">Orla de Coqueiros a Itaguaçu</h2>
+        <p class="mt-3 text-slate-300">Reserve de 3 a 4 horas no continente, fora o deslocamento de ida e volta. Vindo do Centro, use ônibus ou carro até Coqueiros e organize a volta a partir da última parada.</p>
+        <ol class="mt-5 list-decimal space-y-4 pl-5 leading-7 text-slate-300">
+          <li>Comece no <a class="text-[#efbd8d] underline" href="/arredores/parque-de-coqueiros/">Parque de Coqueiros</a>, pela Avenida Engenheiro Max de Souza. Caminhe junto à água e aproveite a vista para a ilha.</li>
+          <li>Saia do parque em direção à Rua Desembargador Pedro Silva. Siga pelas calçadas da Via Gastronômica e faça uma pausa para almoço ou lanche antes de chegar à <a class="text-[#efbd8d] underline" href="/arredores/praia-de-itaguacu/">Praia de Itaguaçu</a>. Fotografe as pedras a partir da margem.</li>
+          <li>Se quiser prolongar o passeio, continue até o mirante da <a class="text-[#efbd8d] underline" href="/arredores/praia-das-palmeiras/">Praia das Palmeiras</a>. Para encurtar a caminhada, encerre em Itaguaçu e inicie a volta dali. Cada guia tem seu próprio mapa para organizar o retorno.</li>
+        </ol>
+      </section>
+    </div>
     {['Centro', 'Continente', 'Outros bairros da ilha'].map(group => (
       <section class="mt-12">
         <h2 class="font-[Georgia] text-3xl">{group}</h2>
