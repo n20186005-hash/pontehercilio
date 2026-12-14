@@ -1,0 +1,380 @@
+{
+  "parque-da-luz": {
+    "title": "Uma despedida da ilha",
+    "experience": "Comece com um café na Felipe Schmidt e guarde o último trecho da rua para fazer a pé. No jardim, procure a direção em que a rua parece continuar sobre a água. É uma boa maneira de entender a posição da ponte antes de cruzá-la.",
+    "when": "De manhã, comece aqui se pretende terminar no Mercado. À tarde, inverta a ordem para chegar à cabeceira com luz baixa.",
+    "choice": "Com vinte minutos, fique na alameda voltada para a torre. Se a prioridade é ver o vão inteiro de perfil, reserve a descida ao forte."
+  },
+  "forte-de-santana": {
+    "title": "Duas alturas para a mesma ponte",
+    "experience": "Escolha um ponto da margem de onde dê para ver a torre e o encontro do tabuleiro com a ilha. Depois procure esse mesmo ponto do alto do parque. A diferença de nível explica por que a descida leva mais tempo do que parece no mapa.",
+    "when": "Chegue com luz suficiente para voltar à parte alta. Em dia de vento, faça primeiro o trecho exposto junto à baía e termine sob as árvores.",
+    "choice": "Vale descer pela perspectiva da ponte mesmo com o interior fechado. Se a subida de volta pesar no roteiro, escolha só a cabeceira."
+  },
+  "mercado-publico": {
+    "title": "Do balcão ao prato",
+    "experience": "Antes de sentar no vão central, veja quais peixes aparecem nas bancas e procure os mesmos nomes no cardápio. Pergunte se o prato vem inteiro ou em filés e quais acompanhamentos já fazem parte da porção.",
+    "when": "Para ver as bancas em atividade, escolha a manhã. Se vier à noite pela cozinha, confirme o horário do box escolhido separadamente.",
+    "choice": "Em 45 minutos cabe um pastel e uma volta pelas alas. Para dividir uma sequência de frutos do mar, deixe a próxima visita sem hora marcada."
+  },
+  "praca-xv-de-novembro": {
+    "title": "Uma praça para se orientar",
+    "experience": "Dê uma volta por fora do jardim e identifique três portas diferentes para a história da cidade. A antiga Câmara apresenta a vida urbana, o palácio guarda os interiores de governo e a Catedral continua recebendo fiéis.",
+    "when": "Na hora de mais sol, faça uma pausa sob a figueira e escolha o interior aberto para a tarde. No início da manhã, aproveite a praça antes do movimento do comércio.",
+    "choice": "Se o tempo apertar, fique na borda de onde vê a igreja e o palácio. A volta completa vale para decidir qual dos dois visitar por dentro."
+  },
+  "catedral-de-nossa-senhora-do-desterro": {
+    "title": "Da praça à nave",
+    "experience": "Observe a altura da fachada do outro lado da Praça XV. Ao entrar, acompanhe a passagem da luz das janelas até o altar. Na saída, procure a figueira pelo vão da porta para reencontrar a escala da praça.",
+    "when": "Escolha um intervalo entre celebrações. Se ouvir o começo da missa, guarde a câmera e retome o circuito pela praça.",
+    "choice": "Uma parada curta funciona pela fachada. Quem quer observar a arte sacra deve reservar a parte mais tranquila do turno para o interior."
+  },
+  "casa-da-alfandega": {
+    "title": "Uma lembrança com endereço",
+    "experience": "Escolha duas peças feitas do mesmo material e compare acabamento e desenho. Pergunte de qual município vêm e como são produzidas. Para levar uma peça frágil, combine a embalagem antes de continuar pelo Centro.",
+    "when": "Entre antes do almoço se quiser conversar com calma. Deixe a compra para o fim do percurso caso ainda vá entrar em museus com bolsas pequenas.",
+    "choice": "Com pouco tempo, escolha uma técnica e siga até o Largo. Para procurar um presente, reserve a visita completa e leve as medidas da mala."
+  },
+  "capela-menino-deus": {
+    "title": "A cidade vista da subida",
+    "experience": "Na Rua Menino Deus, pare antes do último trecho e olhe para trás. O contraste entre o movimento do Centro e o conjunto religioso fica mais evidente na volta. Respeite a circulação de quem vai ao hospital.",
+    "when": "Prefira um período fresco e confirme o intervalo da capela antes de subir. O atendimento hospitalar segue outra rotina.",
+    "choice": "Vale o desvio para conhecer a ligação entre devoção e assistência na cidade. Para um passeio sem ladeiras, fique no entorno da Praça XV."
+  },
+  "capela-do-divino-espirito-santo": {
+    "title": "Uma capela na rotina da praça",
+    "experience": "Comece do outro lado da Praça Getúlio Vargas e procure a fachada entre as árvores. Ao se aproximar, observe como a entrada religiosa se integra ao conjunto da instituição. Use apenas os espaços abertos à visita.",
+    "when": "Se a intenção é entrar, programe o passeio pela abertura da capela. Para ver a fachada, escolha a manhã e continue pelos jardins.",
+    "choice": "Inclua a parada na volta pela Praça dos Bombeiros. Só vale fazer uma viagem exclusiva depois de confirmar a visita interna."
+  },
+  "casa-da-literatura-poeta-cruz-e-souza": {
+    "title": "Um poema no meio do Centro",
+    "experience": "Escolha um texto curto de Cruz e Sousa e leia um trecho em silêncio. Ao sair para a Praça XV, volte às imagens de luz, som e cor do poema. É um jeito de levar a leitura para fora da sala.",
+    "when": "Reserve a visita para uma pausa entre duas caminhadas. Em dia de atividade literária, confira se há inscrição e quanto tempo dura o encontro.",
+    "choice": "Meia hora basta para conhecer um autor. Se quiser participar da programação, deixe o palácio para outro turno."
+  },
+  "igreja-de-nossa-senhora-do-rosario": {
+    "title": "A escadaria e a irmandade",
+    "experience": "Observe o nome completo da igreja e procure referências a São Benedito. A história da irmandade negra dá outra dimensão ao percurso desde a antiga Desterro. Na descida, repare em como o eixo da rua conduz o olhar para a cidade.",
+    "when": "Suba com o piso seco. Se coincidir com uma celebração, deixe o espaço junto à porta livre para os fiéis.",
+    "choice": "A escadaria já rende uma parada entre a praça e o teatro. Para conhecer a nave, organize a caminhada em função da abertura."
+  },
+  "igreja-sao-francisco": {
+    "title": "Uma pausa na Rua Deodoro",
+    "experience": "Antes de entrar, atravesse pela faixa para ver o conjunto acima das vitrines. De perto, compare a moldura da porta com a das janelas superiores. Retome o caminho pelo comércio para perceber a mudança de ritmo.",
+    "when": "Aproveite um intervalo durante o expediente do Centro. Se houver cerimônia, faça primeiro a volta pelo Mercado.",
+    "choice": "É uma boa escolha para quem quer observar arquitetura sem sair das ruas comerciais. Com só uma visita religiosa no dia, escolha conforme o horário da celebração."
+  },
+  "igreja-presbiteriana": {
+    "title": "Outras tradições do Centro",
+    "experience": "Inclua a Visconde de Ouro Preto depois de conhecer os templos da Praça XV. Compare a forma das aberturas e a relação de cada entrada com a calçada. Se a visita for permitida, repare na disposição dos assentos em torno da palavra.",
+    "when": "Para uma visita cultural, consulte o atendimento da comunidade antes de sair. Os horários de culto servem a quem pretende acompanhar a reunião.",
+    "choice": "A fachada cabe numa caminhada pela região. Reserve mais tempo se a proposta for conhecer a história da comunidade com alguém da igreja."
+  },
+  "museu-da-escola-catarinense": {
+    "title": "Uma aula entre gerações",
+    "experience": "Cada pessoa do grupo pode escolher um objeto escolar e contar como fazia a mesma tarefa quando estudava. Procure diferenças na forma de escrever, guardar o material e organizar a sala. A conversa costuma render tanto quanto a exposição.",
+    "when": "Encaixe o museu à tarde, depois de percorrer a Saldanha Marinho. Grupos escolares devem combinar a recepção antes da viagem.",
+    "choice": "Se tiver 45 minutos, concentre a visita na memória da escola. Acrescente uma mostra temporária se puder ficar mais meia hora."
+  },
+  "museu-de-florianopolis": {
+    "title": "Onde ficava a água?",
+    "experience": "Diante de uma imagem antiga do Centro, identifique um prédio que ainda existe e tente localizar a margem da baía. Depois caminhe da Praça XV ao Largo da Alfândega para medir com os próprios passos a mudança na paisagem.",
+    "when": "Faça o museu antes do passeio pelas ruas. Se for terça-feira, confira o fechamento semanal e comece pelo palácio.",
+    "choice": "Escolha esta visita para entender a cidade e seus aterros. Para ver ambientes de época e pormenores decorativos, dê prioridade ao palácio."
+  },
+  "museu-do-homem-do-sambaqui": {
+    "title": "Ler uma camada de cada vez",
+    "experience": "Procure nas legendas a procedência dos materiais e compare objetos de lugares diferentes. Pergunte como a posição de uma peça no sambaqui ajuda a interpretar alimentação e ocupação do litoral. Evite tratar o acervo como uma coleção de curiosidades.",
+    "when": "Combine o horário com a instituição de ensino. Se houver intervalo ao meio-dia, escolha um turno que permita terminar a visita sem pressa.",
+    "choice": "Vale planejar uma manhã em torno do acervo para quem se interessa por arqueologia. Sem acesso confirmado, mantenha o passeio pelo Centro."
+  },
+  "museu-historico-de-santa-catarina": {
+    "title": "Um palácio visto de perto",
+    "experience": "Escolha um elemento que se repita, como portas ou ornamentos, e acompanhe suas variações de sala em sala. Na saída, compare a solenidade dos interiores com a fachada que dá para a praça.",
+    "when": "Comece pelo palácio se quiser ver os ambientes com calma antes do almoço. Na segunda, consulte a programação do Museu de Florianópolis como alternativa.",
+    "choice": "Com 45 minutos, percorra os ambientes principais. Para conhecer a vida do poeta que dá nome ao palácio, inclua a Casa da Literatura."
+  },
+  "museu-victor-meirelles": {
+    "title": "A distância certa para ver pintura",
+    "experience": "Olhe uma obra de longe para perceber a composição e aproxime-se até o limite permitido para observar a pincelada. Leia então a legenda e volte ao primeiro ponto. O que parecia um detalhe pode organizar a cena inteira.",
+    "when": "Escolha um intervalo de menor movimento entre atividades do museu. Em período de troca de exposição, confira quais salas recebem visitantes.",
+    "choice": "Uma obra vista com calma já justifica a parada para quem gosta de pintura. Para estudar a trajetória do artista, use a hora completa."
+  },
+  "teatro-alvaro-de-carvalho-tac": {
+    "title": "Uma noite na Marechal Guilherme",
+    "experience": "Faça o percurso desde a escadaria do Rosário ainda de dia e identifique a entrada do teatro. Se tiver ingresso, aproveite o intervalo antes da sessão para comer perto dali e voltar sem depender de outro deslocamento.",
+    "when": "A hora da apresentação orienta a noite. Confira a abertura das portas e as regras de entrada após o início no anúncio do espetáculo.",
+    "choice": "A visita externa leva poucos minutos. Para ver a sala em uso, some ao roteiro a duração da peça e a saída do público."
+  },
+  "praca-dos-bombeiros-getulio-vargas": {
+    "title": "Dois nomes para um encontro",
+    "experience": "Combine o encontro usando os dois nomes da praça e indique o lado da capela. Depois de percorrer o jardim, escolha uma das ruas do entorno para uma pausa de café e volte por outra face da quadra.",
+    "when": "No meio da tarde, procure o lado sombreado. Se a capela for a prioridade, use o horário dela para decidir a ordem.",
+    "choice": "É uma pausa prática entre visitas no Centro. Com meia hora, inclua a fachada da capela e uma volta pelo perímetro."
+  },
+  "praca-celso-ramos": {
+    "title": "Do bairro à beira-mar",
+    "experience": "Faça uma volta curta pelo jardim e escolha a saída voltada para a avenida. A passagem das ruas residenciais à orla muda a escala do passeio. Para encontrar alguém, marque uma esquina precisa da praça.",
+    "when": "No fim da tarde, aproveite a claridade para seguir até a orla. Se o vento estiver forte junto à água, prolongue a pausa no bairro.",
+    "choice": "Vale como intervalo na caminhada pela Agronômica. Para uma tarde de exposições, siga ao CIC com tempo para a programação."
+  },
+  "mirante-do-morro-da-cruz": {
+    "title": "Desenhar a ilha do alto",
+    "experience": "Localize primeiro o estreito entre ilha e continente. Siga com os olhos a linha das pontes e tente reconhecer o caminho que fez pelo Centro. Aponte depois para as duas baías antes de consultar o mapa.",
+    "when": "Olhe para o topo do morro ainda de baixo. Se a nuvem esconder as antenas, deixe a subida para depois e aproveite a orla.",
+    "choice": "Para se orientar na primeira viagem, vinte minutos com céu aberto rendem bastante. Para fotografar a mudança de luz, organize a volta antes de escurecer."
+  },
+  "parque-de-coqueiros": {
+    "title": "Um passeio no ritmo do bairro",
+    "experience": "Faça uma primeira volta junto à água e outra por dentro do parque. Se o grupo quiser caminhar em ritmos diferentes, escolha um ponto de reencontro na entrada e marque a hora de seguir para a Via Gastronômica.",
+    "when": "Pela manhã, combine a caminhada com café no bairro. No fim da tarde, termine perto do restaurante escolhido para evitar voltar pelo mesmo trecho.",
+    "choice": "Escolha o parque se o grupo precisa de espaço para circular. Para ver os blocos de pedra junto à água, reserve outra parada em Itaguaçu."
+  },
+  "praia-de-itaguacu": {
+    "title": "As pedras e as histórias da ilha",
+    "experience": "Antes de procurar a lenda das bruxas de Itaguaçu, tente reconhecer figuras nos blocos de granito. Depois, compare a narrativa popular com o contorno das pedras visto de outro ponto da orla.",
+    "when": "A maré muda a base visível dos blocos. Com água alta, observe da rua e deixe a caminhada pela areia para outra hora.",
+    "choice": "É a melhor parada deste trecho para quem gosta de histórias locais. Em meia hora dá para observar as pedras e seguir para uma refeição."
+  },
+  "praia-do-bom-abrigo": {
+    "title": "Um intervalo entre enseadas",
+    "experience": "Fique alguns minutos voltado para a abertura da enseada e procure a margem oposta. Depois mude de lado pela rua e veja como as pontas de terra alteram o recorte da baía. Passe pelas entradas públicas do bairro.",
+    "when": "Escolha a maré mais baixa se quiser caminhar na areia. Em fim de semana, antecipe a chegada para procurar o acesso com calma.",
+    "choice": "Funciona bem como pausa silenciosa depois de Itaguaçu. Para uma caminhada longa e contínua, use o parque de Coqueiros."
+  },
+  "praia-das-palmeiras": {
+    "title": "Uma pequena janela para a baía",
+    "experience": "Use a Rua das Palmeiras como referência para reencontrar a saída. Da areia, observe como as casas e a vegetação chegam perto da água. Volte à rua para mudar de praia sem depender da passagem pelas pedras.",
+    "when": "Com maré cheia, a faixa disponível diminui. Prefira o início do dia se quiser fazer uma pausa antes do almoço em Coqueiros.",
+    "choice": "Escolha esta enseada para uma parada breve no bairro. Se estiver de passagem e quiser apenas uma foto das pedras, priorize Itaguaçu."
+  },
+  "jardim-botanico-de-florianopolis": {
+    "title": "Um jardim para aprender nomes",
+    "experience": "Escolha uma planta identificada e leia a etiqueta antes de olhar as folhas de perto. Procure outra com formato parecido e compare os nomes. Com crianças, transforme a volta em uma busca por três texturas sem colher amostras.",
+    "when": "Faça os trechos abertos nas horas mais frescas e deixe as pausas para a sombra. Confira o dia de fechamento antes de ir pela Admar Gonzaga.",
+    "choice": "Em 45 minutos cabe um percurso de observação. Para uma caminhada mais imersa na mata, compare com o parque do Córrego Grande."
+  },
+  "parque-ecologico-corrego-grande": {
+    "title": "Ouvir a mata no meio da cidade",
+    "experience": "Ao sair da João Pio Duarte Silva, note até onde ainda ouve o trânsito. Pare num caminho autorizado e tente distinguir cantos em alturas diferentes da vegetação. Deixe os animais seguirem sem oferecer comida.",
+    "when": "Prefira uma manhã seca. Depois de chuva, pergunte na entrada quais caminhos estão liberados antes de decidir o circuito.",
+    "choice": "Escolha o parque para uma hora de sombra e observação. Se o interesse for identificar espécies com placas, combine com o Jardim Botânico em outro turno."
+  },
+  "centro-integrado-de-cultura-cic": {
+    "title": "Escolher uma sessão e uma mostra",
+    "experience": "Comece pela atividade com hora marcada e conte para trás o tempo livre. Escolha uma exposição que caiba nesse intervalo e confirme se a entrada da sala de cinema ou do teatro fica no mesmo setor.",
+    "when": "A programação de cada espaço vale mais que o horário geral do complexo. Para uma sessão à noite, visite as galerias antes de jantar.",
+    "choice": "Com uma hora, concentre-se em uma mostra. Com espetáculo, trate o CIC como destino do turno inteiro e reserve tempo para a bilheteria."
+  },
+  "praia-do-cacupe": {
+    "title": "A curva da costa em Cacupé",
+    "experience": "Escolha um acesso público à margem e observe a posição dos barcos em relação ao continente. Ao continuar pela estrada, procure outra abertura para a baía. As curvas revelam vistas diferentes mesmo num percurso curto.",
+    "when": "Chegue antes do pôr do sol para escolher o ponto com luz. Se for jantar em Santo Antônio, decida antes como fará o trecho entre bairros.",
+    "choice": "Vale para quem quer ver a baía sem uma longa caminhada. Para circular entre lojas e fachadas, reserve mais tempo em Santo Antônio."
+  },
+  "ponta-do-sambaqui": {
+    "title": "A ponta depois do almoço",
+    "experience": "Siga pela Rafael da Rocha Pires até a ponta e olhe de volta para o caminho percorrido. Procure as embarcações próximas da costa e compare com a linha dos morros ao fundo. Deixe livres os acessos de trabalho.",
+    "when": "Faça a caminhada antes de sentar à mesa se chegar tarde. Ao entardecer, verifique a volta de ônibus antes de prolongar a parada.",
+    "choice": "Reserve a ponta para ver a paisagem aberta da baía. Se o interesse principal for a arquitetura da freguesia, comece em Santo Antônio."
+  },
+  "projeto-tamar": {
+    "title": "Uma tartaruga de cada vez",
+    "experience": "Escolha uma espécie e acompanhe seu percurso pelos painéis e espaços de observação. Compare o formato do casco e da cabeça com outra espécie. Pergunte à equipe como os hábitos alimentares influenciam os riscos no litoral.",
+    "when": "Confira na chegada se há atividade educativa durante o turno. Organize a caminhada pelo canal em torno desse horário e verifique o fechamento de terça.",
+    "choice": "Com crianças, prefira uma hora sem pressa a duas praias no mesmo turno. Para acompanhar uma atividade, deixe mais meia hora livre."
+  },
+  "fortaleza-de-sao-jose-da-ponta-grossa": {
+    "title": "O caminho entre o alto e a baía",
+    "experience": "Comece pela vista e identifique a praia abaixo. Depois percorra os edifícios abertos e observe como os desníveis separam os espaços do conjunto. Na descida, procure a fortaleza da areia para inverter o ponto de vista.",
+    "when": "Escolha um período fresco para as rampas. Confirme a última entrada antes de almoçar na praia e proteja os pés para caminhar no piso irregular.",
+    "choice": "Se tiver só uma hora, comece pela fortaleza. Reserve a Praia do Forte para depois, quando já não depender da bilheteria."
+  },
+  "praia-da-joaquina": {
+    "title": "O desenho das dunas e das ondas",
+    "experience": "Da chegada à Joaquina, compare as linhas que o vento deixa na areia com as séries de ondas que chegam à praia. Para experimentar uma prancha nas dunas, pergunte onde a atividade é permitida e combine o tempo de aluguel.",
+    "when": "Faça o trecho de areia antes que esquente. Se o vento levantar areia, fique junto ao acesso da praia e observe o surfe de terra firme.",
+    "choice": "Uma hora basta para ver o mar e o movimento das pranchas. Para incluir as dunas, guarde a segunda hora e leve água."
+  },
+  "praia-brava": {
+    "title": "Um lugar na areia para ver o surfe",
+    "experience": "Escolha um ponto seco de onde dê para acompanhar uma onda desde a formação até a espuma. Repare em como os surfistas mudam de posição ao longo da praia e na moldura dos morros nas duas pontas.",
+    "when": "Saia cedo para evitar concentrar a chegada e a saída na mesma hora dos outros banhistas. Consulte a sinalização antes de entrar na água.",
+    "choice": "Escolha a Brava pelo mar aberto. Para almoçar em família e fazer uma caminhada mais urbana, combine com Ponta das Canas."
+  },
+  "praia-da-armacao": {
+    "title": "O mar de trabalho da Armação",
+    "experience": "Comece pelo entorno da igreja e siga até onde as embarcações ocupam a margem. Observe os nomes nos cascos e a mudança do mar de um lado para o outro da ponta. Deixe passagem para quem movimenta os barcos.",
+    "when": "Faça o percurso pela vila pela manhã e decida na ponte se ainda há tempo para o Matadeiro antes do almoço.",
+    "choice": "Uma hora rende uma boa volta pela vila. Se quiser atravessar e ficar na praia vizinha, reserve o turno inteiro."
+  },
+  "praia-da-barra-da-lagoa": {
+    "title": "Entre o canal e a arrebentação",
+    "experience": "Acompanhe da margem uma embarcação que se aproxima da saída do canal. Depois caminhe pela praia até que a ponte desapareça da vista. A venda de pescado e os restaurantes dão uma boa razão para voltar pelo bairro.",
+    "when": "De manhã, comece pela areia e deixe a margem para a hora do almoço. Mantenha distância das manobras no canal.",
+    "choice": "Escolha a Barra se quiser praia e refeição sem trocar de bairro. A Prainha compensa para quem ainda dispõe de tempo para cruzar a pé."
+  },
+  "praia-da-cachoeira-do-bom-jesus": {
+    "title": "Uma caminhada sem pressa pelo norte",
+    "experience": "Guarde o nome da rua por onde entrou e caminhe no sentido de Canasvieiras. Preste atenção em como o movimento aumenta perto dos acessos comerciais. Use uma saída pública para voltar ao bairro.",
+    "when": "Com maré baixa sobra mais espaço para caminhar. Em dia de muito sol, divida o passeio entre a areia e uma pausa nas ruas próximas.",
+    "choice": "Para caminhar em grupo, escolha um trecho de ida e volta. Para encerrar em Canasvieiras, combine o transporte de retorno antes de partir."
+  },
+  "praia-da-daniela": {
+    "title": "A língua de areia da Daniela",
+    "experience": "Observe o contorno da costa em direção ao Pontal. Compare a água do lado da baía com os trechos em que a vegetação chega à areia. Respeite as áreas protegidas e volte pelo caminho autorizado.",
+    "when": "Veja a maré antes de sair. Se a faixa seca começar a diminuir, volte ao acesso do bairro enquanto ainda há passagem confortável.",
+    "choice": "Para uma pausa curta, fique perto da Rua dos Girassóis. A caminhada em direção ao Pontal merece tempo de sobra para o retorno."
+  },
+  "praia-da-galheta": {
+    "title": "Do movimento da Mole à Galheta",
+    "experience": "A mudança começa ainda no caminho costeiro. Pare onde a vista se abre para a outra enseada e identifique por onde vai voltar. A Galheta tem tradição naturista, por isso mantenha a câmera longe das pessoas.",
+    "when": "Prefira tempo seco e boa visibilidade. Reserve luz para refazer a ligação com a Mole sem precisar acelerar no trecho de pedras.",
+    "choice": "Vale para quem procura uma praia com acesso a pé e aceita levar o necessário. Com pouco tempo, permaneça na Mole."
+  },
+  "praia-da-lagoinha-de-ponta-das-canas": {
+    "title": "O contorno da Lagoinha do Norte",
+    "experience": "Procure as duas extremidades da enseada logo na chegada e escolha a metade com mais espaço na areia. Para reunir o grupo depois de caminhar, use a saída da estrada como referência.",
+    "when": "Antecipe a chegada no verão. Se a enseada já estiver cheia, faça uma volta curta e deixe o almoço para Ponta das Canas.",
+    "choice": "É uma boa escolha para ficar perto da saída. Ao marcar o destino, inclua Ponta das Canas no nome para evitar a trilha da Lagoinha do Leste."
+  },
+  "praia-da-lagoinha-do-leste": {
+    "title": "Da trilha à lagoa atrás da praia",
+    "experience": "Quando chegar à areia, identifique o ponto de retorno antes de seguir em direção à lagoa. Observe o contraste entre a água abrigada e o oceano. Guarde parte do descanso para comer e reorganizar a mochila antes da subida.",
+    "when": "Comece cedo com previsão estável. Marque a hora limite de voltar ainda no início da trilha e encurte a permanência se a ida tomar mais tempo.",
+    "choice": "Dedique o dia ao percurso. Se só houver uma manhã ou se o terreno estiver encharcado, fique no Pântano do Sul."
+  },
+  "praia-da-solidao": {
+    "title": "O último trecho da estrada",
+    "experience": "Caminhe da área de chegada até a ponte sobre o Rio das Pacas e procure a entrada do caminho do Saquinho. Volte pela praia para ver como a encosta fecha a enseada. A ponte pode ser o fim do passeio.",
+    "when": "Escolha a manhã se houver chance de seguir a pé. Para uma visita à tarde, resolva o transporte de volta antes de descer à areia.",
+    "choice": "Fique na Solidão se preferir alternar praia e pausas curtas. A extensão ao Saquinho pede outro bloco de tempo."
+  },
+  "praia-de-canajure": {
+    "title": "Pequenas enseadas entre dois balneários",
+    "experience": "No caminho entre Canasvieiras e Jurerê, repare em como cada ponta esconde a faixa de areia seguinte. Escolha uma das enseadas para a pausa e refaça o acesso público usado na ida, sem cortar por terrenos particulares.",
+    "when": "Prefira maré baixa e piso seco. Se a água cobrir a passagem, recue pelo caminho conhecido e retome a visita em outro dia.",
+    "choice": "Compensa para quem gosta do percurso tanto quanto da praia. Com carrinho ou muita bagagem, escolha um acesso urbano em Jurerê."
+  },
+  "praia-de-canasvieiras": {
+    "title": "Da avenida ao mar",
+    "experience": "Desça a Avenida das Nações reparando em onde comprar água e onde pretende almoçar. Na areia, afaste-se algumas quadras do eixo principal e compare o movimento. Volte pela avenida para reencontrar o grupo.",
+    "when": "No verão, faça a volta mais longa cedo. Perto do almoço, permaneça no setor onde já escolheu a saída.",
+    "choice": "Funciona bem para um grupo que quer se dividir entre praia e comércio. Para caminhar mais longe, prossiga em direção à Cachoeira do Bom Jesus."
+  },
+  "praia-de-jurere": {
+    "title": "Um bairro visto da praia",
+    "experience": "Entre pela Avenida dos Salmões, caminhe algumas saídas pela areia e retorne pelas ruas do bairro. Observe como os jardins e os caminhos públicos organizam o acesso entre as casas e a praia.",
+    "when": "Para caminhar, escolha o começo da manhã. Se houver reserva de restaurante, localize a rua de saída antes de se instalar na areia.",
+    "choice": "Uma hora basta para comparar orla e bairro. Se o objetivo for patrimônio histórico, siga cedo para a fortaleza da Ponta Grossa."
+  },
+  "praia-de-ponta-das-canas": {
+    "title": "A curva da baía em Ponta das Canas",
+    "experience": "A partir da Deputado Fernando Viegas, escolha uma saída pública e procure os barcos junto à margem. Caminhe em direção à Cachoeira do Bom Jesus e observe a curva que liga os bairros. Deixe livre o acesso das embarcações.",
+    "when": "Prefira a maré mais baixa para caminhar. Se quiser conhecer também a Lagoinha, faça o deslocamento pelo bairro ainda com luz.",
+    "choice": "Fique nesta parte da baía para uma volta entre barcos e casas. Para ver a enseada do outro lado do morro, reserve uma parada separada na Lagoinha."
+  },
+  "praia-de-santo-antonio-de-lisboa": {
+    "title": "A freguesia antes do pôr do sol",
+    "experience": "Percorra as ruas junto à igreja e escolha uma fachada para rever mais tarde. Quando a luz baixar, volte pela margem e veja como mudaram as cores das paredes. Pergunte pelas peças de artesãos locais nas lojas abertas.",
+    "when": "Chegue com pelo menos uma hora de claridade para percorrer a vila antes de procurar mesa. Em dia nublado, dê mais tempo às lojas.",
+    "choice": "Vale mesmo sem pôr do sol para quem gosta de arquitetura e gastronomia. Para ver mais da costa, inclua Sambaqui antes do jantar."
+  },
+  "praia-do-campeche": {
+    "title": "A ilha vista da praia",
+    "experience": "Localize a Ilha do Campeche e caminhe paralelamente à água para perceber como muda a silhueta. Marque a saída usada na chegada, pois os acessos podem parecer iguais quando vistos de longe.",
+    "when": "A manhã favorece uma caminhada antes do calor. Se pretende embarcar, confirme com o operador o ponto de saída e as condições do passeio antes de se deslocar.",
+    "choice": "Uma visita à areia cabe em uma hora. Conhecer a ilha exige programação própria e não entra nesse tempo."
+  },
+  "praia-do-forte": {
+    "title": "Entre a fortaleza e as mesas da praia",
+    "experience": "Procure o conjunto histórico na encosta antes de escolher onde parar na areia. Depois da visita ao alto, volte à margem para comparar a escala dos edifícios com o desenho da ponta. Pergunte pelo pescado do dia.",
+    "when": "Se quiser entrar na fortaleza, suba antes de se acomodar para almoçar. Confira a maré para aproveitar melhor a areia depois.",
+    "choice": "A praia vale por si para um almoço junto à água. Com apenas uma hora e interesse em história, faça a visita ao conjunto primeiro."
+  },
+  "praia-do-gravata": {
+    "title": "A pausa antes da descida",
+    "experience": "No alto do caminho, procure a linha da pequena praia e observe quanto ainda falta descer. Tire alguns minutos para reconhecer o caminho de volta. Se o grupo estiver cansado, use a vista como ponto de retorno.",
+    "when": "Escolha uma manhã seca e evite começar a descida com pouca luz. Guarde água para o trecho de subida na volta.",
+    "choice": "O Gravatá vale pelo caminho costeiro. Se só houver tempo para uma parada de carro e uma volta na areia, escolha a Mole."
+  },
+  "praia-do-matadeiro": {
+    "title": "O outro lado da ponte da Armação",
+    "experience": "Atravesse a pé e espere a vista da vila dar lugar à enseada. Já na areia, volte o olhar para a entrada. É por ali que o grupo vai reencontrar a Armação para almoçar ou pegar o transporte.",
+    "when": "Deixe a travessia para o início do turno. Se chover, avalie o piso antes de continuar e mantenha a volta pela vila.",
+    "choice": "Duas horas permitem caminhar e descansar perto da entrada. A trilha longa para a Lagoinha do Leste exige outro planejamento."
+  },
+  "praia-do-mocambique": {
+    "title": "Uma praia para medir a distância a pé",
+    "experience": "Escolha uma entrada autorizada pela mata e registre o ponto de saída no mapa. Na areia, caminhe por tempo em vez de tentar alcançar a ponta distante. Observe a sequência de vegetação, dunas e oceano sem pisar na restinga.",
+    "when": "Prefira a manhã e verifique o vento. Começar contra a brisa ajuda a perceber logo se vale encurtar a caminhada.",
+    "choice": "Escolha Moçambique para apreciar uma faixa extensa de litoral. Se precisar de comércio junto da toalha, prefira a Barra da Lagoa."
+  },
+  "praia-do-morro-das-pedras": {
+    "title": "A costa onde o mar encontra as pedras",
+    "experience": "Observe a espuma de um ponto seco e afastado da arrebentação. Compare o som das ondas na areia com o das pedras e procure a continuidade da praia em direção ao Campeche.",
+    "when": "Com ondulação forte, mantenha o passeio nos acessos altos e recuados. Em dia claro, aproveite a manhã para reconhecer a costa.",
+    "choice": "Vale uma parada no caminho para a Armação. Para passar horas caminhando na areia, prefira o trecho mais extenso do Campeche."
+  },
+  "praia-do-pantano-sul": {
+    "title": "Um almoço na vila de pesca",
+    "experience": "Faça a volta pelos barcos antes de escolher restaurante. Pergunte de onde vem o peixe oferecido e se a porção é para compartilhar. Observe da margem a rotina das embarcações sem cruzar o espaço de trabalho.",
+    "when": "Chegue antes do pico do almoço. Se for começar a trilha da Lagoinha, inverta o programa e combine a refeição para a volta.",
+    "choice": "Escolha a vila para uma manhã curta no sul. Reserve a trilha para um dia em que possa sair cedo e voltar com claridade."
+  },
+  "praia-do-ribeirao-da-ilha": {
+    "title": "O caminho da ostra até a mesa",
+    "experience": "Da margem, procure as linhas de boias no mar. Pergunte no restaurante como é feita a colheita e compare dois preparos da mesma ostra. Depois caminhe junto ao casario da Freguesia para observar os detalhes das janelas.",
+    "when": "Chegue de dia para enxergar os cultivos. Se preferir jantar, faça a caminhada antes da reserva e confirme como voltar pela Baldicero Filomeno.",
+    "choice": "O Ribeirão merece um turno para quem gosta de cozinha local. Se estiver apenas de passagem para a Caieira, escolha entre a volta pelo casario e a refeição demorada."
+  },
+  "praia-do-santinho": {
+    "title": "Uma leitura das inscrições rupestres",
+    "experience": "Procure a sinalização do percurso arqueológico e leia os painéis antes de tentar reconhecer as figuras na rocha. Compare os desenhos respeitando o limite de observação. Não toque nem realce os sulcos.",
+    "when": "Escolha tempo seco para o trecho junto ao costão. Se o acesso estiver fechado, fique na praia e contemple as dunas a distância.",
+    "choice": "Quem se interessa por arqueologia deve separar a segunda hora para o percurso. Para uma volta breve, comece pela praia."
+  },
+  "praia-do-saquinho": {
+    "title": "A pé depois do Rio das Pacas",
+    "experience": "Na ponte, olhe para trás e identifique a saída da Solidão. Durante o caminho, repare nos trechos em que a praia desaparece atrás da encosta. Na chegada, respeite a privacidade das casas e mantenha-se no caminho público.",
+    "when": "Saia com o piso seco e guarde parte da manhã para refazer o trajeto. Leve água desde a Solidão e recolha tudo na volta.",
+    "choice": "O Saquinho recompensa quem gosta de andar entre morro e mar. Para ficar perto do carro, termine o passeio na Solidão."
+  },
+  "praia-dos-acores": {
+    "title": "Entre o bairro e a vila de pesca",
+    "experience": "Entre pela Rua das Esmeraldas e escolha o sentido do Pântano do Sul para acompanhar a mudança da orla. Observe quando surgem mais barcos na paisagem. Para retornar à mesma rua, marque a saída antes de caminhar.",
+    "when": "Aproveite a faixa mais larga na maré baixa. Se o almoço for na vila, combine se o grupo seguirá pela areia ou pela rua.",
+    "choice": "Para uma hora tranquila, faça uma volta curta pelo bairro. Para almoçar junto aos barcos, guarde tempo para o trecho seguinte."
+  },
+  "praia-dos-ingleses": {
+    "title": "O lado dos Ingleses voltado para as dunas",
+    "experience": "Comece pelo sul da praia e observe a passagem das construções para a paisagem de areia. Compare com o trecho comercial antes de escolher onde passar a manhã. Use os acessos indicados para preservar a vegetação.",
+    "when": "Chegue cedo para caminhar pelo setor sul antes que a areia aqueça. Reserve o meio do dia para uma refeição perto da saída escolhida.",
+    "choice": "Os Ingleses atendem bem quem precisa de serviços no bairro. Para conhecer as inscrições rupestres, siga por via pública ao Santinho."
+  },
+  "praia-dos-naufragados": {
+    "title": "O fim da estrada e o começo da mata",
+    "experience": "Na Caieira, confirme a entrada da trilha e identifique o ponto de retorno do transporte. Ao chegar à praia, reserve uma pausa para observar a abertura da Baía Sul antes de pensar em qualquer extensão do passeio.",
+    "when": "Saia cedo e conte com a volta a pé. Se cogitar barco, confirme a operação local sem depender dela para retornar antes de escurecer.",
+    "choice": "Vale reservar o turno longo para quem quer combinar mata e praia. Com apenas duas horas no sul, pare na Freguesia do Ribeirão."
+  },
+  "praia-mole": {
+    "title": "A praia vista da beira da areia",
+    "experience": "Escolha um ponto com vista para os dois morros e acompanhe a movimentação das pranchas. Depois caminhe na direção da Galheta para localizar o início do caminho e volte pela areia se quiser continuar perto dos serviços.",
+    "when": "De manhã, aproveite a praia antes do movimento da estrada. Se o vento aumentar, encurte a caminhada e deixe a pausa para a Lagoa.",
+    "choice": "Uma hora é suficiente para ver o surfe. Para incluir a Galheta, reserve outro período e leve só o que conseguir carregar na trilha."
+  },
+  "prainha-da-barra-da-lagoa": {
+    "title": "Uma travessia curta pelo canal",
+    "experience": "Da ponte, localize de que lado ficam os restaurantes e de que lado começa o caminho da Prainha. Atravesse sem bloquear a passagem. Na volta, pare na margem para observar os barcos e escolher onde comer.",
+    "when": "Prefira o começo da manhã, quando é mais fácil achar espaço na pequena faixa de areia. Se estiver cheia, retorne à praia principal.",
+    "choice": "Com 45 minutos, faça só a travessia e a pausa na enseada. Para continuar por outros caminhos da costa, reserve tempo à parte."
+  },
+  "lagoa-da-conceicao": {
+    "title": "Um café no Centrinho e uma volta pela água",
+    "experience": "Comece nas ruas do Centrinho, escolha onde parar para café e siga a pé até a margem. Observe de que lado sopra o vento pelo movimento da água. Volte pelas lojas ou prolongue o passeio na orla.",
+    "when": "Pela manhã, use a Lagoa como primeira parada antes da Joaquina. À tarde, volte das praias com tempo para caminhar antes do jantar.",
+    "choice": "Uma hora funciona para o Centrinho e a margem próxima. Para conhecer a Costa da Lagoa, planeje separadamente o embarque ou a caminhada."
+  }
+}
