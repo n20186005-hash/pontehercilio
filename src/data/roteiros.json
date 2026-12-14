@@ -1,0 +1,289 @@
+[
+  {
+    "slugs": [
+      "parque-da-luz",
+      "forte-de-santana",
+      "mercado-publico",
+      "casa-da-alfandega"
+    ],
+    "title": "Uma manhã entre a ponte e o antigo porto",
+    "time": "3 a 4 horas",
+    "body": "Comece na cabeceira insular, desça à margem para ver o forte e retome a direção do Centro pela Felipe Schmidt. Na altura do Mercado, escolha entre visitar primeiro os boxes ou atravessar o Largo para a galeria de artesanato.",
+    "note": "Se tiver só uma hora, fique na cabeceira e no forte. Para almoçar sem pressa, faça a visita à Alfândega antes de sentar à mesa.",
+    "stops": [
+      "parque-da-luz",
+      "forte-de-santana",
+      "casa-da-alfandega",
+      "mercado-publico"
+    ]
+  },
+  {
+    "slugs": [
+      "praca-xv-de-novembro",
+      "catedral-de-nossa-senhora-do-desterro",
+      "casa-da-literatura-poeta-cruz-e-souza",
+      "museu-de-florianopolis",
+      "museu-historico-de-santa-catarina"
+    ],
+    "title": "A Praça XV por dentro e por fora",
+    "time": "Meio dia",
+    "body": "Comece na sombra da figueira, veja as torres da Catedral e percorra o lado do palácio. Para escolher a visita interna, pense no que despertou curiosidade na caminhada. O Museu de Florianópolis mostra a cidade, enquanto o palácio aproxima você dos antigos ambientes de governo.",
+    "note": "Se houver atividade na Casa da Literatura, marque esse horário primeiro. A volta pela praça cabe antes ou depois do encontro.",
+    "stops": [
+      "praca-xv-de-novembro",
+      "catedral-de-nossa-senhora-do-desterro",
+      "museu-historico-de-santa-catarina",
+      "museu-de-florianopolis",
+      "casa-da-literatura-poeta-cruz-e-souza"
+    ]
+  },
+  {
+    "slugs": [
+      "capela-menino-deus",
+      "museu-da-escola-catarinense",
+      "museu-victor-meirelles"
+    ],
+    "title": "Do conjunto do Menino Deus às salas do Centro",
+    "time": "Uma manhã",
+    "body": "Visite o entorno da capela pela Rua Menino Deus. No caminho de volta ao Centro, reserve a parte mais longa para um museu. No MESC, o destaque é a antiga escola. No sobrado de Victor Meirelles, a experiência começa nas dimensões de uma casa.",
+    "note": "Se as duas exposições estiverem abertas e você quiser ver ambas, faça uma pausa entre elas. A caminhada até a Praça XV rende um bom encerramento.",
+    "stops": [
+      "capela-menino-deus",
+      "museu-da-escola-catarinense",
+      "museu-victor-meirelles",
+      "praca-xv-de-novembro"
+    ]
+  },
+  {
+    "slugs": [
+      "capela-do-divino-espirito-santo",
+      "igreja-de-nossa-senhora-do-rosario",
+      "igreja-sao-francisco",
+      "igreja-presbiteriana",
+      "teatro-alvaro-de-carvalho-tac",
+      "praca-dos-bombeiros-getulio-vargas"
+    ],
+    "title": "Escadarias, igrejas e um fim de tarde no teatro",
+    "time": "Meio dia",
+    "body": "Escolha um dos dois trechos. Para combinar caminhada e espetáculo, comece na Rua Deodoro, siga para a escadaria do Rosário e termine na Marechal Guilherme. Para um ritmo mais lento, explore a Visconde de Ouro Preto e o jardim da Praça dos Bombeiros.",
+    "note": "No segundo trecho, procure a capela do Divino junto à praça. Se houver uma celebração, faça a pausa no jardim e siga pelas fachadas.",
+    "stops": [
+      "igreja-sao-francisco",
+      "igreja-de-nossa-senhora-do-rosario",
+      "teatro-alvaro-de-carvalho-tac",
+      "igreja-presbiteriana",
+      "praca-dos-bombeiros-getulio-vargas",
+      "capela-do-divino-espirito-santo"
+    ]
+  },
+  {
+    "slugs": [
+      "museu-do-homem-do-sambaqui",
+      "praca-celso-ramos",
+      "mirante-do-morro-da-cruz",
+      "centro-integrado-de-cultura-cic"
+    ],
+    "title": "Uma tarde entre o Centro e a Agronômica",
+    "time": "Dois turnos",
+    "body": "Se houver visita agendada ao Museu do Homem do Sambaqui, comece pelo colégio. Depois, siga para a Beira-Mar Norte e faça uma pausa na Praça Celso Ramos. Escolha o programa da tarde conforme o tempo e a visibilidade.",
+    "note": "Com céu aberto, reserve o transporte de ida e volta ao mirante. Com nuvens baixas, faça uma sessão ou exposição no CIC e deixe a subida para outro dia.",
+    "stops": [
+      "museu-do-homem-do-sambaqui",
+      "praca-celso-ramos",
+      "mirante-do-morro-da-cruz",
+      "centro-integrado-de-cultura-cic"
+    ]
+  },
+  {
+    "slugs": [
+      "parque-de-coqueiros",
+      "praia-de-itaguacu",
+      "praia-do-bom-abrigo",
+      "praia-das-palmeiras"
+    ],
+    "title": "Um almoço entre as enseadas continentais",
+    "time": "3 a 4 horas",
+    "body": "Caminhe pelo parque antes de seguir para a Via Gastronômica. Depois de escolher o restaurante, reserve tempo para ver os blocos de Itaguaçu de dois ângulos. Para continuar, use as ruas do bairro entre uma enseada e outra.",
+    "note": "Se alguém do grupo quiser evitar subidas, escolha a margem do Bom Abrigo ou fique na calçada de Itaguaçu. O mirante das Palmeiras rende outra perspectiva para quem seguir pelo alto.",
+    "stops": [
+      "parque-de-coqueiros",
+      "praia-de-itaguacu",
+      "praia-das-palmeiras",
+      "praia-do-bom-abrigo"
+    ]
+  },
+  {
+    "slugs": [
+      "jardim-botanico-de-florianopolis",
+      "parque-ecologico-corrego-grande"
+    ],
+    "title": "Dois passeios verdes em bairros diferentes",
+    "time": "Meio dia ou dois passeios curtos",
+    "body": "No Itacorubi, reserve o primeiro trecho para as árvores e as placas do Jardim Botânico. No Córrego Grande, caminhe ouvindo as aves e compare os trechos de sombra. Inclua tempo de transporte entre os dois endereços.",
+    "note": "Com crianças pequenas, faça uma visita por manhã. Se chover, consulte as condições dos caminhos antes de sair para o segundo parque.",
+    "stops": [
+      "jardim-botanico-de-florianopolis",
+      "parque-ecologico-corrego-grande"
+    ]
+  },
+  {
+    "slugs": [
+      "praia-do-cacupe",
+      "ponta-do-sambaqui",
+      "praia-de-santo-antonio-de-lisboa"
+    ],
+    "title": "Uma tarde pelas comunidades da Baía Norte",
+    "time": "Da tarde ao pôr do sol",
+    "body": "Comece por uma parada curta em Cacupé e continue pela estrada até a Ponta do Sambaqui. Na volta, desembarque em Santo Antônio de Lisboa com luz suficiente para ver o casario antes de escolher onde jantar.",
+    "note": "Se sair tarde do Centro, vá direto a Santo Antônio. A volta pela igreja e pela margem já reúne arquitetura, barcos e uma vista aberta para o continente.",
+    "stops": [
+      "praia-do-cacupe",
+      "ponta-do-sambaqui",
+      "praia-de-santo-antonio-de-lisboa"
+    ]
+  },
+  {
+    "slugs": [
+      "projeto-tamar",
+      "praia-da-barra-da-lagoa",
+      "praia-do-mocambique",
+      "prainha-da-barra-da-lagoa"
+    ],
+    "title": "O canal da Barra e os dois lados da praia",
+    "time": "Meio dia a um dia",
+    "body": "Escolha entre a manhã no parque do Rio Vermelho, com caminhada no Moçambique, e uma visita ao Tamar no horário da atividade educativa. Depois, reúna o grupo para almoçar na Barra e siga pela margem até a ponte.",
+    "note": "Atravesse até a Prainha só se houver tempo para refazer o trajeto. Para sair do Moçambique rumo à Barra, use a estrada e conte o deslocamento à parte.",
+    "stops": [
+      "praia-do-mocambique",
+      "projeto-tamar",
+      "praia-da-barra-da-lagoa",
+      "prainha-da-barra-da-lagoa"
+    ]
+  },
+  {
+    "slugs": [
+      "fortaleza-de-sao-jose-da-ponta-grossa",
+      "praia-da-daniela",
+      "praia-de-jurere",
+      "praia-do-forte"
+    ],
+    "title": "Uma manhã na fortaleza e uma tarde de baía",
+    "time": "Um dia",
+    "body": "Saia de Jurerê em direção à fortaleza e encaixe a entrada nos pátios no horário de visita. Desça para almoçar na Praia do Forte. À tarde, escolha entre voltar às ruas de Jurerê e continuar pela estrada até a Daniela.",
+    "note": "Quem quer caminhar no pontal deve consultar a maré antes de decidir a ordem. Com a água alta, concentre o passeio na parte da Daniela junto ao bairro.",
+    "stops": [
+      "praia-de-jurere",
+      "fortaleza-de-sao-jose-da-ponta-grossa",
+      "praia-do-forte",
+      "praia-da-daniela"
+    ]
+  },
+  {
+    "slugs": [
+      "praia-da-joaquina",
+      "praia-da-galheta",
+      "praia-do-gravata",
+      "praia-mole",
+      "lagoa-da-conceicao"
+    ],
+    "title": "Da Lagoa ao mar aberto",
+    "time": "Dois turnos",
+    "body": "Use o Centrinho para o café e escolha um único eixo para a tarde. Joaquina combina dunas e surfe. A Mole permite uma extensão a pé até a Galheta. Para o Gravatá, dedique o turno à trilha e à volta pela encosta.",
+    "note": "Se quiser embarcar para a Costa da Lagoa, consulte o barco de retorno antes de acrescentar praia. Com apenas um turno livre, escolha entre a travessia e o oceano.",
+    "stops": [
+      "lagoa-da-conceicao",
+      "praia-da-joaquina",
+      "praia-mole",
+      "praia-da-galheta",
+      "praia-do-gravata"
+    ]
+  },
+  {
+    "slugs": [
+      "praia-brava",
+      "praia-da-cachoeira-do-bom-jesus",
+      "praia-da-lagoinha-de-ponta-das-canas",
+      "praia-de-canajure",
+      "praia-de-canasvieiras",
+      "praia-de-ponta-das-canas"
+    ],
+    "title": "Duas maneiras de passar o dia no norte",
+    "time": "Um dia",
+    "body": "Para caminhar com serviços próximos, comece em Canasvieiras e siga pela areia até Cachoeira do Bom Jesus. Para comparar pequenas enseadas, use Ponta das Canas como base, visite a Lagoinha e cruze o morro por estrada até a Brava.",
+    "note": "Canajurê funciona melhor como saída separada pelo lado de Jurerê. Confira a maré antes da trilha e deixe uma parte do turno livre para voltar ao acesso.",
+    "stops": [
+      "praia-de-canasvieiras",
+      "praia-da-cachoeira-do-bom-jesus",
+      "praia-de-ponta-das-canas",
+      "praia-da-lagoinha-de-ponta-das-canas",
+      "praia-brava",
+      "praia-de-canajure"
+    ]
+  },
+  {
+    "slugs": [
+      "praia-da-armacao",
+      "praia-da-lagoinha-do-leste",
+      "praia-da-solidao",
+      "praia-do-matadeiro",
+      "praia-do-pantano-sul",
+      "praia-do-saquinho",
+      "praia-dos-acores"
+    ],
+    "title": "Escolha uma dupla de praias no sul",
+    "time": "Meio dia a um dia",
+    "body": "Para uma volta curta, caminhe da Armação ao Matadeiro. Para unir pesca e gastronomia, faça o trecho entre os Açores e o Pântano do Sul. Com tempo firme e disposição para trilha, siga da Solidão ao Saquinho e volte pela mesma ponte.",
+    "note": "A Lagoinha do Leste merece um dia próprio. Comece cedo no Pântano do Sul e planeje a volta pela trilha antes de decidir quanto tempo ficar na praia.",
+    "stops": [
+      "praia-da-armacao",
+      "praia-do-matadeiro",
+      "praia-dos-acores",
+      "praia-do-pantano-sul",
+      "praia-da-solidao",
+      "praia-do-saquinho",
+      "praia-da-lagoinha-do-leste"
+    ]
+  },
+  {
+    "slugs": [
+      "praia-do-campeche",
+      "praia-do-morro-das-pedras"
+    ],
+    "title": "Uma manhã olhando para a Ilha do Campeche",
+    "time": "Meio dia",
+    "body": "Comece pelo acesso central do Campeche. Faça uma caminhada curta com a ilha à vista e volte ao ponto de chegada. Depois, siga pelo bairro até o Morro das Pedras para observar a mudança da praia aberta para o costão.",
+    "note": "A travessia de barco para a ilha exige outra programação. Se tiver embarque reservado, deixe o Morro das Pedras para um dia sem hora marcada.",
+    "stops": [
+      "praia-do-campeche",
+      "praia-do-morro-das-pedras"
+    ]
+  },
+  {
+    "slugs": [
+      "praia-do-ribeirao-da-ilha",
+      "praia-dos-naufragados"
+    ],
+    "title": "Da Caieira às mesas da Freguesia",
+    "time": "Um dia",
+    "body": "Siga cedo pela Rodovia Baldicero Filomeno até a Caieira da Barra do Sul. Faça o percurso de ida e volta a Naufragados enquanto há bastante luz. Na volta de carro ou ônibus, pare no núcleo histórico do Ribeirão da Ilha.",
+    "note": "Confira o horário da cozinha antes de contar com almoço tardio. Se a prioridade for provar ostras e caminhar entre as casas antigas, reserve só a Freguesia para o turno.",
+    "stops": [
+      "praia-dos-naufragados",
+      "praia-do-ribeirao-da-ilha"
+    ]
+  },
+  {
+    "slugs": [
+      "praia-do-santinho",
+      "praia-dos-ingleses"
+    ],
+    "title": "Do costão do Santinho ao comércio dos Ingleses",
+    "time": "Meio dia",
+    "body": "Comece no canto sul do Santinho com tempo para ler os painéis sobre as inscrições. Depois da caminhada pela praia, retorne à via de acesso e siga de ônibus ou carro para a região comercial dos Ingleses.",
+    "note": "Se estiver hospedado nos Ingleses, faça o caminho inverso e reserve a luz da tarde para observar o relevo das pedras. Confira o horário de acesso ao percurso arqueológico antes de sair.",
+    "stops": [
+      "praia-do-santinho",
+      "praia-dos-ingleses"
+    ]
+  }
+]

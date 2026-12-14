@@ -1,0 +1,884 @@
+{
+  "parque-da-luz": {
+    "stories": [
+      {
+        "title": "Seguir a torre entre as árvores",
+        "body": "Comece onde a copa das árvores ainda esconde o tabuleiro. Conforme o caminho se abre, aparecem primeiro os cabos e depois o espaço entre a estrutura e a água. Vale fazer a mesma alameda nos dois sentidos."
+      },
+      {
+        "title": "Imaginar a cidade antes da travessia",
+        "body": "Quando a área era um cemitério, a ponte ainda não fazia parte da paisagem. Olhe para as ruas que chegam ao parque e tente imaginar o que significava chegar a esta margem quando a viagem continuava de barco."
+      }
+    ],
+    "next": "forte-de-santana",
+    "connection": "Desça à orla para ver de baixo a estrutura que acabou de observar entre as árvores."
+  },
+  "forte-de-santana": {
+    "stories": [
+      {
+        "title": "Ler a curva do estreito",
+        "body": "Junto à muralha, olhe primeiro ao longo da margem, depois para a costa oposta. A distância curta entre os dois lados ajuda a explicar por que este trecho da antiga Desterro mereceu uma fortificação."
+      },
+      {
+        "title": "Comparar a pedra e o aço",
+        "body": "Escolha um ponto de onde a linha baixa do forte fique sob a treliça da ponte. Siga com os olhos o caminho de um barco sob o vão e, acima dele, o percurso de quem atravessa por terra."
+      }
+    ],
+    "next": "parque-da-luz",
+    "connection": "Suba até o parque se quiser terminar à sombra e ver os cabos na altura da cabeceira."
+  },
+  "mercado-publico": {
+    "stories": [
+      {
+        "title": "Procurar o antigo porto entre os boxes",
+        "body": "Entre pelo lado da Conselheiro Mafra e percorra uma ala antes de procurar mesa. Nas bancas de peixe, compare as espécies à venda com as que aparecem nos cardápios. Perguntar o que chegou no dia é uma boa maneira de escolher o almoço."
+      },
+      {
+        "title": "Montar um almoço para dividir",
+        "body": "Uma porção de peixe e um pastel de camarão, quando disponíveis, permitem provar preparos diferentes. Antes de pedir, veja se o preço é por peso ou por prato e pergunte o que acompanha a porção. Deixe as compras para a saída."
+      }
+    ],
+    "next": "casa-da-alfandega",
+    "connection": "Atravesse o Largo depois do almoço para ver onde as mercadorias do antigo porto passavam pela fiscalização."
+  },
+  "praca-xv-de-novembro": {
+    "stories": [
+      {
+        "title": "Encontrar o centro da praça pela sombra",
+        "body": "Dê uma volta pela borda da copa da figueira. De perto, os galhos ocupam quase todo o campo de visão. Alguns passos para fora da sombra revelam as fachadas que delimitam o jardim e a inclinação do terreno."
+      },
+      {
+        "title": "Fazer um giro pela antiga Desterro",
+        "body": "Use a praça como uma bússola. Localize a Catedral, o palácio e a antiga Câmara. Em poucos minutos você identifica os espaços da vida religiosa, do governo estadual e da administração da cidade."
+      }
+    ],
+    "next": "museu-de-florianopolis",
+    "connection": "Entre na antiga Câmara para comparar a praça de hoje com a história da cidade."
+  },
+  "catedral-de-nossa-senhora-do-desterro": {
+    "stories": [
+      {
+        "title": "Ver as torres acima da figueira",
+        "body": "Suba devagar pelo jardim. No início, as árvores recortam a fachada. Perto da entrada, as torres saem do campo de visão e o portal passa a dominar a cena. Guarde a vista mais ampla para a descida."
+      },
+      {
+        "title": "Acompanhar o eixo da nave",
+        "body": "Em horário de visita, permaneça alguns instantes perto da porta. Observe como as fileiras de bancos conduzem o olhar até o altar e como a luz lateral muda a aparência dos detalhes. Durante cerimônias, concentre o passeio no exterior."
+      }
+    ],
+    "next": "museu-historico-de-santa-catarina",
+    "connection": "Atravesse a praça e compare a simetria da Catedral com a ornamentação do palácio."
+  },
+  "casa-da-alfandega": {
+    "stories": [
+      {
+        "title": "Reconstituir o caminho das mercadorias",
+        "body": "Do Largo, procure a linha de portas e janelas e volte o olhar para as duas alas do Mercado. Imagine esse espaço com a água mais próxima, quando desembarque, fiscalização e venda faziam parte da mesma rotina portuária."
+      },
+      {
+        "title": "Escolher uma peça pela técnica",
+        "body": "Na galeria, procure dois trabalhos feitos do mesmo material. Examine uma borda, uma emenda ou o avesso com autorização de quem atende. Pergunte a cidade de origem da peça para ligar o objeto à região onde foi produzido."
+      }
+    ],
+    "next": "mercado-publico",
+    "connection": "Se quiser comer, regresse pelo Largo e procure mesa no vão do Mercado."
+  },
+  "capela-menino-deus": {
+    "stories": [
+      {
+        "title": "Distinguir a capela do hospital",
+        "body": "Antes de procurar a entrada, observe da calçada como o templo se encaixa no conjunto. A proximidade das portas ajuda a entender a ligação histórica entre o trabalho da irmandade, o cuidado com doentes e a devoção religiosa."
+      },
+      {
+        "title": "Reconhecer a devoção ao Senhor dos Passos",
+        "body": "Procure as referências ao Senhor Jesus dos Passos nos avisos e nas imagens da capela. Se houver pessoas em oração, deixe a conversa sobre o que viu para a volta pela Rua Menino Deus."
+      }
+    ],
+    "next": "catedral-de-nossa-senhora-do-desterro",
+    "connection": "Continue em direção à Praça XV para comparar o ambiente íntimo da capela com a escala da Catedral."
+  },
+  "capela-do-divino-espirito-santo": {
+    "stories": [
+      {
+        "title": "Descobrir a capela a partir do jardim",
+        "body": "Chegue pelo lado oposto da praça e procure a fachada entre os troncos. Ao cruzar o jardim, observe como o pequeno edifício ganha destaque mesmo cercado por construções maiores. A melhor vista aparece antes de alcançar a calçada."
+      },
+      {
+        "title": "Seguir as marcas da irmandade",
+        "body": "Na entrada, procure o nome da Irmandade do Divino Espírito Santo e os avisos da comunidade. Eles ajudam a entender como a vida da capela se prolonga para além do horário das celebrações."
+      }
+    ],
+    "next": "praca-dos-bombeiros-getulio-vargas",
+    "connection": "Volte pelo jardim e escolha um banco de onde ainda se veja o portal."
+  },
+  "casa-da-literatura-poeta-cruz-e-souza": {
+    "stories": [
+      {
+        "title": "Ler um poema no cenário da cidade",
+        "body": "Leve alguns versos de Cruz e Sousa para ler antes de entrar. Escolha uma imagem do poema e procure na praça uma cor, um som ou um contraste de luz que combine com ela. É uma boa atividade para fazer em dupla."
+      },
+      {
+        "title": "Escolher entre encontro e visita livre",
+        "body": "Uma leitura pública pede tempo para ouvir até o fim. Para uma passagem breve, consulte antes a programação e reserve a pausa na praça para conversar sobre os livros e autores apresentados pela Casa."
+      }
+    ],
+    "next": "museu-historico-de-santa-catarina",
+    "connection": "Compare as duas homenagens ao poeta. O Palácio abriga o museu histórico, em outro espaço."
+  },
+  "igreja-de-nossa-senhora-do-rosario": {
+    "stories": [
+      {
+        "title": "Subir pela história da irmandade",
+        "body": "Antes da escadaria, procure o nome completo da irmandade ligada a Nossa Senhora do Rosário e São Benedito. A referência aos Homens Pretos situa a igreja na história das comunidades negras que construíram a vida religiosa de Desterro."
+      },
+      {
+        "title": "Olhar para a rua do alto",
+        "body": "Faça uma pausa no alto dos degraus sem bloquear a porta. A rua se abre abaixo da fachada e mostra o caminho de chegada. Se a subida for difícil, o pé da escadaria oferece a melhor leitura do conjunto."
+      }
+    ],
+    "next": "teatro-alvaro-de-carvalho-tac",
+    "connection": "Siga pela Marechal Guilherme antes de uma sessão no teatro. Deixe margem para a entrada do público."
+  },
+  "igreja-sao-francisco": {
+    "stories": [
+      {
+        "title": "Avistar o portal entre as lojas",
+        "body": "Na Rua Deodoro, caminhe primeiro pela calçada oposta. Entre vitrines e placas comerciais, procure o ritmo das janelas da igreja. Quando estiver diante da entrada, observe como a fachada acompanha de perto o movimento da rua."
+      },
+      {
+        "title": "Seguir o percurso de uma ordem religiosa",
+        "body": "Procure na identificação do templo a referência à Ordem Terceira de São Francisco da Penitência. Ao voltar para a rua, compare essa implantação com a das igrejas que se abrem sobre praças ou escadarias."
+      }
+    ],
+    "next": "mercado-publico",
+    "connection": "Continue pelo comércio do Centro até o Mercado para fazer uma pausa à mesa."
+  },
+  "igreja-presbiteriana": {
+    "stories": [
+      {
+        "title": "Observar o templo na escala da rua",
+        "body": "Percorra um trecho da Visconde de Ouro Preto antes de parar em frente à igreja. A sequência de casas permite comparar a altura das aberturas, a largura dos lotes e a posição da entrada em relação ao passeio."
+      },
+      {
+        "title": "Conhecer a comunidade pelo calendário",
+        "body": "Leia os avisos de atividades e identifique quais encontros são abertos a visitantes. Para quem estuda a história religiosa da cidade, vale separar uma pergunta sobre a formação da comunidade antes de combinar a visita."
+      }
+    ],
+    "next": "capela-do-divino-espirito-santo",
+    "connection": "Siga para a Praça Getúlio Vargas e compare o templo de rua com a pequena capela junto ao jardim."
+  },
+  "museu-da-escola-catarinense": {
+    "stories": [
+      {
+        "title": "Experimentar a sala de aula de outra época",
+        "body": "Escolha um objeto escolar e imagine como um aluno o usava. Observe onde ficava o professor, de onde vinha a luz e quanto espaço havia entre as carteiras. Com crianças, peça que desenhem a própria sala para comparar."
+      },
+      {
+        "title": "Percorrer a antiga Escola Normal",
+        "body": "Nos corredores, acompanhe a sequência das portas e o caminho entre as salas. O edifício formava professores. Essa informação muda a visita quando se imagina alguém aprendendo ali a organizar uma turma inteira."
+      }
+    ],
+    "next": "museu-victor-meirelles",
+    "connection": "Complete a manhã com um sobrado de escala doméstica e uma exposição de arte."
+  },
+  "museu-de-florianopolis": {
+    "stories": [
+      {
+        "title": "Distinguir as funções da antiga Câmara e Cadeia",
+        "body": "Do lado de fora, repare na disposição das aberturas. Ao entrar, procure na exposição como o edifício reunia a administração da cidade e o encarceramento. Essa combinação ajuda a entender a autoridade municipal na antiga Desterro."
+      },
+      {
+        "title": "Investigar o que mudou na orla",
+        "body": "Escolha uma imagem antiga do Centro e use a Praça XV para se orientar. Procure a posição da água em relação às construções. Ao sair, percorra parte desse caminho para perceber quanto a paisagem urbana mudou."
+      }
+    ],
+    "next": "casa-da-alfandega",
+    "connection": "Continue até a Alfândega para procurar no Largo as marcas da antiga frente portuária."
+  },
+  "museu-do-homem-do-sambaqui": {
+    "stories": [
+      {
+        "title": "Ler as camadas de um sambaqui",
+        "body": "Comece pelas explicações sobre como as conchas, os sedimentos e os objetos se acumularam. A posição de um vestígio em relação aos demais ajuda a contar a história do lugar onde foi encontrado."
+      },
+      {
+        "title": "Comparar achados pela procedência",
+        "body": "Escolha duas peças semelhantes e leia primeiro o local de origem. Só depois compare as formas e os materiais. Se estiver com uma turma, cada dupla pode apresentar um achado e explicar qual pista usou para interpretá-lo."
+      }
+    ],
+    "next": "museu-de-florianopolis",
+    "connection": "Para continuar a história da ocupação da ilha, reserve outro turno para o museu da cidade."
+  },
+  "museu-historico-de-santa-catarina": {
+    "stories": [
+      {
+        "title": "Descobrir o palácio por partes",
+        "body": "Comece pela fachada inteira a partir do jardim. À medida que se aproxima, procure um ornamento que se repete nas janelas e outro que marca a entrada principal. Essa diferença ajuda a reconhecer o caminho reservado às recepções."
+      },
+      {
+        "title": "Imaginar uma recepção de governo",
+        "body": "Nos ambientes abertos, acompanhe a passagem entre portas, escadas e salas. Observe onde uma comitiva poderia esperar e em que ponto se abria uma vista para a praça. Deixe tempo para olhar também os pisos e tetos."
+      }
+    ],
+    "next": "casa-da-literatura-poeta-cruz-e-souza",
+    "connection": "Se o nome do palácio despertou curiosidade, procure a programação literária dedicada ao poeta."
+  },
+  "museu-victor-meirelles": {
+    "stories": [
+      {
+        "title": "Conhecer o sobrado antes das obras",
+        "body": "Comece pela relação entre a casa e a calçada. Procure as janelas do pavimento superior e imagine o trecho de cidade que se via delas. Essa escala doméstica acompanha a visita ao lugar onde nasceu o artista."
+      },
+      {
+        "title": "Dar cinco minutos a uma pintura",
+        "body": "Veja primeiro as grandes áreas de luz. Aproxime-se para descobrir quais contornos são precisos e quais parecem se desfazer. Depois leia a legenda e volte à distância inicial para perceber o que mudou na sua interpretação."
+      }
+    ],
+    "next": "museu-da-escola-catarinense",
+    "connection": "Siga para o MESC se quiser comparar a casa do artista com a arquitetura de uma escola."
+  },
+  "teatro-alvaro-de-carvalho-tac": {
+    "stories": [
+      {
+        "title": "Fazer a volta antes de abrir a sala",
+        "body": "Chegue à Marechal Guilherme com tempo para ver a fachada de longe. Observe por onde o público se aproxima e localize a bilheteria antes da fila. Em dia sem espetáculo, combine esse trecho com a escadaria do Rosário."
+      },
+      {
+        "title": "Observar a sala antes de apagar a luz",
+        "body": "Do assento indicado no ingresso, repare na distância entre a plateia e o palco. Compare a visão frontal com o ângulo das laterais e observe como o público se distribui pelos níveis da sala."
+      }
+    ],
+    "next": "igreja-de-nossa-senhora-do-rosario",
+    "connection": "Se a sessão for à noite, visite primeiro a igreja ainda com luz e termine no teatro."
+  },
+  "praca-dos-bombeiros-getulio-vargas": {
+    "stories": [
+      {
+        "title": "Cruzar as diagonais do jardim",
+        "body": "Entre por uma ponta e acompanhe o movimento de quem atravessa a praça. Na volta, faça o contorno por fora. O caminho mais longo revela a relação entre as árvores, a capela e as ruas comerciais do entorno."
+      },
+      {
+        "title": "Escolher uma pausa no caminho do Centro",
+        "body": "Se estiver a pé desde a Praça XV, use a sombra para decidir até onde seguir. Quem viaja com crianças pode transformar a pausa numa busca pela fachada da capela entre as copas."
+      }
+    ],
+    "next": "capela-do-divino-espirito-santo",
+    "connection": "Atravesse o jardim até a capela para encerrar o circuito sem precisar mudar de bairro."
+  },
+  "praca-celso-ramos": {
+    "stories": [
+      {
+        "title": "Passar do jardim à Beira-Mar",
+        "body": "Comece do lado em que as árvores abafam o som do trânsito. Conforme a avenida se aproxima, observe a mudança de escala entre os caminhos de bairro, os edifícios altos e a frente aberta para a baía."
+      },
+      {
+        "title": "Planejar um trecho curto de orla",
+        "body": "Escolha antecipadamente um cruzamento para voltar ao jardim. Assim dá para sair da sombra por alguns minutos, ver a linha da costa e retornar ao mesmo ponto sem acrescentar uma caminhada longa à tarde."
+      }
+    ],
+    "next": "centro-integrado-de-cultura-cic",
+    "connection": "Com mais tempo, siga pela região da Agronômica até o CIC e escolha uma exposição."
+  },
+  "mirante-do-morro-da-cruz": {
+    "stories": [
+      {
+        "title": "Localizar a ilha pelo desenho das baías",
+        "body": "Antes de usar o zoom, procure a passagem mais estreita entre as duas margens. Siga as pontes até o Centro e compare a largura da água ao norte e ao sul. É um bom ponto para entender o mapa da viagem."
+      },
+      {
+        "title": "Encontrar a ponte pela silhueta",
+        "body": "Entre os tabuleiros que cruzam o canal, procure as torres e os cabos curvos da Hercílio Luz. Se as nuvens passarem baixas, espere uma abertura e comece pela parte da cidade que estiver mais nítida."
+      }
+    ],
+    "next": "parque-da-luz",
+    "connection": "Depois de descer, retome a mesma vista do nível da rua na cabeceira da ponte."
+  },
+  "parque-de-coqueiros": {
+    "stories": [
+      {
+        "title": "Reconhecer o Centro do lado continental",
+        "body": "Tente localizar do outro lado da baía um prédio ou morro que viu durante a manhã na ilha. Caminhe até a curva seguinte e procure de novo o mesmo ponto para perceber como a perspectiva muda."
+      },
+      {
+        "title": "Dividir a orla em trechos",
+        "body": "Para sair com um grupo de ritmos diferentes, escolha uma pausa junto à água e deixe o restante da volta como opção. Se todos quiserem almoçar juntos, terminem na saída voltada para a Via Gastronômica."
+      }
+    ],
+    "next": "praia-de-itaguacu",
+    "connection": "Prossiga pela Desembargador Pedro Silva até as pedras de Itaguaçu, com uma pausa para comer no caminho."
+  },
+  "praia-de-itaguacu": {
+    "stories": [
+      {
+        "title": "Procurar figuras nos blocos de pedra",
+        "body": "Escolha duas pedras que pareçam encostadas uma na outra. Dê alguns passos pela calçada até abrir uma faixa de água entre elas. É assim que o conjunto muda de desenho mesmo numa caminhada curta."
+      },
+      {
+        "title": "Comparar as marcas da maré",
+        "body": "Observe a faixa escura perto da base de cada bloco. Na maré mais baixa, os contornos aparecem quase inteiros. Com a água alta, as pontas parecem ilhas minúsculas. A comparação rende uma segunda visita na volta do almoço."
+      }
+    ],
+    "next": "praia-das-palmeiras",
+    "connection": "Suba ao mirante das Palmeiras para trocar a vista rente à água por uma visão da encosta."
+  },
+  "praia-do-bom-abrigo": {
+    "stories": [
+      {
+        "title": "Seguir a curva da enseada",
+        "body": "Caminhe pela margem até que as casas mais próximas apareçam de perfil. A curva cria uma sucessão de pequenos planos entre os telhados e a baía. Compare a altura deles com a dos prédios da ilha."
+      },
+      {
+        "title": "Fazer uma pausa longe da Via Gastronômica",
+        "body": "Depois do movimento de Coqueiros, deixe alguns minutos para ouvir a água e observar o bairro. Se estiver com pouco tempo, escolha apenas uma das extremidades e volte à rua pelo acesso que já conhece."
+      }
+    ],
+    "next": "praia-de-itaguacu",
+    "connection": "Na volta, pare em Itaguaçu para observar como a presença dos blocos de pedra muda a paisagem."
+  },
+  "praia-das-palmeiras": {
+    "stories": [
+      {
+        "title": "Ler a enseada do alto",
+        "body": "No mirante, siga primeiro a linha da encosta até o encontro com a água. Depois procure a outra margem da baía. A diferença entre os dois planos ajuda a perceber como a praia cabe num recuo pequeno do litoral."
+      },
+      {
+        "title": "Escolher o ponto de retorno",
+        "body": "Se veio pela orla de Itaguaçu, este é um bom limite para a caminhada. Antes de descer, calcule o esforço da volta e decida se prefere reencontrar o grupo na rua ou perto da água."
+      }
+    ],
+    "next": "praia-do-bom-abrigo",
+    "connection": "Reserve mais uma parada para a curva residencial do Bom Abrigo se estiver explorando o continente de carro."
+  },
+  "jardim-botanico-de-florianopolis": {
+    "stories": [
+      {
+        "title": "Descobrir um jardim acima do chão",
+        "body": "Escolha um tronco com plantas crescendo em alturas diferentes. Procure onde as raízes se apoiam e como as folhas se abrem em direção à luz. Repita a observação numa árvore de trecho mais ensolarado."
+      },
+      {
+        "title": "Montar um caderno de folhas",
+        "body": "Escolha três árvores e desenhe apenas o contorno de cada folha, sem colher nada. Anote os nomes disponíveis nas placas e tente identificar as árvores na volta usando somente os desenhos."
+      }
+    ],
+    "next": "parque-ecologico-corrego-grande",
+    "connection": "Para continuar ao ar livre, compare as alamedas do jardim com os caminhos de mata do Córrego Grande."
+  },
+  "parque-ecologico-corrego-grande": {
+    "stories": [
+      {
+        "title": "Escutar a mudança entre mata e clareira",
+        "body": "Na entrada de um trecho sombreado, pare um minuto para distinguir o som das folhas do canto das aves. Repita a pausa numa abertura do caminho. É uma maneira simples de descobrir onde há mais atividade sem sair da trilha."
+      },
+      {
+        "title": "Fazer uma caminhada de observação em família",
+        "body": "Peça a cada pessoa que procure uma cor ou uma textura diferente na vegetação. Troquem as descobertas na clareira seguinte e usem o mesmo percurso na volta para encontrar o que passou despercebido."
+      }
+    ],
+    "next": "jardim-botanico-de-florianopolis",
+    "connection": "Deixe o Jardim Botânico para outro turno se quiser explorar também as árvores identificadas do Itacorubi."
+  },
+  "centro-integrado-de-cultura-cic": {
+    "stories": [
+      {
+        "title": "Escolher uma sala pela programação",
+        "body": "Comece pelo evento com hora marcada. Localize a sala, confira a duração e use o intervalo disponível para escolher uma exposição próxima. Se o grupo se dividir, marque o reencontro na área comum antes do início da sessão."
+      },
+      {
+        "title": "Aproximar cinema e artes visuais",
+        "body": "Após uma exposição, escolha uma cor ou um enquadramento que ficou na memória. Durante o filme, procure uma cena que use o mesmo recurso. Essa comparação dá um assunto para a conversa na saída."
+      }
+    ],
+    "next": "praca-celso-ramos",
+    "connection": "Se chegar cedo à Agronômica, faça uma pausa ao ar livre antes de entrar no centro cultural."
+  },
+  "praia-do-cacupe": {
+    "stories": [
+      {
+        "title": "Percorrer as pequenas curvas da baía",
+        "body": "Escolha duas entradas públicas próximas à estrada. Em uma delas, observe a costa de frente. Na outra, olhe ao longo da margem para perceber como os morros escondem as casas da enseada seguinte."
+      },
+      {
+        "title": "Esperar a mudança de luz no continente",
+        "body": "Chegue antes de o sol baixar para identificar os relevos da outra margem. Acompanhe a mudança de cor da água e procure o momento em que os morros começam a se separar em silhuetas."
+      }
+    ],
+    "next": "praia-de-santo-antonio-de-lisboa",
+    "connection": "Siga pela estrada para terminar a tarde entre as fachadas e os restaurantes de Santo Antônio."
+  },
+  "ponta-do-sambaqui": {
+    "stories": [
+      {
+        "title": "Acompanhar os barcos na mudança de direção",
+        "body": "Comece pela parte da margem em que as embarcações parecem alinhadas. Caminhe em direção à ponta até ver os espaços entre elas e repare em como os cabos mantêm cada barco em sua posição."
+      },
+      {
+        "title": "Identificar a costa que acabou de percorrer",
+        "body": "Olhe de volta para as enseadas da Baía Norte. Se veio de Santo Antônio, tente reconhecer o traçado da viagem pelos morros que avançam sobre a água. Faça o retorno pela estrada ainda com luz."
+      }
+    ],
+    "next": "praia-de-santo-antonio-de-lisboa",
+    "connection": "Pare na vila para jantar e compare a vista aberta da ponta com a margem junto à igreja."
+  },
+  "projeto-tamar": {
+    "stories": [
+      {
+        "title": "Aprender a distinguir as tartarugas",
+        "body": "Antes de olhar os nomes nos tanques, escolha duas características mostradas nos painéis, como o contorno do casco e o formato da cabeça. Observe um animal até que ele mude de posição e tente reconhecer a espécie."
+      },
+      {
+        "title": "Seguir o trabalho de conservação até a praia",
+        "body": "Procure nas explicações do centro uma ameaça ligada à atividade humana e uma medida de proteção. Com crianças, levem essa pergunta até a Barra e conversem sobre o que cada pessoa pode fazer com os resíduos do passeio."
+      }
+    ],
+    "next": "praia-da-barra-da-lagoa",
+    "connection": "Continue até o canal e a praia para observar a ligação entre a comunidade pesqueira e o oceano."
+  },
+  "fortaleza-de-sao-jose-da-ponta-grossa": {
+    "stories": [
+      {
+        "title": "Entender a posição da fortaleza",
+        "body": "Ao subir, note em que momento o mar volta a aparecer entre os edifícios. Do alto, acompanhe a abertura da Baía Norte até o continente e imagine o percurso de uma embarcação que se aproximava da ilha."
+      },
+      {
+        "title": "Percorrer os diferentes níveis dos pátios",
+        "body": "Escolha um ponto baixo e outro mais alto no percurso permitido. Compare a vista das construções e o espaço ocupado pelo mar em cada um. Reserve parte da visita para ler a identificação dos edifícios antes da descida."
+      }
+    ],
+    "next": "praia-do-forte",
+    "connection": "Desça para a praia e olhe de volta para a encosta que acabou de percorrer."
+  },
+  "praia-da-joaquina": {
+    "stories": [
+      {
+        "title": "Ler as ondas com os surfistas",
+        "body": "Escolha um surfista que esteja esperando a série e acompanhe a onda desde o momento em que ele começa a remar. Na série seguinte, procure a mesma linha de espuma em relação às pedras da praia."
+      },
+      {
+        "title": "Ir do oceano à areia das dunas",
+        "body": "Volte pelo acesso principal e separe tempo para as dunas. Observe as pequenas cristas desenhadas pelo vento e a diferença de esforço ao caminhar sobre areia solta depois de andar junto à água."
+      }
+    ],
+    "next": "lagoa-da-conceicao",
+    "connection": "Termine no Centrinho da Lagoa para comer e comparar a água abrigada com o mar da Joaquina."
+  },
+  "praia-brava": {
+    "stories": [
+      {
+        "title": "Ver a onda atravessar a enseada",
+        "body": "Comece no meio da praia e observe onde a primeira faixa de espuma se forma. Acompanhe a onda na direção de um dos morros. Na série seguinte, veja como os surfistas se posicionam antes de começar a remar."
+      },
+      {
+        "title": "Caminhar entre as sombras dos morros",
+        "body": "Escolha o canto onde a sombra já chega à areia e compare a cor da água ali com a parte iluminada. Na volta, procure um ponto em que a encosta esconda os edifícios da avenida."
+      }
+    ],
+    "next": "praia-da-lagoinha-de-ponta-das-canas",
+    "connection": "Atravesse o morro pela estrada para conhecer a pequena enseada da Lagoinha do Norte."
+  },
+  "praia-da-armacao": {
+    "stories": [
+      {
+        "title": "Ligar a igreja à rotina dos pescadores",
+        "body": "Saia do entorno da igreja em direção à frente marítima. Repare na distância curta entre as casas e as canoas. O caminho ajuda a entender como a vila se organizou em torno das atividades ligadas ao mar."
+      },
+      {
+        "title": "Comparar as águas da Ponta das Campanhas",
+        "body": "Observe onde os barcos ficam abrigados e procure a linha de ondas do outro lado. Depois acompanhe a saída de água da lagoa até a ponte. É ali que o passeio muda de uma volta pela vila para uma caminhada entre praias."
+      }
+    ],
+    "next": "praia-do-matadeiro",
+    "connection": "Cruze a ponte de pedestres e reserve tempo para percorrer o Matadeiro e voltar à Armação."
+  },
+  "praia-da-barra-da-lagoa": {
+    "stories": [
+      {
+        "title": "Seguir um barco até a foz",
+        "body": "Escolha um trecho da margem onde seja possível ver a curva do canal. Acompanhe a passagem de uma embarcação pelas casas até que ela apareça diante da água aberta. Deixe livres os pontos de desembarque."
+      },
+      {
+        "title": "Escolher entre duas escalas de praia",
+        "body": "Da foz, olhe para a extensa linha de areia que segue rumo ao Moçambique. Se preferir uma caminhada pelas ruelas, faça o caminho inverso até a ponte. Do outro lado, as casas quase escondem a entrada da pequena enseada."
+      }
+    ],
+    "next": "prainha-da-barra-da-lagoa",
+    "connection": "Atravesse o canal sem trocar de estacionamento e procure a passagem pública para a Prainha."
+  },
+  "praia-da-cachoeira-do-bom-jesus": {
+    "stories": [
+      {
+        "title": "Caminhar sem perceber a divisa dos bairros",
+        "body": "Saia da Rua do Paraíso na direção de Canasvieiras. A areia continua enquanto o movimento das ruas e a quantidade de embarcações vão mudando. Use o trapiche ao longe para orientar o sentido da caminhada."
+      },
+      {
+        "title": "Escolher um trecho para a família",
+        "body": "Faça primeiro uma volta curta perto da entrada. Veja onde há espaço quando a maré avança e quanto é preciso andar para voltar à rua. Se estiver com crianças pequenas, monte a base perto dessa saída."
+      }
+    ],
+    "next": "praia-de-canasvieiras",
+    "connection": "Continue até o comércio de Canasvieiras se quiser terminar a caminhada com uma refeição."
+  },
+  "praia-da-daniela": {
+    "stories": [
+      {
+        "title": "Seguir a ponta sem perder a saída",
+        "body": "Comece onde as casas ainda aparecem por trás da areia. Caminhe até que a vegetação passe a dominar a margem e observe a curva do pontal a partir daí. Na volta, procure a abertura por onde entrou."
+      },
+      {
+        "title": "Descobrir o papel da restinga",
+        "body": "Observe os pequenos montes de areia presos entre os ramos das plantas. Compare esse desenho com a superfície lisa perto da água. Use os corredores de acesso do bairro para ver os dois ambientes sem pisar na vegetação."
+      }
+    ],
+    "next": "praia-do-forte",
+    "connection": "Faça o deslocamento por estrada para ver a baía do lado da fortaleza."
+  },
+  "praia-da-galheta": {
+    "stories": [
+      {
+        "title": "Acompanhar a mudança de paisagem desde a Mole",
+        "body": "Ao deixar o canto norte da Mole, repare no ponto em que o movimento dos quiosques fica para trás. Quando a trilha se abre, procure a faixa clara entre a vegetação do morro e o mar."
+      },
+      {
+        "title": "Observar a largura variável da enseada",
+        "body": "Compare o espaço para caminhar no centro e perto das pedras. Se a água chegar à vegetação, volte pelo trecho livre. Para registrar a paisagem com privacidade, escolha um enquadramento fechado nas encostas."
+      }
+    ],
+    "next": "praia-mole",
+    "connection": "Regresse pelo mesmo caminho e deixe o lanche para o setor de serviços da Mole."
+  },
+  "praia-da-lagoinha-de-ponta-das-canas": {
+    "stories": [
+      {
+        "title": "Encontrar os dois limites da Lagoinha",
+        "body": "Da parte central da praia, siga com os olhos os dois costões até a água. A pequena distância entre eles deixa a forma da enseada especialmente clara. Use uma canoa como referência para comparar as proporções."
+      },
+      {
+        "title": "Conhecer a praia no ritmo da vila",
+        "body": "Observe a faixa por onde os moradores levam os barcos até a água. Escolha uma pausa fora desse corredor. Se for almoçar em Ponta das Canas, programe a saída antes de desmontar tudo na hora de maior movimento."
+      }
+    ],
+    "next": "praia-brava",
+    "connection": "Escolha a Brava para a segunda parada se quiser ver o lado oceânico do morro."
+  },
+  "praia-da-lagoinha-do-leste": {
+    "stories": [
+      {
+        "title": "Reconhecer a lagoa antes de chegar à areia",
+        "body": "Durante a descida, aproveite as aberturas da trilha para distinguir a faixa de areia entre o oceano e a lagoa. Identifique por onde o caminho chega à praia. Essa referência fica menos óbvia quando se olha da água para a mata."
+      },
+      {
+        "title": "Reservar a melhor parte do dia para a margem",
+        "body": "Depois de descansar, caminhe até a água da lagoa e observe as curvas que ela desenha atrás da praia. Se a ida demorou mais que o previsto, fique nesse trecho e guarde as forças para a subida de volta."
+      }
+    ],
+    "next": "praia-do-pantano-sul",
+    "connection": "Volte à vila pela trilha de ida. Deixe a refeição no Pântano do Sul para depois da caminhada."
+  },
+  "praia-da-solidao": {
+    "stories": [
+      {
+        "title": "Acompanhar o Rio das Pacas",
+        "body": "Comece na ponte e procure o curso do rio entre a vegetação e a praia. Visto de baixo, o encontro entre a encosta e a areia ajuda a reconhecer o lugar em que a estrada dá passagem ao caminho do Saquinho."
+      },
+      {
+        "title": "Usar as ilhas como referência",
+        "body": "Escolha uma ilha no horizonte e caminhe até que ela pareça se aproximar de uma das pontas da praia. Na volta, observe como o mesmo recorte se separa novamente do morro. É uma brincadeira que cabe numa visita curta."
+      }
+    ],
+    "next": "praia-do-saquinho",
+    "connection": "Se ainda estiver cedo e o caminho estiver seco, planeje a ida e volta ao Saquinho a partir da ponte."
+  },
+  "praia-de-canajure": {
+    "stories": [
+      {
+        "title": "Procurar uma praia dentro da outra",
+        "body": "Da primeira faixa de areia, observe os blocos que separam os pequenos recantos. Quando a água baixa, surgem passagens e novas linhas de areia. Escolha o trecho que permite voltar sem depender de atravessar as pedras."
+      },
+      {
+        "title": "Olhar a baía entre as rochas",
+        "body": "Aproxime-se pela areia seca até que os blocos ocupem os dois lados da vista. Entre eles aparecem barcos e a margem ao longe. Uma pequena mudança de posição altera bastante o que se vê pela abertura."
+      }
+    ],
+    "next": "praia-de-jurere",
+    "connection": "Volte à rua para seguir a Jurerê, onde há mais opções para uma refeição e um passeio pelo bairro."
+  },
+  "praia-de-canasvieiras": {
+    "stories": [
+      {
+        "title": "Acompanhar a saída das escunas",
+        "body": "Observe o trapiche de lado para ver a embarcação se afastar dos pilares. A mudança de movimento na areia marca o intervalo entre um embarque e outro. É uma boa hora para atravessar o setor mais concorrido."
+      },
+      {
+        "title": "Trocar a avenida pela caminhada na água",
+        "body": "Use a Avenida das Nações para resolver compras e escolher onde comer. Depois siga pela areia com o comércio às costas. Em poucos minutos dá para decidir se prefere a agitação do trapiche ou um trecho mais distante."
+      }
+    ],
+    "next": "praia-da-cachoeira-do-bom-jesus",
+    "connection": "Prolongue o passeio pela mesma orla na direção da Cachoeira do Bom Jesus."
+  },
+  "praia-de-jurere": {
+    "stories": [
+      {
+        "title": "Comparar duas maneiras de chegar à praia",
+        "body": "Desça por uma passagem entre os jardins de Jurerê Internacional e volte por outra, mais próxima do setor tradicional. Repare como mudam o desenho das ruas e a distância entre as casas e a areia."
+      },
+      {
+        "title": "Escolher o lugar pelo fim do dia",
+        "body": "Antes de estender a toalha, localize uma saída que leve à rua onde pretende jantar. Se for ficar até o entardecer, olhe para os barcos quando a luz começar a se refletir na água."
+      }
+    ],
+    "next": "fortaleza-de-sao-jose-da-ponta-grossa",
+    "connection": "Para uma tarde histórica, siga em direção à Ponta Grossa e confira a última entrada na fortaleza."
+  },
+  "praia-de-ponta-das-canas": {
+    "stories": [
+      {
+        "title": "Procurar a ponta que dá nome à praia",
+        "body": "Caminhe a partir das casas de pescadores e acompanhe a linha baixa de vegetação. A curva da areia aparece melhor quando se olha de volta para a vila. Compare essa forma com os morros que fecham a enseada vizinha."
+      },
+      {
+        "title": "Observar as canoas em terra e na água",
+        "body": "Repare na posição das embarcações fundeadas e das que estão puxadas para a margem. Os corredores livres entre os barcos mostram onde a atividade de pesca continua na areia. Escolha um lugar de descanso fora desse trajeto."
+      }
+    ],
+    "next": "praia-da-lagoinha-de-ponta-das-canas",
+    "connection": "Siga pelas ruas do bairro até a Lagoinha do Norte para uma segunda caminhada curta."
+  },
+  "praia-de-santo-antonio-de-lisboa": {
+    "stories": [
+      {
+        "title": "Percorrer a vila enquanto ainda há luz",
+        "body": "Comece junto à igreja e caminhe devagar pela rua de fachadas coloridas. Observe como as portas dão quase diretamente na calçada. Na volta, procure a mesma sequência de casas entre as árvores da praça."
+      },
+      {
+        "title": "Escolher o enquadramento antes do pôr do sol",
+        "body": "Localize um barco que apareça isolado contra a água e espere a luz baixar atrás da margem continental. Quando as cores começarem a desaparecer, volte o olhar para as janelas da vila e procure o último reflexo."
+      }
+    ],
+    "next": "ponta-do-sambaqui",
+    "connection": "Se tiver a tarde inteira, visite Sambaqui primeiro e reserve o entardecer para Santo Antônio."
+  },
+  "praia-do-campeche": {
+    "stories": [
+      {
+        "title": "Usar a ilha como ponto de orientação",
+        "body": "Na chegada, escolha uma extremidade da Ilha do Campeche e alinhe-a com um detalhe da praia. Depois de caminhar, pare e refaça a vista. A mudança de posição aparente da ilha mostra quanto você avançou pela orla."
+      },
+      {
+        "title": "Escolher entre o centro e a Lagoa Pequena",
+        "body": "Para um encontro com várias pessoas, a Avenida Pequeno Príncipe é uma referência fácil de comunicar. Para caminhar a partir de outro setor, use a entrada da Lagoa Pequena. Combine a volta pela mesma rua da chegada."
+      }
+    ],
+    "next": "praia-do-morro-das-pedras",
+    "connection": "Prossiga ao sul pela estrada se quiser ver o ponto em que a faixa de areia encontra o costão."
+  },
+  "praia-do-forte": {
+    "stories": [
+      {
+        "title": "Descobrir a fortaleza olhando para cima",
+        "body": "Da areia, siga o desenho da encosta até a área da fortificação. Observe como os barcos parecem pequenos diante da subida. Ao visitar os pátios lá em cima, procure o mesmo trecho da praia para inverter a perspectiva."
+      },
+      {
+        "title": "Fazer da descida uma pausa para almoço",
+        "body": "Se o plano inclui a visita histórica, termine a subida e os pátios antes de escolher mesa perto da água. Na volta, deixe um intervalo para recuperar a altura até a via de acesso a Jurerê."
+      }
+    ],
+    "next": "fortaleza-de-sao-jose-da-ponta-grossa",
+    "connection": "Reserve o turno de entrada da fortaleza antes de organizar o restante do dia na praia."
+  },
+  "praia-do-gravata": {
+    "stories": [
+      {
+        "title": "Reconhecer os gravatás pelo caminho",
+        "body": "Nos trechos abertos da encosta, procure as folhas compridas que saem de um centro comum. Compare o tamanho das plantas com o das que crescem mais protegidas do vento. Faça a observação a partir da trilha."
+      },
+      {
+        "title": "Decidir onde terminar a caminhada",
+        "body": "Quando a pequena enseada aparecer entre os morros, pare para avaliar quanto tempo resta. A vista do alto já mostra a escala da praia. Desça até a areia se puder recuperar a subida antes de a luz cair."
+      }
+    ],
+    "next": "lagoa-da-conceicao",
+    "connection": "Regresse à rodovia e siga ao Centrinho da Lagoa para comer depois da trilha."
+  },
+  "praia-do-matadeiro": {
+    "stories": [
+      {
+        "title": "Atravessar o sangradouro devagar",
+        "body": "Antes de entrar na ponte, procure o caminho da água que vem da Lagoa do Peri. Depois da travessia, olhe para trás e localize a vila. A curta passagem a pé muda por completo o cenário da chegada."
+      },
+      {
+        "title": "Ver a praia se abrir na caminhada",
+        "body": "Perto do acesso, a curva do morro ocupa parte da vista. Avance pelo centro da areia até enxergar melhor as linhas de ondas. Esse é um bom limite para quem quer assistir ao surfe e voltar para almoçar."
+      }
+    ],
+    "next": "praia-da-armacao",
+    "connection": "Retorne pela ponte e escolha a área da igreja como ponto de encontro com quem ficou na vila."
+  },
+  "praia-do-mocambique": {
+    "stories": [
+      {
+        "title": "Atravessar o parque observando a vegetação",
+        "body": "Antes de sair da mata, pare para notar a altura das árvores. No caminho autorizado até a praia, acompanhe a passagem para plantas baixas e areia exposta. Memorize a aparência da saída vista do lado do oceano."
+      },
+      {
+        "title": "Medir a caminhada pelo relógio",
+        "body": "A linha de praia é tão longa que os morros ao longe parecem mudar pouco. Escolha um intervalo curto de ida, marque a hora e volte com a mesma folga. Na volta, procure a entrada registrada na chegada."
+      }
+    ],
+    "next": "praia-da-barra-da-lagoa",
+    "connection": "Use a estrada para seguir até o canal da Barra. A praia contínua engana quanto à distância a percorrer."
+  },
+  "praia-do-morro-das-pedras": {
+    "stories": [
+      {
+        "title": "Ver a areia terminar nas pedras",
+        "body": "Venha pelo setor de areia e observe a mudança na direção da espuma ao se aproximar do costão. A praia aberta que continua até o Campeche dá lugar a uma sequência de pedras onde as ondas se desfazem."
+      },
+      {
+        "title": "Reconhecer a ilha de outro ângulo",
+        "body": "Procure a Ilha do Campeche na direção norte. Quem já passou pela praia vizinha pode comparar o perfil visto daqui com a silhueta mais frontal do Campeche. Use a areia seca como ponto de observação."
+      }
+    ],
+    "next": "praia-da-armacao",
+    "connection": "Volte à via principal e siga para a vila da Armação. O trecho de pedras interrompe a caminhada junto ao mar."
+  },
+  "praia-do-pantano-sul": {
+    "stories": [
+      {
+        "title": "Acompanhar o percurso de uma canoa",
+        "body": "Da lateral da área de pesca, procure as marcas deixadas na areia entre os ranchos e o mar. Observe onde ficam as redes e onde os pescadores precisam de espaço livre. Uma boa vista da vila aparece alguns passos adiante."
+      },
+      {
+        "title": "Escolher o almoço pela pesca do dia",
+        "body": "Pergunte qual peixe está disponível e como vem à mesa. Se for dividir, confira o peso, os acompanhamentos e o tempo de preparo. Aproveite a espera para comparar o movimento da enseada com a parte residencial dos Açores."
+      }
+    ],
+    "next": "praia-dos-acores",
+    "connection": "Caminhe pelo mesmo arco de areia até os Açores, combinando antes o ponto de retorno."
+  },
+  "praia-do-ribeirao-da-ilha": {
+    "stories": [
+      {
+        "title": "Procurar o caminho das ostras",
+        "body": "Comece por uma abertura pública entre as construções. Na água, procure as fileiras de boias que marcam o cultivo. Na hora do almoço, pergunte de qual área vêm as ostras servidas e quais preparos permitem comparar a textura."
+      },
+      {
+        "title": "Percorrer a Freguesia porta a porta",
+        "body": "Observe como mudam as cores dos contornos de portas e janelas nas casas próximas da igreja. Escolha duas fachadas vizinhas e compare as proporções. Depois procure um ponto da margem onde também apareçam os trapiches."
+      }
+    ],
+    "next": "praia-dos-naufragados",
+    "connection": "Se o objetivo for caminhar até Naufragados, passe cedo pela Freguesia e deixe a visita às casas para a volta."
+  },
+  "praia-do-santinho": {
+    "stories": [
+      {
+        "title": "Reconhecer figuras no costão sul",
+        "body": "Comece pelos desenhos dos painéis interpretativos. Escolha uma forma simples e procure o traço correspondente na rocha a partir do percurso autorizado. Dependendo da luz, uma sombra revela melhor os sulcos do que uma vista de frente."
+      },
+      {
+        "title": "Comparar duas superfícies da costa",
+        "body": "Volte à areia e olhe em direção às dunas do norte. As marcas recentes do vento mudam de desenho enquanto as figuras gravadas na pedra atravessam gerações. É um contraste fácil de mostrar às crianças durante a caminhada."
+      }
+    ],
+    "next": "praia-dos-ingleses",
+    "connection": "Volte pelas ruas do bairro e continue até os Ingleses para almoçar perto do comércio."
+  },
+  "praia-do-saquinho": {
+    "stories": [
+      {
+        "title": "Fazer das aberturas da mata parte da visita",
+        "body": "Depois da ponte da Solidão, siga pelo caminho da comunidade e procure os pontos largos de onde se vê o oceano. A praia aparece aos poucos. Guarde tempo para rever a costa no sentido contrário durante a volta."
+      },
+      {
+        "title": "Chegar a uma enseada de escala pequena",
+        "body": "Ao alcançar a areia, observe como as duas extremidades ficam próximas. Se a maré ocupar boa parte da praia, faça uma pausa breve e aproveite a volta pelos mirantes. Mantenha livres os acessos usados pelos moradores."
+      }
+    ],
+    "next": "praia-da-solidao",
+    "connection": "Encerre na Solidão, onde o caminho volta a encontrar a estrada e o transporte de retorno."
+  },
+  "praia-dos-acores": {
+    "stories": [
+      {
+        "title": "Procurar os barcos no fim da curva",
+        "body": "Saia da Rua das Esmeraldas e localize a extremidade onde se concentram as embarcações. A caminhada naquela direção faz a transição entre as ruas residenciais dos Açores e o núcleo de pesca do Pântano."
+      },
+      {
+        "title": "Escolher uma volta curta pelas ilhas",
+        "body": "Para uma parada antes do almoço, acompanhe o perfil das ilhas enquanto caminha e volte assim que a vista se abrir. Quem pretende chegar aos restaurantes a pé deve contar também o caminho de volta ao bairro."
+      }
+    ],
+    "next": "praia-do-pantano-sul",
+    "connection": "Continue até o setor dos ranchos se o grupo preferir almoçar junto aos barcos."
+  },
+  "praia-dos-ingleses": {
+    "stories": [
+      {
+        "title": "Observar as dunas a partir do setor sul",
+        "body": "Ao sair da região da Estrada Vereador Onildo Lemos, procure a areia que se eleva atrás das casas. A partir da praia, acompanhe a linha das dunas até o ponto onde os edifícios passam a dominar a vista."
+      },
+      {
+        "title": "Reconhecer o centro pelo movimento da praia",
+        "body": "Caminhe na direção das ruas comerciais e repare no aumento de entradas para a areia. Escolha uma delas para o almoço e memorize o nome da rua antes de voltar à água, principalmente se o grupo for se separar."
+      }
+    ],
+    "next": "praia-do-santinho",
+    "connection": "Reserve outro turno para os vestígios arqueológicos no lado sul do Santinho."
+  },
+  "praia-dos-naufragados": {
+    "stories": [
+      {
+        "title": "Sentir a mudança entre a mata e a barra",
+        "body": "Na trilha que sai da Caieira, observe as aberturas por onde entra luz e escute o mar antes de ver a areia. Ao sair da mata, procure no horizonte a margem continental que fecha a entrada da baía."
+      },
+      {
+        "title": "Entender por que existe um farol nesta ponta",
+        "body": "Da praia, acompanhe o espaço de água por onde os barcos se aproximam da Baía Sul. A posição da costa ajuda a entender a importância da orientação marítima. Para explorar além da areia, reserve tempo extra e consulte os acessos locais."
+      }
+    ],
+    "next": "praia-do-ribeirao-da-ilha",
+    "connection": "Retorne pela Caieira e pare na Freguesia do Ribeirão se ainda houver tempo para uma refeição."
+  },
+  "praia-mole": {
+    "stories": [
+      {
+        "title": "Dividir o olhar entre a água e o céu",
+        "body": "Da parte central da praia, siga primeiro a trajetória de uma onda até a areia. Quando houver voos, observe como os parapentes acompanham a encosta. É um dos pontos da ilha onde os dois esportes cabem no mesmo enquadramento."
+      },
+      {
+        "title": "Testar a caminhada na areia fofa",
+        "body": "Comece com um percurso curto para o norte. A areia cede a cada passo, e a distância até o canto pode levar mais tempo do que parece. Decida ali se continua pela trilha ou retorna ao trecho central."
+      }
+    ],
+    "next": "praia-da-galheta",
+    "connection": "Para chegar à Galheta, reserve luz e disposição para atravessar o caminho de volta à Mole."
+  },
+  "prainha-da-barra-da-lagoa": {
+    "stories": [
+      {
+        "title": "Deixar o movimento do canal para trás",
+        "body": "Antes de cruzar a ponte, pare na margem para observar os barcos. Do outro lado, a viela entre as casas esconde a praia até os últimos metros. Repare nas mudanças de direção para encontrar a saída na volta."
+      },
+      {
+        "title": "Escolher o espaço pela maré",
+        "body": "Na chegada, olhe para os dois lados da pequena enseada. Veja até onde as últimas ondas molharam a areia antes de deixar a mochila. Se o espaço estiver apertado, faça uma pausa e volte à praia maior."
+      }
+    ],
+    "next": "praia-da-barra-da-lagoa",
+    "connection": "Refaça a travessia e caminhe do lado da Barra onde a areia se prolonga para o norte."
+  },
+  "lagoa-da-conceicao": {
+    "stories": [
+      {
+        "title": "Descobrir uma linha de transporte sobre a água",
+        "body": "Chegue ao terminal do Centrinho e veja a sequência de paradas para a Costa. Acompanhe a saída de um barco e procure na margem oposta os pontos habitados. O mapa da lagoa ganha outro sentido quando se vê o trajeto de quem mora ali."
+      },
+      {
+        "title": "Escolher entre embarcar e ficar na margem",
+        "body": "Se tiver só uma hora, caminhe perto da água e volte pelas ruas dos cafés. Com um turno livre, escolha a parada antes de comprar a passagem e confirme a hora de regresso para aproveitar a Costa sem pressa."
+      }
+    ],
+    "next": "praia-mole",
+    "connection": "Se ficar no Centrinho, siga pela estrada para ver o contraste entre as velas da lagoa e as ondas da Mole."
+  }
+}

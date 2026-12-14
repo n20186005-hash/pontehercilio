@@ -1,12 +1,108 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import places from '../../data/arredores.json';
+const highlights = [
+  {
+    "slug": "parque-da-luz",
+    "title": "Ver a ponte por entre as árvores",
+    "body": "Antes de atravessar, dê uma volta pela cabeceira insular. A torre aparece aos poucos no fim das alamedas e a sombra faz deste um bom ponto para reunir o grupo. Se tiver só meia hora, fique entre o jardim e a entrada da ponte."
+  },
+  {
+    "slug": "forte-de-santana",
+    "title": "Descer até o Forte de Santana",
+    "body": "O passeio muda de escala junto à água. A muralha fica quase à altura dos olhos e o tabuleiro passa lá em cima. Vale descer mesmo em dia sem visita ao museu, sobretudo para quem quer fotografar o vão inteiro."
+  },
+  {
+    "slug": "mercado-publico",
+    "title": "Almoçar entre as duas alas do Mercado",
+    "body": "Chegue com fome e dê uma volta pelos boxes antes de escolher mesa. Pergunte qual peixe entrou no cardápio do dia e se a porção serve duas pessoas. Para uma parada mais curta, experimente um pastel no caminho para o Largo."
+  },
+  {
+    "slug": "casa-da-alfandega",
+    "title": "Conhecer o artesanato catarinense na Alfândega",
+    "body": "A poucos passos das mesas do Mercado, a antiga Alfândega conserva a memória da cidade portuária. Dentro da galeria, procure trabalhos de regiões diferentes e pergunte pela técnica de quem fez a peça. É uma ótima parada para escolher uma lembrança pequena."
+  },
+  {
+    "slug": "praca-xv-de-novembro",
+    "title": "Dar a volta na figueira da Praça XV",
+    "body": "A copa é tão larga que vale sair da sombra para vê-la inteira. Da borda do jardim, escolha a próxima visita pela fachada que mais chamar a atenção. A Catedral, o palácio e a antiga Câmara ficam em torno da mesma praça."
+  },
+  {
+    "slug": "museu-historico-de-santa-catarina",
+    "title": "Entrar no Palácio Cruz e Sousa",
+    "body": "Se houver tempo para um único interior no Centro e você gostar de arquitetura, escolha o palácio. Mesmo entre uma sala e outra, há detalhes para observar nas portas e nos tetos. Para entender a transformação das ruas, prefira o Museu de Florianópolis."
+  },
+  {
+    "slug": "igreja-de-nossa-senhora-do-rosario",
+    "title": "Subir a escadaria do Rosário",
+    "body": "A subida leva a uma parte importante da história negra de Desterro. Procure o nome da irmandade e, ao chegar à porta, volte-se para a rua. O caminho continua em direção ao Teatro Álvaro de Carvalho, uma boa combinação para o fim da tarde."
+  },
+  {
+    "slug": "mirante-do-morro-da-cruz",
+    "title": "Reconhecer as três pontes do alto",
+    "body": "Escolha uma abertura de céu limpo para subir o Morro da Cruz. As pontes ficam pequenas diante das duas baías, mas os cabos da Hercílio Luz ajudam a encontrá-la. Se o topo estiver encoberto, aproveite esse turno nos museus do Centro."
+  },
+  {
+    "slug": "praia-de-itaguacu",
+    "title": "Caminhar entre as enseadas de Itaguaçu",
+    "body": "Do lado continental, o programa é seguir a água, observar os blocos de pedra e escolher uma mesa no caminho. Comece em Coqueiros e termine aqui se quiser um almoço demorado. Com disposição para subir, acrescente o mirante das Palmeiras."
+  },
+  {
+    "slug": "praia-de-santo-antonio-de-lisboa",
+    "title": "Esperar o entardecer em Santo Antônio de Lisboa",
+    "body": "As casas antigas merecem a luz da tarde. Passe pela igreja e pelas ruas do núcleo histórico antes de procurar uma vista da baía. Quando o sol baixar, escolha entre acompanhar as silhuetas dos barcos da margem ou jantar de frente para a água."
+  },
+  {
+    "slug": "lagoa-da-conceicao",
+    "title": "Pegar o barco no Centrinho da Lagoa",
+    "body": "O barco de linha é uma forma de conhecer a Costa da Lagoa no ritmo de quem se desloca pela água. Escolha a parada e consulte a volta no terminal. Com apenas uma hora livre, fique entre os cafés e a margem do Centrinho."
+  },
+  {
+    "slug": "praia-da-barra-da-lagoa",
+    "title": "Seguir o canal da Barra até o mar",
+    "body": "Comece no lado da praia principal e observe um barco deixar o casario para trás. A partir daí, há duas boas opções para famílias. Atravesse a ponte até a Prainha ou reserve o resto da manhã para conhecer as tartarugas do Projeto Tamar."
+  },
+  {
+    "slug": "praia-da-joaquina",
+    "title": "Combinar surfe e dunas na Joaquina",
+    "body": "Mesmo sem prancha, dá para passar um bom tempo acompanhando as ondas junto ao costão. Reserve outra parte do passeio para as dunas, onde a caminhada é mais lenta. Se o vento estiver levantando areia, encurte esse trecho e siga para a Lagoa."
+  },
+  {
+    "slug": "praia-da-armacao",
+    "title": "Ir a pé da Armação ao Matadeiro",
+    "body": "Na Armação, comece pelas canoas e pela igreja. A passagem sobre o canal leva a outra paisagem, com o morro perto da água e os surfistas à frente. Deixe o carro na vila e volte pela mesma ponte para o almoço."
+  },
+  {
+    "slug": "praia-do-ribeirao-da-ilha",
+    "title": "Provar ostras no Ribeirão da Ilha",
+    "body": "Procure primeiro as fileiras de boias na Baía Sul. Depois de ver onde ficam os cultivos, escolha uma casa na Freguesia e pergunte como a ostra local é preparada. Divida o tempo entre a mesa e uma caminhada pelas fachadas coloridas."
+  }
+].map(item => ({ ...item, place: places.find(place => place.slug === item.slug)! }));
+const groups = ['Centro', 'Continente', 'Norte da ilha','Leste da ilha','Sul da ilha','Baías da ilha','Outros bairros da ilha'];
 ---
 <BaseLayout title="O que visitar perto da Ponte Hercílio Luz | Florianópolis" description="Planeje um roteiro pelo Centro, pelo continente e por outros bairros de Florianópolis, com fotos e mapas de cada parada." path="/arredores/">
   <section class="container-shell pt-36 pb-20">
     <nav aria-label="Trilha de navegação"><a class="text-[#efbd8d]" href="/">Início</a> / Arredores</nav>
-    <h1 class="mt-6 font-[Georgia] text-4xl md:text-6xl">O que visitar perto da Ponte Hercílio Luz</h1>
-    <p class="mt-6 max-w-3xl text-lg text-slate-300">Explore as ruas do Centro a pé. Para os bairros continentais e os destinos mais afastados na ilha, planeje um deslocamento próprio.</p>
+    <h1 class="mt-6 font-[Georgia] text-4xl md:text-6xl">O que fazer em Florianópolis a partir da Ponte Hercílio Luz</h1>
+    <p class="mt-6 max-w-3xl text-xl leading-8 text-slate-300">De manhã, dá para sair da sombra do Parque da Luz, descer até a muralha do forte e chegar ao Mercado Público a tempo de escolher o peixe do almoço. A decisão mais importante vem depois. Você prefere continuar a pé pelas praças de Desterro, atravessar para comer à beira da baía ou reservar o resto do dia para uma praia?</p>
+    <nav class="mt-7 flex flex-wrap gap-5 text-[#efbd8d] underline" aria-label="Guia de Florianópolis">
+      <a href="#escolhas">15 experiências</a><a href="#meio-dia">Meio dia</a><a href="#praias">1 a 3 dias</a><a href="#duvidas">Dúvidas</a><a href="#todos">Todos os {places.length} lugares</a>
+    </nav>
+    <section id="escolhas" class="mt-16 scroll-mt-32">
+      <h2 class="font-[Georgia] text-4xl">15 experiências para a primeira viagem</h2>
+      <p class="mt-4 max-w-3xl leading-8 text-slate-300">As sete primeiras paradas formam um passeio pelo Centro. A partir do mirante, escolha um destino por turno. O trajeto entre bairros da ilha pode tomar mais tempo que a visita em si.</p>
+      <ol class="mt-8 divide-y divide-white/15">
+        {highlights.map(({place,title,body},i) => <li class="grid items-center gap-6 py-8 md:grid-cols-[32%_1fr] md:gap-10">
+          <a href={`/arredores/${place.slug}/`}><img src={place.photo} class="aspect-[16/10] w-full rounded-2xl object-cover" alt={place.name} width="640" height="400" loading={i===0?'eager':'lazy'}/></a>
+          <div class="max-w-2xl">
+            <h3 class="font-[Georgia] text-2xl md:text-3xl"><span class="text-[#efbd8d]">{i+1}. </span>{title}</h3>
+            <p class="mt-4 leading-8 text-slate-300">{body}</p>
+            <p class="mt-4"><a class="text-[#efbd8d] underline" href={`/arredores/${place.slug}/`}>{place.name}</a> · {place.duration}</p>
+          </div>
+        </li>)}
+      </ol>
+    </section>
+    <h2 id="meio-dia" class="mt-12 scroll-mt-36 font-[Georgia] text-4xl">Dois roteiros de meio dia</h2>
     <nav class="mt-6 flex flex-wrap gap-x-6 gap-y-2" aria-label="Roteiros de meio dia">
       <a class="text-[#efbd8d] underline" href="#praias">Praias e lagoa</a>
       <a class="text-[#efbd8d] underline" href="#centro-historico-a-pe">Centro Histórico a pé</a>
@@ -46,8 +142,23 @@ import places from '../../data/arredores.json';
       <h3 class="mt-8 font-[Georgia] text-2xl">Como escolher o melhor horário?</h3>
       <p class="mt-3 max-w-3xl leading-8 text-slate-300">No verão, saia cedo para os balneários do norte. Para caminhar nas praias estreitas, prefira maré baixa. Antes do banho, consulte o <a class="text-[#efbd8d] underline" href="https://balneabilidade.ima.sc.gov.br/">mapa de balneabilidade do IMA</a> e observe as bandeiras dos guarda-vidas.</p>
     </section>
-    {['Norte da ilha','Leste da ilha','Sul da ilha','Baías da ilha','Centro', 'Continente', 'Outros bairros da ilha'].map(group => (
-      <section class="mt-12">
+    <section id="duvidas" class="mt-14 max-w-3xl scroll-mt-36">
+      <h2 class="font-[Georgia] text-3xl">Como planejar os deslocamentos</h2>
+      <div class="mt-5 divide-y divide-white/15">
+        {[
+          ['Quantos dias reservar?', 'Um dia dá para conhecer a ponte e o Centro com almoço e um museu. Com dois, inclua a Lagoa e a Barra. Use o terceiro para o sul ou para as praias do norte, conforme a hospedagem.'],
+          ['Qual roteiro funciona sem carro?', 'Comece pela cabeceira insular, siga pelas ruas do Centro até a Praça XV e use o TICEN como referência de transporte. Para visitar a orla continental de ônibus, confira também a volta desde Itaguaçu.'],
+          ['Qual a melhor época para caminhar?', 'Nos dias quentes de verão, faça o circuito histórico de manhã e as visitas internas depois do almoço. Em dias mais frescos, uma tarde inteira rende uma boa caminhada de Coqueiros às enseadas.'],
+          ['O que fazer se chover?', 'Escolha duas visitas próximas da Praça XV e confira as salas abertas antes de sair. Outra opção é concentrar o turno no CIC, que reúne cinema e exposições no mesmo endereço.'],
+          ['Qual praia escolher para uma caminhada curta?', 'Prefira a Armação para ver a vila e os barcos sem entrar em trilha. Para uma caminhada pela areia com serviços próximos, comece em Canasvieiras e siga em direção à Cachoeira do Bom Jesus.'],
+          ['Vale cruzar a ilha para jantar?', 'Se estiver na Barra ou na Lagoa, aproveite os restaurantes do próprio bairro. Para conhecer o Ribeirão da Ilha, combine a refeição com um passeio pelo sul e chegue com luz para ver os cultivos.']
+        ].map(([q,r]) => <details class="py-5"><summary class="cursor-pointer font-semibold">{q}</summary><p class="mt-3 leading-7 text-slate-300">{r}</p></details>)}
+      </div>
+    </section>
+    <h2 id="todos" class="mt-16 scroll-mt-36 font-[Georgia] text-4xl">Todos os atrativos por região</h2>
+    <nav class="mt-6 flex flex-wrap gap-5 text-[#efbd8d] underline" aria-label="Regiões">{groups.map((group,i) => <a href={`#regiao-${i}`}>{group}</a>)}</nav>
+    {groups.map((group,i) => (
+      <section id={`regiao-${i}`} class="mt-12 scroll-mt-36">
         <h2 class="font-[Georgia] text-3xl">{group}</h2>
         <ul class="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {places.filter(place => place.group === group).map((place, index) => (
