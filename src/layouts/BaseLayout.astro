@@ -5,6 +5,7 @@ import Footer from '../components/Footer.astro';
 import { SITE_NAME, SITE_NAME_SHORT } from '../data/site';
 
 interface Props {
+  attraction?: { name: string; map: string };
   title: string;
   description: string;
   path?: string;
@@ -14,7 +15,7 @@ interface Props {
   noindex?: boolean;
 }
 
-const { title, description, path = '/', imagePath = '/images/ponte-hercilio-luz-hero.jpg', imageAlt = 'Ponte Hercílio Luz, ponte pênsil no Centro de Florianópolis (Santa Catarina, Brasil)', schema, noindex = false } = Astro.props;
+const { attraction, title, description, path = '/', imagePath = '/images/ponte-hercilio-luz-hero.jpg', imageAlt = 'Ponte Hercílio Luz, ponte pênsil no Centro de Florianópolis (Santa Catarina, Brasil)', schema, noindex = false } = Astro.props;
 const site = Astro.site;
 const canonical = site ? new URL(path, site).toString() : undefined;
 const ogImage = site ? new URL(imagePath, site).toString() : undefined;
@@ -64,6 +65,18 @@ const schemas = Array.isArray(schema) ? schema : schema ? [schema] : [];
   </head>
   <body>
     <header class="fixed inset-x-0 top-0 z-40 border-b border-white/10 bg-[#03090e]/82 backdrop-blur-xl">
+      {attraction ? (
+        <div class="container-shell flex min-h-20 items-center justify-between gap-3 py-3">
+          <a href="#inicio" class="font-[Georgia] text-lg leading-tight md:text-3xl">{attraction.name}</a>
+          <nav aria-label="Guia local" class="hidden gap-5 text-sm lg:flex">
+            <a href="#experiencias">O que fazer</a>
+            <a href="#visita">Planeje a visita</a>
+            <a href="#perguntas">Perguntas</a>
+            <a href="/arredores/">Arredores</a>
+          </nav>
+          <a href={attraction.map} class="shrink-0 rounded-full border border-[#d68b46] px-4 py-2 text-xs text-[#f0c494]">Ver no mapa</a>
+        </div>
+      ) : (<>
       <div class="container-shell flex h-18 items-center justify-between gap-5">
         <Logo />
         <nav class="hidden items-center gap-6 text-sm text-slate-300 lg:flex" aria-label="Navegação principal">
@@ -78,6 +91,7 @@ const schemas = Array.isArray(schema) ? schema : schema ? [schema] : [];
         <a href="https://maps.app.goo.gl/NTxFSZTyTbenYDZo6" target="_blank" rel="noopener noreferrer" class="rounded-full border border-[#d68b46]/70 px-4 py-2 text-xs font-semibold tracking-wide text-[#f0c494] transition hover:bg-[#d68b46] hover:text-[#07141d]">Abrir no mapa</a>
       </div>
       <nav class="mobile-nav container-shell" aria-label="Navegação móvel"><a href="/horarios/">Horários</a><a href="/como-chegar/">Como chegar</a><a href="/historia/">História</a><a href="/#clima">Clima</a></nav>
+      </>)}
     </header>
     <main><slot /></main>
     <Footer />

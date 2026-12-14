@@ -12,29 +12,42 @@ const { slug, name, highlight, address, group, hours, price, manager, source, im
 const path = `/arredores/${slug}/`;
 const title = `${name}: visita e como chegar | Florianópolis`;
 const origin = Astro.site!.origin;
-const map = 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent([name, address, 'Florianópolis, SC'].join(', '));
-const directions = 'https://www.google.com/maps/dir/?api=1&destination=' + encodeURIComponent(coords || address);
-const [latitude, longitude] = coords.split(',').map(Number);
-const access = group === 'Centro'
+const guide = place.guide;
+const map = 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent([name, ...(guide ? [] : [address]), 'Florianópolis, SC'].join(', '));
+const directions = 'https://www.google.com/maps/dir/?api=1&destination=' + encodeURIComponent(guide ? (address.includes('Florianópolis') ? address : address + ', Florianópolis, SC') : coords || address);
+const [latitude, longitude] = coords.split(',').map(Number) as [number, number];
+const access = guide?.access ?? (group === 'Centro'
   ? 'Use o TICEN como referência de chegada ao Centro e trace o trecho final a pé pelo mapa.'
   : group === 'Continente'
     ? 'Saindo da ilha, planeje a travessia e siga pelo continente. Confira o itinerário de ônibus ou o trajeto de carro até o ponto marcado.'
-    : 'Reserve um deslocamento a partir do Centro. Confira a rota de ônibus ou de carro até o endereço e organize também a volta.';
+    : 'Reserve um deslocamento a partir do Centro. Confira a rota de ônibus ou de carro até o endereço e organize também a volta.');
 const route = group === 'Centro' ? ['centro-historico-a-pe', 'Roteiro pelo Centro Histórico'] : group === 'Continente' ? ['coqueiros-itaguacu', 'Roteiro pela orla continental'] : undefined;
-const nearby = places.filter(item => item.group === group && item.slug !== slug).slice(0, 3);
+const distance = (point: string) => {
+  const [lat, lon] = point.split(',').map(Number) as [number, number];
+  return Math.hypot(lat - latitude, (lon - longitude) * 0.89);
+};
+const nearby = places.filter(item => item.slug !== slug && (item.group === 'Continente') === (group === 'Continente'))
+  .sort((a,b) => distance(a.coords) - distance(b.coords)).slice(0, 3);
 const schema = [
   webPageSchema(origin, path, title, highlight),
   breadcrumbSchema(origin, [{ name: 'Início', path: '/' }, { name: 'Arredores', path: '/arredores/' }, { name, path }]),
   { '@context': 'https://schema.org', '@type': 'TouristAttraction', name, description: highlight, url: new URL(path, origin).href, image: [photo, ...(extraPhoto ? [extraPhoto.path] : [])].map(image => new URL(image, origin).href), address, ...(coords && { geo: { '@type': 'GeoCoordinates', latitude, longitude } }), hasMap: map }
 ];
-const lodging = group === 'Centro'
+const lodging = guide?.stay ?? (group === 'Centro'
   ? 'Para fazer o circuito histórico a pé, procure hospedagem no Centro, perto da Felipe Schmidt ou da Praça XV. Use o TICEN como referência se pretende sair de ônibus para outros bairros.'
   : group === 'Continente'
     ? 'Para percorrer a orla em mais de um dia, procure hospedagem em Coqueiros ou no entorno da Via Gastronômica. Se ficar na ilha, conte o deslocamento pela ligação entre ilha e continente.'
-    : 'Para visitar a ponte e alternar passeios em vários bairros, use o Centro como base. Se pretende repetir a visita a este setor da ilha, escolha hospedagem próxima do endereço e compare os trajetos de ida e volta.';
+    : 'Para visitar a ponte e alternar passeios em vários bairros, use o Centro como base. Se pretende repetir a visita a este setor da ilha, escolha hospedagem próxima do endereço e compare os trajetos de ida e volta.');
 const accessLabel = publicShore ? 'Manutenção da orla' : 'Gestão';
 const accessBody = publicShore ? 'Prefeitura de Florianópolis · limpeza pública executada pela Comcap' : manager;
-const faq = [
+const faq = guide ? [
+  [question, answer],
+  ['Quanto tempo reservar para ' + guide.short + '?', duration + ', mais o deslocamento desde a hospedagem.'],
+  [guide.trail ? 'Onde começa o trecho a pé?' : 'Qual acesso usar?', guide.access],
+  ['Qual é a melhor hora para fotografar?', walk],
+  ['Quanto custa a visita?', price],
+  ['Qual é uma boa base para explorar a região?', lodging]
+] : [
   ['Quanto tempo reservar no local?', duration + ', sem contar o deslocamento até o atrativo.'],
   ['O que vale planejar antes de sair?', advice],
   ['Onde ficar para encaixar este passeio na viagem?', lodging],
@@ -46,12 +59,13 @@ const faq = [
   ['Como encaixar no roteiro da ponte?', group === 'Centro' ? 'Combine com outra parada no Centro e deixe a travessia para um trecho separado do passeio a pé.' : 'Separe a visita à ponte do deslocamento até este destino e confira a rota de volta com antecedência.']
 ];
 ---
-<BaseLayout {title} description={highlight} {path} imagePath={photo} imageAlt={name} {schema}>
-  <section class="container-shell pt-36 pb-14">
+<BaseLayout attraction={{ name, map }} {title} description={highlight} {path} imagePath={photo} imageAlt={name} {schema}>
+  <section id="inicio" class="container-shell pt-32 pb-14">
     <nav aria-label="Trilha de navegação"><a class="text-[#efbd8d]" href="/">Início</a> / <a class="text-[#efbd8d]" href="/arredores/">Arredores</a> / {name}</nav>
     <p class="eyebrow mt-8">Florianópolis · {group}</p>
     <h1 class="mt-4 font-[Georgia] text-4xl md:text-6xl">{name}</h1>
     <p class="mt-6 max-w-3xl text-lg leading-8 text-slate-300">{highlight}</p>
+    <p class="mt-4 text-[#efbd8d]">{category} · {duration}</p>
     <div class="mt-6 flex flex-wrap gap-x-6 gap-y-3">
       {hours.includes(' · ') ? (
         <details class="text-slate-300">
@@ -66,20 +80,20 @@ const faq = [
   <section class="border-y border-white/10 bg-[#081721] py-12">
     <div class="container-shell grid items-start gap-8 lg:grid-cols-2">
       <div class="space-y-6">
-        <article class="panel rounded-3xl p-7">
+        {!guide && <article class="panel rounded-3xl p-7">
           <h2 class="font-[Georgia] text-2xl">Explore {name}</h2>
           <p class="mt-4 leading-8 text-slate-300">{tip}</p>
           <h3 class="mt-6 font-semibold text-white">Dicas para a visita</h3>
           <p class="mt-2 leading-8 text-slate-300">{advice}</p>
           <h3 class="mt-6 font-semibold text-white">O que observar</h3>
           <p class="mt-2 leading-8 text-slate-300">{category} · {duration} de visita sugerida.</p>
-        </article>
+        </article>}
       <article class="panel rounded-3xl p-7">
-        <h2 class="font-[Georgia] text-3xl">Sobre {name}</h2>
-        <p class="mt-4 leading-8 text-slate-300">
+        <h2 class="font-[Georgia] text-3xl">{guide ? 'Por que visitar?' : 'Sobre ' + name}</h2>
+        <p class="mt-3 max-w-4xl leading-8 text-slate-300">{history}</p>
+        <p class="mt-4 text-sm leading-6 text-slate-300">
           {publicShore ? 'A Prefeitura de Florianópolis responde pela limpeza pública da orla, executada pela Comcap.' : <><strong class="text-white">Gestão e atendimento</strong> · {manager}.</>}
         </p>
-        <p class="mt-3 max-w-4xl leading-8 text-slate-300">{history}</p>
         {(managerSource || publicShore) && <a class="mt-3 inline-block text-[#efbd8d] underline" href={managerSource || 'https://strapi.redeplanejamento.pmf.sc.gov.br/uploads/Diagnostico_do_PMGIRS_Florianopolis_643aaa52b1.pdf#page=94'}>Fonte sobre a responsabilidade pelo local</a>}
       </article>
       </div>
@@ -95,19 +109,19 @@ const faq = [
       </div>
     </div>
   </section>
-  <section class="container-shell grid items-start gap-8 py-12 lg:grid-cols-2">
+  <section id="visita" class="container-shell scroll-mt-28 grid items-start gap-8 py-12 lg:grid-cols-2">
     <article class="panel rounded-3xl p-7">
       <h2 class="font-[Georgia] text-2xl">Informações da visita</h2>
       <dl class="mt-4 divide-y divide-white/10 text-slate-300">
         {[
           ['Tipo de atrativo', category],
           ['Região', group + ' · Florianópolis, SC'],
-          ['Endereço', address],
+          [guide ? 'Acesso' : 'Endereço', address],
           [accessLabel, accessBody],
           ['Tempo sugerido no local', duration],
           ['Horários', hours.replaceAll('*', '')],
           ['Ingresso', price.replaceAll('*', '')],
-          ['Coordenadas', coords]
+          ['Referência no mapa', coords]
         ].filter(([, value]) => value).map(([label, value]) => (
           <div class="grid gap-1 py-3 sm:grid-cols-[9rem_1fr]">
             <dt class="font-semibold text-white">{label}</dt><dd>{value}</dd>
@@ -127,40 +141,42 @@ const faq = [
       <article class="panel rounded-3xl p-7">
         <h2 class="font-[Georgia] text-2xl">Como chegar</h2>
         <p class="mt-4 leading-8 text-slate-300">{access}</p>
-        <p class="mt-3 text-slate-300">Destino: {address}</p>
-        <a class="mt-4 inline-block text-[#efbd8d] underline" href={directions}>Traçar rota até {name}</a>
+        <p class="mt-3 text-slate-300">Acesso · {address}</p>
+        <a class="mt-4 inline-block text-[#efbd8d] underline" href={directions}>{guide ? 'Traçar rota até o acesso' : 'Traçar rota até ' + name}</a>
       </article>
     </div>
   </section>
-  <section class="border-y border-white/10 bg-[#081721] py-12">
+  <section id="experiencias" class="scroll-mt-28 border-y border-white/10 bg-[#081721] py-12">
     <div class="container-shell grid gap-6 lg:grid-cols-2">
-      <article class="panel rounded-3xl p-7">
-        <h2 class="font-[Georgia] text-2xl">História e experiência</h2>
+      {!guide && <article class="panel rounded-3xl p-7">
+        <h2 class="font-[Georgia] text-2xl">O que fazer em {name}</h2>
         <p class="mt-4 leading-8 text-slate-300">{features}</p>
-      </article>
+      </article>}
       <article class="panel rounded-3xl p-7">
-        <h2 class="font-[Georgia] text-2xl">Roteiro da visita</h2>
+        <h2 class="font-[Georgia] text-2xl">{guide ? 'O que fazer em três etapas' : 'Roteiro da visita'}</h2>
         <ol class="mt-4 list-decimal space-y-3 pl-5 leading-7 text-slate-300">
+          {guide ? [tip, features, advice].map(step => <li>{step}</li>) : <>
           <li>Comece pelo acesso indicado em {address}.</li>
           <li>{tip}</li>
           <li>{walk.split(/(?<=\.) (?=[A-ZÁÉÍÓÚ])/).at(-1)}</li>
+          </>}
         </ol>
       </article>
       <article class="panel rounded-3xl p-7">
-        <h2 class="font-[Georgia] text-2xl">Antes de ir</h2>
+        <h2 class="font-[Georgia] text-2xl">{guide ? question : 'Antes de ir'}</h2>
         <p class="mt-4 leading-8 text-slate-300">{answer}</p>
       </article>
       <article class="panel rounded-3xl p-7">
-        <h2 class="font-[Georgia] text-2xl">Onde fotografar</h2>
+        <h2 class="font-[Georgia] text-2xl">{guide ? 'Quando ir e onde fotografar' : 'Onde fotografar'}</h2>
         <p class="mt-4 leading-8 text-slate-300">{walk}</p>
       </article>
-      <article class="panel rounded-3xl p-7 lg:col-span-2">
+      <article class:list={["panel rounded-3xl p-7", !guide && "lg:col-span-2"]}>
         <h2 class="font-[Georgia] text-2xl">Onde se hospedar</h2>
         <p class="mt-4 leading-8 text-slate-300">{lodging}</p>
       </article>
     </div>
   </section>
-  <section class="container-shell py-16">
+  <section id="perguntas" class="container-shell scroll-mt-28 py-16">
     <h2 class="font-[Georgia] text-3xl">Perguntas frequentes</h2>
     <div class="mt-6 divide-y divide-white/10">
       {faq.map(([question, answer]) => <details class="py-4"><summary class="cursor-pointer font-semibold">{question}</summary><p class="mt-3 text-slate-300">{answer}</p></details>)}
@@ -175,9 +191,10 @@ const faq = [
       <p class="mt-4 text-slate-300">{address}</p>
       <div class="mt-4 flex flex-wrap gap-5">
         <a class="text-[#efbd8d] underline" href={map}>Localizar {name}</a>
-        <a class="text-[#efbd8d] underline" href={directions}>Traçar rota até {name}</a>
+        <a class="text-[#efbd8d] underline" href={directions}>{guide ? 'Traçar rota até o acesso' : 'Traçar rota até ' + name}</a>
       </div>
     </article>
+    {guide && <a href="/arredores/#praias" class="mt-8 block text-[#efbd8d] underline">Roteiros de um a três dias na ilha</a>}
     <nav class="mt-10 flex flex-wrap gap-5" aria-label="Outros atrativos">
       {nearby.map(item => <a class="text-[#efbd8d] underline" href={`/arredores/${item.slug}/`}>{item.name}</a>)}
       {route && <a class="text-[#efbd8d] underline" href={`/arredores/#${route[0]}`}>{route[1]}</a>}
