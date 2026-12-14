@@ -376,5 +376,41 @@
     "experience": "Comece nas ruas do Centrinho, escolha onde parar para café e siga a pé até a margem. Observe de que lado sopra o vento pelo movimento da água. Volte pelas lojas ou prolongue o passeio na orla.",
     "when": "Pela manhã, use a Lagoa como primeira parada antes da Joaquina. À tarde, volte das praias com tempo para caminhar antes do jantar.",
     "choice": "Uma hora funciona para o Centrinho e a margem próxima. Para conhecer a Costa da Lagoa, planeje separadamente o embarque ou a caminhada."
+  },
+  "costa-da-lagoa": {
+    "title": "Um almoço marcado pelo barco de volta",
+    "experience": "Antes de escolher o peixe, confira a hora em que deve sair da mesa. Pergunte se o prato serve duas pessoas, quanto tempo leva e se há uma opção para dividir enquanto espera. Se o intervalo até a próxima saída for curto, faça a caminhada depois da refeição e volte no barco seguinte já previsto.",
+    "when": "De manhã há margem para resolver o trajeto no terminal e explorar a comunidade antes do almoço. Em fins de semana movimentados, combine primeiro o horário de retorno e reserve parte da tarde para a fila do embarque.",
+    "choice": "Para viajar com crianças ou com alguém que evita subidas, faça os dois sentidos de barco e escolha um restaurante perto do cais. Se o interesse estiver no caminho antigo, comece cedo no Canto dos Araçás e deixe o barco para a volta."
+  },
+  "dunas-da-joaquina": {
+    "title": "A ilha vista por cima da areia",
+    "experience": "Com o horizonte limpo, procure o recorte da Ilha do Campeche além das dunas. Desça alguns passos até que o mar desapareça atrás da crista e volte ao ponto anterior. A diferença de poucos metros ajuda a entender por que a praia, tão próxima, às vezes fica completamente escondida da estrada.",
+    "when": "Prefira as horas de sol baixo. No meio de um dia quente, a superfície exposta aquece depressa. Se o vento estiver levantando grãos à altura do rosto, deixe a prancha para outro momento e faça uma parada curta.",
+    "choice": "Para ver a paisagem, uma subida moderada já rende bons ângulos. Para praticar sandboard, reserve o tempo maior da visita e deixe a praia para depois da devolução da prancha."
+  },
+  "mirante-do-morro-da-lagoa-da-conceicao": {
+    "title": "Um mapa feito com três referências",
+    "experience": "Escolha com o grupo três pontos fáceis de reconhecer na paisagem e guarde uma foto aberta. Ao chegar à beira da lagoa, tente localizar o morro do qual saiu. Para crianças, a brincadeira funciona melhor se cada pessoa ficar responsável por reconhecer um dos pontos na descida.",
+    "when": "Em manhãs com névoa na encosta, comece o dia perto da água e tente a parada na volta. Para identificar as ruas e as dunas, a visibilidade importa mais que a cor do céu no pôr do sol.",
+    "choice": "O mirante rende uma boa primeira parada para quem chega pelo Itacorubi. Se estiver na Barra e quiser apenas ver a Lagoa do alto, considere o mirante do Morro da Barra, que fica do outro lado."
+  },
+  "parque-estadual-do-rio-vermelho": {
+    "title": "Uma pergunta para levar até o Moçambique",
+    "experience": "Peça às crianças que procurem uma planta que cresça bem na sombra e outra que receba luz direta. Se a família seguir para o Moçambique, observe onde as árvores altas dão lugar à vegetação baixa. O vento e a areia exposta ajudam a explicar a diferença entre os dois ambientes.",
+    "when": "Chegue de manhã se a trilha for a prioridade. O último grupo parte antes do fechamento do parque. Em dia de chuva, confirme a operação da passarela pelo telefone (48) 99172-8543 antes de atravessar a ilha.",
+    "choice": "Se tiver só uma hora, confira primeiro a espera na recepção. Para participar sem pressa e ainda conhecer a praia, reserve um turno inteiro e leve água para os dois trechos."
+  },
+  "parque-municipal-da-lagoa-do-peri": {
+    "title": "Uma manhã com crianças entre água e mata",
+    "experience": "Comece com uma brincadeira de reconhecimento. Cada pessoa escolhe o recorte de um morro e tenta encontrá-lo de novo depois de caminhar um pouco. Faça a pausa para o lanche na área de uso público e reserve o trecho final para o espaço infantil. Recolha tudo antes de continuar o passeio.",
+    "when": "A primeira parte da manhã favorece a observação das aves e costuma deixar mais tempo para escolher um trecho sombreado. Para percursos além da sede, confirme a duração de ida e volta com a equipe pelo telefone (48) 3237-5660.",
+    "choice": "Para um passeio leve, fique entre a sede, a área arborizada e a margem. Se o objetivo for explorar os caminhos da mata, separe outro turno e consulte as condições de acesso antes de assumir que será possível chegar às cachoeiras."
+  },
+  "ilha-do-campeche": {
+    "title": "O passeio começa na escolha do embarque",
+    "experience": "Partindo da Armação, dá para conhecer a vila no regresso. Do Campeche, a ilha fica logo em frente à costa. A saída da Barra envolve um percurso marítimo maior e pode interessar a quem quer passar mais tempo navegando. Compare a duração total da viagem, o horário de apresentação e o transporte de volta à hospedagem.",
+    "when": "Consulte a previsão e as condições de navegação antes de fechar a reserva. O portal municipal informa que não há reagendamento nem restituição do valor pago. Verifique separadamente as condições do transportador para a saída contratada.",
+    "choice": "Se o tempo autorizado for curto, escolha entre uma atividade monitorada e uma pausa mais longa na praia. Para quem viaja com crianças pequenas, a permanência perto do ponto de desembarque simplifica a volta ao barco."
   }
 }

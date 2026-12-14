@@ -285,5 +285,93 @@
       "praia-do-santinho",
       "praia-dos-ingleses"
     ]
+  },
+  {
+    "slugs": [
+      "costa-da-lagoa"
+    ],
+    "title": "Do alto do morro ao último trapiche do passeio",
+    "time": "Um dia no leste",
+    "body": "Comece pela vista do Morro das Sete Voltas. Localize a passagem entre as encostas, desça para o terminal e embarque para a Costa. Divida o tempo em terra entre o caminho da comunidade e uma refeição perto do cais escolhido.",
+    "note": "Se a saída do barco estiver próxima, siga direto ao terminal. Guarde o mirante para a volta ao Centro e dispense a parada se a neblina tiver fechado a vista.",
+    "stops": [
+      "costa-da-lagoa",
+      "lagoa-da-conceicao",
+      "mirante-do-morro-da-lagoa-da-conceicao"
+    ]
+  },
+  {
+    "slugs": [
+      "dunas-da-joaquina"
+    ],
+    "title": "Uma manhã entre as dunas e o costão",
+    "time": "Meio dia",
+    "body": "Saia da Lagoa depois do café, pare primeiro nas dunas e só depois siga para o trecho final da avenida. Na praia, veja as séries de ondas perto do costão e deixe o almoço para o retorno pela Avenida das Rendeiras.",
+    "note": "Se sair tarde em dia quente, inverta a ordem. Passe primeiro pela praia e volte às dunas quando o sol estiver mais baixo. Para alugar prancha, combine a hora de devolução antes de mudar o roteiro.",
+    "stops": [
+      "dunas-da-joaquina",
+      "praia-da-joaquina",
+      "lagoa-da-conceicao"
+    ]
+  },
+  {
+    "slugs": [
+      "mirante-do-morro-da-lagoa-da-conceicao"
+    ],
+    "title": "Três vistas do leste da ilha",
+    "time": "Meio dia",
+    "body": "Pare no mirante, desça até a margem da Lagoa e atravesse a região da Avenida das Rendeiras. Na direção da Joaquina, suba somente o trecho das dunas necessário para avistar o mar. Termine na praia junto ao costão.",
+    "note": "Se houver muita neblina, comece no Centrinho e escolha apenas um ponto alto na volta. Um intervalo para o café cabe melhor junto à água do que no trecho de curvas.",
+    "stops": [
+      "mirante-do-morro-da-lagoa-da-conceicao",
+      "lagoa-da-conceicao",
+      "dunas-da-joaquina",
+      "praia-da-joaquina"
+    ]
+  },
+  {
+    "slugs": [
+      "parque-estadual-do-rio-vermelho"
+    ],
+    "title": "Da mata ao canal da Barra",
+    "time": "Uma manhã e uma tarde",
+    "body": "Comece pela visita monitorada, siga até o acesso do Moçambique para uma caminhada curta e volte pela rodovia até a Barra da Lagoa. Depois do almoço, acompanhe o movimento dos barcos na foz do canal.",
+    "note": "Para uma saída voltada à conservação dos animais, substitua a caminhada longa na praia por uma visita ao Projeto Tamar. Confira a programação dos dois centros antes de escolher a primeira saída.",
+    "stops": [
+      "parque-estadual-do-rio-vermelho",
+      "praia-do-mocambique",
+      "praia-da-barra-da-lagoa",
+      "projeto-tamar"
+    ]
+  },
+  {
+    "slugs": [
+      "parque-municipal-da-lagoa-do-peri"
+    ],
+    "title": "Seguir a água do Peri até o oceano",
+    "time": "Meio dia ou um dia",
+    "body": "Faça uma parada no Morro das Pedras a caminho da lagoa. Depois da manhã entre as árvores, continue até a Armação para almoçar. Caminhe da igreja até a ponte sobre o sangradouro e acompanhe a passagem da água para o mar.",
+    "note": "Se houver só meio dia, faça o trecho entre a lagoa e a vila. Com a tarde livre, atravesse a ponte e siga até o Matadeiro antes de voltar ao transporte.",
+    "stops": [
+      "parque-municipal-da-lagoa-do-peri",
+      "praia-do-morro-das-pedras",
+      "praia-da-armacao",
+      "praia-do-matadeiro"
+    ]
+  },
+  {
+    "slugs": [
+      "ilha-do-campeche"
+    ],
+    "title": "Um passeio de barco com três pontos de partida",
+    "time": "Reserve o dia da travessia",
+    "body": "Escolha uma única base. Para quem está no sul, a Armação permite almoçar perto das canoas no regresso. No Campeche, o percurso por mar é mais curto. A Barra combina melhor com uma hospedagem no leste e com quem deseja navegar por mais tempo.",
+    "note": "Os três pontos são alternativas. Depois de confirmar o operador, organize o transporte de ida e volta para a praia indicada na reserva. Evite marcar outra atividade com hora fixa logo após a travessia.",
+    "stops": [
+      "ilha-do-campeche",
+      "praia-da-armacao",
+      "praia-do-campeche",
+      "praia-da-barra-da-lagoa"
+    ]
   }
 ]

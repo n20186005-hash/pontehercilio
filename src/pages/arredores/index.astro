@@ -78,6 +78,7 @@ const highlights = [
     "body": "Procure primeiro as fileiras de boias na Baía Sul. Depois de ver onde ficam os cultivos, escolha uma casa na Freguesia e pergunte como a ostra local é preparada. Divida o tempo entre a mesa e uma caminhada pelas fachadas coloridas."
   }
 ].map(item => ({ ...item, place: places.find(place => place.slug === item.slug)! }));
+const natureza = ['mirante-do-morro-da-lagoa-da-conceicao','costa-da-lagoa','dunas-da-joaquina','parque-estadual-do-rio-vermelho','parque-municipal-da-lagoa-do-peri','ilha-do-campeche'].map(slug => places.find(item => item.slug === slug)!);
 const groups = ['Centro', 'Continente', 'Norte da ilha','Leste da ilha','Sul da ilha','Baías da ilha','Outros bairros da ilha'];
 ---
 <BaseLayout title="O que visitar perto da Ponte Hercílio Luz | Florianópolis" description="Planeje um roteiro pelo Centro, pelo continente e por outros bairros de Florianópolis, com fotos e mapas de cada parada." path="/arredores/">
@@ -86,11 +87,25 @@ const groups = ['Centro', 'Continente', 'Norte da ilha','Leste da ilha','Sul da 
     <h1 class="mt-6 font-[Georgia] text-4xl md:text-6xl">O que fazer em Florianópolis a partir da Ponte Hercílio Luz</h1>
     <p class="mt-6 max-w-3xl text-xl leading-8 text-slate-300">De manhã, dá para sair da sombra do Parque da Luz, descer até a muralha do forte e chegar ao Mercado Público a tempo de escolher o peixe do almoço. A decisão mais importante vem depois. Você prefere continuar a pé pelas praças de Desterro, atravessar para comer à beira da baía ou reservar o resto do dia para uma praia?</p>
     <nav class="mt-7 flex flex-wrap gap-5 text-[#efbd8d] underline" aria-label="Guia de Florianópolis">
-      <a href="#escolhas">15 experiências</a><a href="#meio-dia">Meio dia</a><a href="#praias">1 a 3 dias</a><a href="#duvidas">Dúvidas</a><a href="#todos">Todos os {places.length} lugares</a>
+      <a href="#natureza">Lagoas, dunas e ilhas</a><a href="#escolhas">15 experiências</a><a href="#meio-dia">Meio dia</a><a href="#praias">1 a 3 dias</a><a href="#duvidas">Dúvidas</a><a href="#todos">Todos os {places.length} lugares</a>
     </nav>
     <section class="mt-12 max-w-3xl">
       <h2 class="font-[Georgia] text-3xl">Por que começar pela ponte?</h2>
       <p class="mt-4 text-lg leading-8 text-slate-300">Do alto da cabeceira você enxerga o estreito que separa dois passeios bem diferentes. Do lado da ilha, a Felipe Schmidt conduz ao comércio e às praças do antigo porto. Do outro lado, as enseadas de Coqueiros convidam a caminhar junto à água. Para uma primeira manhã, escolha uma margem e deixe a travessia completa para quando puder fazer também a volta.</p>
+    </section>
+    <section id="natureza" class="mt-12 scroll-mt-32">
+      <h2 class="font-[Georgia] text-4xl">Seis passeios entre lagoas, dunas e mar</h2>
+      <p class="mt-4 max-w-3xl leading-8 text-slate-300">Escolha um passeio por turno. No leste, combine a vista das Sete Voltas com o barco para a Costa ou siga pela estrada até as dunas. No sul, deixe um dia livre para a Ilha do Campeche e guarde a Lagoa do Peri para uma manhã em terra.</p>
+      <ul class="mt-7 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        {natureza.map(item => <li>
+          <a href={`/arredores/${item.slug}/`} class="block text-xl text-[#efbd8d] underline">
+            <img src={item.photo} alt="" width="480" height="300" class="mb-4 aspect-[8/5] w-full rounded-2xl object-cover" loading="lazy" />
+            {item.name}
+          </a>
+          <p class="mt-3 leading-7 text-slate-300">{item.highlight}</p>
+          <p class="mt-2 text-sm text-slate-400">{item.duration}</p>
+        </li>)}
+      </ul>
     </section>
     <section id="escolhas" class="mt-16 scroll-mt-32">
       <h2 class="font-[Georgia] text-4xl">15 experiências para a primeira viagem</h2>

@@ -880,5 +880,89 @@
     ],
     "next": "praia-mole",
     "connection": "Se ficar no Centrinho, siga pela estrada para ver o contraste entre as velas da lagoa e as ondas da Mole."
+  },
+  "costa-da-lagoa": {
+    "stories": [
+      {
+        "title": "Entender a Costa pelo movimento da linha",
+        "body": "Do barco, escolha uma casa ainda distante e observe quanto muda o caminho até ela quando a embarcação acompanha as curvas da margem. Ao se aproximar, surgem escadas, pontes pequenas e acessos que a vegetação escondia. Compare a mudança de passageiros entre as paradas e guarde o número de onde desceu."
+      },
+      {
+        "title": "Caminhar entre a encosta e os quintais",
+        "body": "Em terra, comece com uma volta curta na direção do trapiche vizinho. O caminho aproxima a vida da comunidade de quem chega pela água. Use somente as passagens públicas e deixe as entradas das casas livres. Na volta, procure o cais que viu do barco e repare em como a posição dele muda vista do alto do caminho."
+      }
+    ],
+    "next": "lagoa-da-conceicao",
+    "connection": "Desembarque no Centrinho e termine a tarde junto à lagoa. É uma boa ocasião para rever da margem o percurso feito pela água."
+  },
+  "dunas-da-joaquina": {
+    "stories": [
+      {
+        "title": "Descobrir de onde sopra o vento",
+        "body": "Olhe primeiro para as pequenas linhas paralelas na superfície. Depois compare a vertente gradual da duna com a face em que a areia cai de forma mais abrupta. Nos trechos permitidos, dê a volta pela base antes de subir. A mudança de luz entre as duas faces aparece melhor quando o sol está baixo."
+      },
+      {
+        "title": "Experimentar uma descida de sandboard",
+        "body": "Antes de pagar pelo aluguel, pergunte se o tempo inclui a orientação inicial e onde começa a pista adequada ao seu nível. Observe uma descida completa, inclusive o caminho de quem volta carregando a prancha. Na areia, subir de novo costuma tomar bem mais tempo do que descer. Comece com uma sessão curta."
+      }
+    ],
+    "next": "praia-da-joaquina",
+    "connection": "Retome a avenida até a Praia da Joaquina e compare o esforço de caminhar na duna com o da areia firme junto ao mar."
+  },
+  "mirante-do-morro-da-lagoa-da-conceicao": {
+    "stories": [
+      {
+        "title": "Separar a lagoa do oceano",
+        "body": "A primeira impressão é de uma sucessão de tons de azul. Use a faixa de terra como referência. A água que contorna as ruas e desaparece atrás dos morros pertence à lagoa. Nos dias de boa visibilidade, além das dunas da Joaquina aparece uma segunda linha de água, bem mais reta, no horizonte."
+      },
+      {
+        "title": "Escolher a próxima parada do alto",
+        "body": "Procure a margem ocupada pelo bairro e acompanhe a direção das dunas. Se quiser um passeio curto com café, desça para o Centrinho. Para continuar rumo ao mar, siga o traçado da margem até a saída para a Joaquina. As curvas explicam por que dois lugares tão próximos na fotografia exigem trajetos diferentes."
+      }
+    ],
+    "next": "lagoa-da-conceicao",
+    "connection": "Desça ao Centrinho e percorra um trecho junto à água. Use a foto panorâmica para reconhecer os lugares que viu do deque."
+  },
+  "parque-estadual-do-rio-vermelho": {
+    "stories": [
+      {
+        "title": "Procurar as marcas do antigo plantio",
+        "body": "Compare a regularidade dos troncos altos com a vegetação baixa que cresce em várias direções. Onde as árvores têm idades e alturas diferentes, a luz chega ao solo em manchas. Pergunte ao guia como a equipe distingue as espécies plantadas das nativas e o que muda durante a recuperação da mata."
+      },
+      {
+        "title": "Ouvir a história de um animal acolhido",
+        "body": "Durante a caminhada monitorada, escolha uma espécie e procure entender de onde o animal veio, por que precisou de atendimento e quais condições seriam necessárias para retornar à natureza. O percurso ganha sentido quando se acompanha uma história inteira. Deixe que o guia indique o melhor momento para se aproximar do ponto de observação."
+      }
+    ],
+    "next": "praia-do-mocambique",
+    "connection": "Use o acesso autorizado ao Moçambique depois da atividade. Guarde a localização da saída pela mata antes de caminhar na areia."
+  },
+  "parque-municipal-da-lagoa-do-peri": {
+    "stories": [
+      {
+        "title": "Entender por que a lagoa é de água doce",
+        "body": "Comece com o olhar no alto dos morros e desça até as pequenas dobras da encosta. É dali que chegam os cursos de água que abastecem a lagoa. O escoamento segue para o mar pelo sangradouro. Ao continuar a viagem até a Armação, procure o canal junto à travessia para o Matadeiro."
+      },
+      {
+        "title": "Descobrir as aves pela escuta",
+        "body": "Em vez de tentar percorrer toda a margem, escolha dois pontos próximos, um à sombra e outro com vista aberta para a água. Fique alguns minutos em silêncio em cada lugar. Compare a direção dos cantos e os movimentos junto aos galhos baixos. Binóculos pequenos ajudam a observar sem sair do caminho."
+      }
+    ],
+    "next": "praia-da-armacao",
+    "connection": "Na Armação, procure o encontro do sangradouro com o mar e compare a água da lagoa com o movimento das ondas."
+  },
+  "ilha-do-campeche": {
+    "stories": [
+      {
+        "title": "Reconhecer a costa do outro lado",
+        "body": "Da areia da ilha, procure os pontos da costa que você viu antes de embarcar. A longa faixa do Campeche parece quase contínua à distância. Siga com os olhos o contorno em direção ao Morro das Pedras e compare o mar mais aberto da travessia com a água junto à margem da enseada."
+      },
+      {
+        "title": "Ler os sinais de trabalho na pedra",
+        "body": "Pergunte à equipe quais percursos arqueológicos estão liberados. Nas oficinas líticas, as marcas resultam do trabalho de produzir ou dar acabamento a instrumentos de pedra. As gravuras têm formas intencionalmente inscritas na rocha. Observar os dois tipos de vestígio com um monitor ajuda a distinguir os sulcos sem tocar na superfície."
+      }
+    ],
+    "next": "praia-da-armacao",
+    "connection": "Se embarcou pela Armação, aproveite a volta para ver as canoas e a igreja da vila. Quem partiu de outra praia deve seguir o retorno contratado."
   }
 }

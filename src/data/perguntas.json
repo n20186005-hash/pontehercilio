@@ -868,5 +868,113 @@
       "Como combinar a lagoa com uma praia oceânica?",
       "Dedique a manhã ao Centrinho e siga pela estrada para a Mole ou a Joaquina. Se incluir a Costa da Lagoa de barco, deixe a praia para outro dia."
     ]
+  ],
+  "costa-da-lagoa": [
+    [
+      "Preciso caminhar a trilha inteira para almoçar?",
+      "O barco permite descer perto do endereço escolhido. Confirme com o restaurante se há escadas ou um trecho de terra entre o cais e a mesa."
+    ],
+    [
+      "Como saber em qual trapiche esperar a volta?",
+      "Confirme com a tripulação, ao desembarcar, a parada e o sentido para o Centrinho. Anote o número do ponto mesmo que pretenda voltar por outro caminho."
+    ],
+    [
+      "Vale ir pela trilha e voltar de barco?",
+      "Vale quando o grupo tem tempo para caminhar sem pressa. Confira primeiro a situação do caminho e o horário de retorno. O barco pode deixar você longe do local onde estacionou."
+    ],
+    [
+      "E se eu tiver apenas uma hora na Lagoa?",
+      "Fique no Centrinho. O intervalo entre barcos e as paradas ao longo da margem podem consumir o tempo que você teria para passear na Costa."
+    ]
+  ],
+  "dunas-da-joaquina": [
+    [
+      "As dunas ficam na própria faixa de banho?",
+      "O acesso mais usado fica na estrada antes da praia. Combine com o grupo se o reencontro será na entrada das dunas ou junto ao mar."
+    ],
+    [
+      "Como funciona o aluguel para quem nunca praticou?",
+      "Consulte o ponto de locação sobre instrução, duração e tipo de prancha. Pergunte também se é possível trocar de equipamento durante a sessão."
+    ],
+    [
+      "O que levar para a subida?",
+      "Leve água, calçado que proteja da areia quente e uma bolsa fechada para celular e chaves. Uma mochila pequena deixa as mãos livres para carregar a prancha."
+    ],
+    [
+      "Onde esperar alguém que está descendo?",
+      "Peça ao responsável pela locação um ponto de observação fora da pista e do corredor de subida. Combine a volta junto à barraca para evitar atravessar a descida."
+    ]
+  ],
+  "mirante-do-morro-da-lagoa-da-conceicao": [
+    [
+      "Dá para ver a ponte Hercílio Luz daqui?",
+      "A paisagem principal é a Lagoa e a costa leste. Para reconhecer as pontes entre a ilha e o continente, escolha o Mirante do Morro da Cruz."
+    ],
+    [
+      "Preciso fazer trilha para alcançar a vista?",
+      "A parada fica junto à estrada. A partir da área de chegada, siga pelo acesso do deque, sem caminhar pelas curvas da rodovia."
+    ],
+    [
+      "Compensa fazer a parada no caminho de volta?",
+      "Sim. À tarde, a posição do sol favorece outras cores sobre o bairro. Se a área de parada estiver cheia, continue pela estrada até um local permitido."
+    ],
+    [
+      "Como aproveitar com pouco tempo antes do barco?",
+      "Se o embarque já tiver hora marcada, desça primeiro ao terminal. Volte ao mirante depois do passeio para evitar perder a saída por causa do trânsito nas curvas."
+    ]
+  ],
+  "parque-estadual-do-rio-vermelho": [
+    [
+      "A trilha é feita por conta própria?",
+      "A Trilha Ecológica com observação dos animais é acompanhada. Aguarde a formação do grupo e siga as orientações da equipe ao longo das passarelas."
+    ],
+    [
+      "Qual é a diferença entre a trilha e o centro de triagem?",
+      "A trilha recebe visitantes para educação ambiental. O centro de triagem cuida de animais silvestres. A visita se limita ao percurso aberto ao público."
+    ],
+    [
+      "Posso levar carrinho de bebê?",
+      "Boa parte do trajeto passa por um deque de madeira. Confirme com a recepção as condições dos trechos de ligação e a largura disponível para o carrinho antes de entrar."
+    ],
+    [
+      "Que documentos levar para a tarifa reduzida?",
+      "Leve documento de identificação e o comprovante da categoria, como carteira estudantil ou comprovante de residência no entorno. A portaria do IMA detalha os critérios de cada desconto."
+    ]
+  ],
+  "parque-municipal-da-lagoa-do-peri": [
+    [
+      "É preciso fazer trilha para ver a lagoa?",
+      "A área próxima à sede permite chegar à margem sem uma caminhada longa pela mata. Comece ali para decidir se quer acrescentar outro percurso."
+    ],
+    [
+      "Como saber se o banho está liberado?",
+      "Confira a sinalização da área de banho e o boletim de balneabilidade do IMA para o ponto da Lagoa do Peri. Use a data da coleta mais recente."
+    ],
+    [
+      "Qual é a diferença entre a visita à sede e o caminho das cachoeiras?",
+      "Na sede, a visita se concentra na margem e na área de lazer. Os caminhos para o interior da mata exigem planejamento próprio, consulta à equipe e tempo de retorno."
+    ],
+    [
+      "Como combinar a lagoa com o Matadeiro?",
+      "Siga pela estrada até a Armação, deixe o transporte na vila e atravesse a ponte de pedestres. Reserve a volta pelo mesmo caminho até a Armação."
+    ]
+  ],
+  "ilha-do-campeche": [
+    [
+      "Qual é a diferença entre Praia do Campeche e Ilha do Campeche?",
+      "A praia fica no bairro do Campeche e tem acesso por rua. A ilha fica ao largo da costa e exige travessia marítima e planejamento de entrada."
+    ],
+    [
+      "Posso escolher qualquer trilha depois de desembarcar?",
+      "Consulte os monitores sobre os roteiros disponíveis, o custo e a duração. Permaneça nas áreas liberadas e entre nos percursos restritos apenas com acompanhamento autorizado."
+    ],
+    [
+      "O que levar se quiser conhecer as gravuras?",
+      "Leve calçado adequado ao percurso indicado pelo monitor, água e uma bolsa para trazer seus resíduos. Guarde a confirmação do embarque e a hora de retorno também fora da internet."
+    ],
+    [
+      "Como organizar o dia se a saída for cancelada pelo mar?",
+      "Confirme a situação com o operador antes de mudar de praia. Se estiver na Armação, aproveite a vila e o caminho até o Matadeiro. No Campeche, faça a caminhada pela areia com vista para a ilha."
+    ]
   ]
 }

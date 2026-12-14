@@ -24,6 +24,10 @@ const next = places.find(item => item.slug === story.next);
 if (!next || next.slug === slug) throw new Error(`Roteiro inválido em ${slug}`);
 const origin = Astro.site!.origin;
 const guide = place.guide;
+const island = slug === 'ilha-do-campeche';
+const boat = island || slug === 'costa-da-lagoa';
+const accessTitle = island ? 'Embarque sugerido' : boat ? 'Terminal de partida' : guide ? 'Acesso' : 'Endereço';
+const directionsText = island ? 'Ver praia de embarque na Armação' : boat ? 'Traçar rota até o terminal lacustre' : guide ? 'Traçar rota até o acesso' : 'Traçar rota até ' + name;
 const map = 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent([name, ...(guide ? [] : [address]), 'Florianópolis, SC'].join(', '));
 const directions = 'https://www.google.com/maps/dir/?api=1&destination=' + encodeURIComponent(guide ? (address.includes('Florianópolis') ? address : address + ', Florianópolis, SC') : coords || address);
 const [latitude, longitude] = coords.split(',').map(Number) as [number, number];
@@ -42,7 +46,7 @@ const nearby = places.filter(item => item.slug !== slug && item.slug !== story.n
 const schema = [
   webPageSchema(origin, path, title, highlight),
   breadcrumbSchema(origin, [{ name: 'Início', path: '/' }, { name: 'Arredores', path: '/arredores/' }, { name, path }]),
-  { '@context': 'https://schema.org', '@type': 'TouristAttraction', name, description: highlight, url: new URL(path, origin).href, image: [photo, ...(extraPhoto ? [extraPhoto.path] : [])].map(image => new URL(image, origin).href), address, ...(coords && { geo: { '@type': 'GeoCoordinates', latitude, longitude } }), hasMap: map }
+  { '@context': 'https://schema.org', '@type': 'TouristAttraction', name, description: highlight, url: new URL(path, origin).href, image: [photo, ...(extraPhoto ? [extraPhoto.path] : [])].map(image => new URL(image, origin).href), address: boat ? name + ", Florianópolis, SC" : address, ...(coords && { geo: { '@type': 'GeoCoordinates', latitude, longitude } }), hasMap: map }
 ];
 const lodging = guide?.stay ?? (group === 'Centro'
   ? 'Para fazer o circuito histórico a pé, procure hospedagem no Centro, perto da Felipe Schmidt ou da Praça XV. Use o TICEN como referência se pretende sair de ônibus para outros bairros.'
@@ -104,6 +108,7 @@ const structured = [...schema, faqSchema(faq.map(([q,a]) => ({q:q!,a:a!})))];
         </details>
       ) : <span class="text-slate-300">{hours.replaceAll('*', '')}</span>}
       <a class="text-[#efbd8d] underline" href={map}>Localizar {name} no Google Maps</a>
+      {island && <a class="text-[#efbd8d] underline" href={managerSource}>Agendar visita no portal da Prefeitura</a>}
       <a class="text-[#efbd8d] underline" href="#avaliacoes">Avaliações de visitantes</a>
     </div>
   </section>
@@ -197,7 +202,7 @@ const structured = [...schema, faqSchema(faq.map(([q,a]) => ({q:q!,a:a!})))];
         {[
           ['Tipo de atrativo', category],
           ['Região', group + ' · Florianópolis, SC'],
-          [guide ? 'Acesso' : 'Endereço', address],
+          [accessTitle, address],
           [accessLabel, accessBody],
           ['Tempo sugerido no local', duration],
           ['Horários', hours.replaceAll('*', '')],
@@ -219,8 +224,8 @@ const structured = [...schema, faqSchema(faq.map(([q,a]) => ({q:q!,a:a!})))];
       <article class="panel rounded-3xl p-7">
         <h2 class="font-[Georgia] text-2xl">Como chegar</h2>
         <p class="mt-4 leading-8 text-slate-300">{access}</p>
-        <p class="mt-3 text-slate-300">Acesso · {address}</p>
-        <a class="mt-4 inline-block text-[#efbd8d] underline" href={directions}>{guide ? 'Traçar rota até o acesso' : 'Traçar rota até ' + name}</a>
+        <p class="mt-3 text-slate-300">{accessTitle} · {address}</p>
+        <a class="mt-4 inline-block text-[#efbd8d] underline" href={directions}>{directionsText}</a>
       </article>
     </div>
   </section>
@@ -229,7 +234,7 @@ const structured = [...schema, faqSchema(faq.map(([q,a]) => ({q:q!,a:a!})))];
       <article>
         <h2 class="font-[Georgia] text-3xl">Quanto tempo reservar?</h2>
         <p class="mt-4 leading-8 text-slate-300">{duration} para esta parada. Se incluir <a class="text-[#efbd8d] underline" href={`/arredores/${next.slug}/`}>{next.name}</a>, acrescente {next.duration} e o tempo de deslocamento entre os dois pontos.</p>
-        <a class="mt-4 inline-block text-[#efbd8d] underline" href={'https://www.google.com/maps/dir/?api=1&origin=' + encodeURIComponent(guide ? address : coords) + '&destination=' + encodeURIComponent(next.guide ? next.address : next.coords)}>Calcular o trajeto até {next.name}</a>
+        {!boat && <a class="mt-4 inline-block text-[#efbd8d] underline" href={'https://www.google.com/maps/dir/?api=1&origin=' + encodeURIComponent(guide ? address : coords) + '&destination=' + encodeURIComponent(next.guide ? next.address : next.coords)}>Calcular o trajeto até {next.name}</a>}
       </article>
       <article>
         <h2 class="font-[Georgia] text-3xl">Vale a pena incluir no roteiro?</h2>
@@ -252,7 +257,7 @@ const structured = [...schema, faqSchema(faq.map(([q,a]) => ({q:q!,a:a!})))];
       <p class="mt-4 text-slate-300">{address}</p>
       <div class="mt-4 flex flex-wrap gap-5">
         <a class="text-[#efbd8d] underline" href={map}>Localizar {name}</a>
-        <a class="text-[#efbd8d] underline" href={directions}>{guide ? 'Traçar rota até o acesso' : 'Traçar rota até ' + name}</a>
+        <a class="text-[#efbd8d] underline" href={directions}>{directionsText}</a>
       </div>
     </article>
     {guide && <a href="/arredores/#praias" class="mt-8 block text-[#efbd8d] underline">Roteiros de um a três dias na ilha</a>}
