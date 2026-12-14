@@ -3,6 +3,8 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import { breadcrumbSchema, webPageSchema } from '../../lib/schema';
 import places from '../../data/arredores.json';
 
+import perguntas from '../../data/perguntas.json';
+
 export function getStaticPaths() {
   return places.map(place => ({ params: { slug: place.slug }, props: { place } }));
 }
@@ -40,7 +42,7 @@ const lodging = guide?.stay ?? (group === 'Centro'
     : 'Para visitar a ponte e alternar passeios em vários bairros, use o Centro como base. Se pretende repetir a visita a este setor da ilha, escolha hospedagem próxima do endereço e compare os trajetos de ida e volta.');
 const accessLabel = publicShore ? 'Manutenção da orla' : 'Gestão';
 const accessBody = publicShore ? 'Prefeitura de Florianópolis · limpeza pública executada pela Comcap' : manager;
-const faq = guide ? [
+const baseFaq = guide ? [
   [question, answer],
   ['Quanto tempo reservar para ' + guide.short + '?', duration + ', mais o deslocamento desde a hospedagem.'],
   [guide.trail ? 'Onde começa o trecho a pé?' : 'Qual acesso usar?', guide.access],
@@ -58,6 +60,21 @@ const faq = guide ? [
   ['Onde consultar horários e preços?', [hours, price].filter(Boolean).join(' · ') || 'Use o contato na ficha do atrativo para planejar a visita.'],
   ['Como encaixar no roteiro da ponte?', group === 'Centro' ? 'Combine com outra parada no Centro e deixe a travessia para um trecho separado do passeio a pé.' : 'Separe a visita à ponte do deslocamento até este destino e confira a rota de volta com antecedência.']
 ];
+const extras: Record<string, string[][]> = perguntas;
+const faq = [
+  ...baseFaq,
+  ...(extras[slug] ?? []),
+  ...(guide ? [
+    ['O que torna este lugar especial?', history],
+    ['Como organizar o passeio em três etapas?', [tip, features, advice].join(' ')]
+  ] : [
+    ['De onde fotografar e como continuar a visita?', walk]
+  ])
+];
+if (faq.length !== 12 || new Set(faq.map(([q]) => q)).size !== 12 ||
+    faq.some(([q, a]) => !q?.trim() || !a?.trim())) {
+  throw new Error(`Confira as 12 perguntas e respostas de ${slug}`);
+}
 ---
 <BaseLayout attraction={{ name, map }} {title} description={highlight} {path} imagePath={photo} imageAlt={name} {schema}>
   <section id="inicio" class="container-shell pt-32 pb-14">

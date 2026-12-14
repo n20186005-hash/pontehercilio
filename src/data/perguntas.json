@@ -1,0 +1,872 @@
+{
+  "parque-da-luz": [
+    [
+      "De que lado da ponte fica o parque?",
+      "Na ilha, junto à cabeceira do Centro. Se vier do continente, organize o encontro com o grupo depois da travessia."
+    ],
+    [
+      "É melhor descansar aqui ou no meio da ponte?",
+      "Use os bancos ou a sombra das alamedas para a pausa. Assim você deixa livre a passagem de quem atravessa a ponte."
+    ]
+  ],
+  "forte-de-santana": [
+    [
+      "Por que a muralha é tão baixa em relação à ponte?",
+      "O forte ocupava a margem para vigiar o canal. A ponte veio depois e passa em outro nível, acima dessa antiga linha de defesa."
+    ],
+    [
+      "Como ver a estrutura da ponte por baixo?",
+      "Fique no passeio público junto à água e olhe na direção da torre. Para ver o tabuleiro de cima, volte à cabeceira."
+    ]
+  ],
+  "mercado-publico": [
+    [
+      "Como escolher um lugar para almoçar em grupo?",
+      "Percorra o vão central, compare os cardápios e pergunte quantas pessoas serve cada porção antes de pedir vários pratos."
+    ],
+    [
+      "Em que momento do roteiro vale comprar pescado?",
+      "Deixe as compras perecíveis para a última parada e planeje o transporte refrigerado. Para continuar a pé, prefira comer no próprio Mercado."
+    ]
+  ],
+  "praca-xv-de-novembro": [
+    [
+      "Como reconhecer a praça chegando pelas ruas do Centro?",
+      "Procure a grande figueira no jardim e a Catedral no lado alto. Esses dois pontos também ajudam a combinar um reencontro."
+    ],
+    [
+      "Como evitar subir e descer várias vezes?",
+      "Comece pelo lado da Catedral, atravesse os jardins e saia na direção do Largo da Alfândega para continuar até o Mercado."
+    ]
+  ],
+  "catedral-de-nossa-senhora-do-desterro": [
+    [
+      "Como saber se a entrada está liberada para turistas?",
+      "Observe os avisos no portal e pergunte à equipe se há celebração ou cerimônia privada antes de entrar com um grupo."
+    ],
+    [
+      "O que observar sem circular pela nave?",
+      "Da entrada, compare o alinhamento dos bancos com o eixo do altar. Mantenha as passagens laterais livres."
+    ]
+  ],
+  "casa-da-alfandega": [
+    [
+      "O que procurar nas peças de artesanato?",
+      "Compare a matéria-prima e o acabamento de peças semelhantes. Pergunte de que região vem cada trabalho e quem o produziu."
+    ],
+    [
+      "Como reconhecer a antiga função do prédio?",
+      "Observe a fachada regular de frente para o Largo e a proximidade do Mercado. Os dois edifícios ajudam a imaginar a circulação de mercadorias na antiga orla."
+    ]
+  ],
+  "capela-menino-deus": [
+    [
+      "A visita passa pelas dependências do hospital?",
+      "Use a entrada identificada da capela. Evite circular pelos corredores assistenciais para procurar o templo."
+    ],
+    [
+      "Como fazer uma visita discreta com um grupo?",
+      "Reúna as pessoas antes de chegar ao portal e entre em pequenos grupos. Deixe as explicações para a saída, longe dos pacientes."
+    ]
+  ],
+  "capela-do-divino-espirito-santo": [
+    [
+      "Qual praça serve de referência para chegar?",
+      "Procure a Praça Getúlio Vargas, também conhecida como Praça dos Bombeiros. A capela fica junto ao jardim."
+    ],
+    [
+      "Como notar a diferença de escala em relação à Catedral?",
+      "Observe a altura do portal em relação aos prédios vizinhos e compare a largura da fachada com a das duas torres da Catedral."
+    ]
+  ],
+  "casa-da-literatura-poeta-cruz-e-souza": [
+    [
+      "Como escolher o dia para uma visita literária?",
+      "Procure na programação o título da atividade, o público indicado e a necessidade de inscrição. Uma oficina pode ocupar boa parte do turno."
+    ],
+    [
+      "Como aproveitar a visita com adolescentes?",
+      "Escolham antes um poema de Cruz e Sousa e levem o texto. Na saída, comparem as imagens do poema com o que viram na praça."
+    ]
+  ],
+  "igreja-de-nossa-senhora-do-rosario": [
+    [
+      "É preciso subir todos os degraus para apreciar a fachada?",
+      "Do início da escadaria já se vê o conjunto. A subida acrescenta a vista da rua em direção ao Centro."
+    ],
+    [
+      "Como planejar a visita com alguém que evita escadas?",
+      "Combine o encontro na parte baixa e consulte a igreja sobre a entrada adequada antes de incluir o interior no passeio."
+    ]
+  ],
+  "igreja-sao-francisco": [
+    [
+      "Qual detalhe observar de perto na fachada?",
+      "Compare o desenho do portal com o das janelas acima. Afaste-se pela calçada para ver como os vãos se alinham."
+    ],
+    [
+      "Como fazer a parada durante o movimento do comércio?",
+      "Escolha um ponto de espera fora das portas das lojas e atravesse pela faixa para observar a fachada sem parar na pista."
+    ]
+  ],
+  "igreja-presbiteriana": [
+    [
+      "O que muda em relação às igrejas da Praça XV?",
+      "Aqui o templo aparece no alinhamento de uma rua residencial. Observe a distância entre a porta e a calçada e a altura das casas vizinhas."
+    ],
+    [
+      "Como organizar uma visita de estudo?",
+      "Informe à comunidade o tamanho do grupo e o tema da visita. Combine antes quem poderá receber a turma e em qual horário."
+    ]
+  ],
+  "museu-da-escola-catarinense": [
+    [
+      "O que fazer com crianças no museu?",
+      "Peça que comparem uma sala antiga com a escola de hoje, procurando diferenças nas carteiras, na iluminação e no lugar do professor."
+    ],
+    [
+      "Como dividir o tempo entre prédio e exposição?",
+      "Percorra primeiro as áreas de circulação liberadas e depois escolha uma sala para ler as legendas com calma. Reserve a saída para rever a fachada."
+    ]
+  ],
+  "museu-de-florianopolis": [
+    [
+      "Por onde começar para entender as mudanças da cidade?",
+      "Procure mapas ou imagens de épocas diferentes na exposição e escolha um ponto conhecido, como a Praça XV, para acompanhar as transformações."
+    ],
+    [
+      "Que atividade fazer ao sair com crianças?",
+      "Escolham um detalhe visto no museu e tentem localizá-lo na praça. Comparem a posição das fachadas com a circulação atual de pedestres."
+    ]
+  ],
+  "museu-do-homem-do-sambaqui": [
+    [
+      "O que significa sambaqui?",
+      "É um sítio arqueológico formado por atividades de antigas comunidades, com acúmulo de conchas e outros vestígios. As legendas ajudam a situar cada achado."
+    ],
+    [
+      "Como comparar os objetos das vitrines?",
+      "Leia primeiro a procedência e a datação. Depois compare os materiais de peças do mesmo sítio antes de passar a outra vitrine."
+    ]
+  ],
+  "museu-historico-de-santa-catarina": [
+    [
+      "O museu e o Palácio Cruz e Sousa têm entradas diferentes?",
+      "O museu ocupa o palácio. Use o endereço do edifício na Praça XV e consulte ali quais ambientes estão abertos."
+    ],
+    [
+      "O que observar além das peças expostas?",
+      "Compare os detalhes das portas, dos pisos e dos tetos nas salas liberadas. A decoração ajuda a perceber as diferenças entre os ambientes do palácio."
+    ]
+  ],
+  "museu-victor-meirelles": [
+    [
+      "Como reconhecer a casa do pintor na rua?",
+      "Procure a identificação do museu no sobrado e observe a proximidade das janelas com a calçada. A escala é a de uma casa do Centro antigo."
+    ],
+    [
+      "Como apreciar uma pintura com pouco tempo?",
+      "Escolha uma obra, observe o conjunto a certa distância e depois aproxime-se até o limite permitido para comparar luz, cor e pinceladas."
+    ]
+  ],
+  "teatro-alvaro-de-carvalho-tac": [
+    [
+      "Como escolher um assento para o espetáculo?",
+      "Confira o mapa da sessão e a posição do palco. Se precisar evitar degraus, verifique o trajeto até o setor antes de comprar."
+    ],
+    [
+      "O que conferir no ingresso antes de sair?",
+      "Veja a data, a sessão, o setor e a regra de entrada após o início. Para meia-entrada, separe o documento exigido."
+    ]
+  ],
+  "praca-dos-bombeiros-getulio-vargas": [
+    [
+      "Praça dos Bombeiros e Praça Getúlio Vargas são o mesmo lugar?",
+      "Sim. Use Praça Getúlio Vargas na busca e indique a capela como ponto de encontro para quem conhece o apelido local."
+    ],
+    [
+      "Onde fazer uma pausa no meio da caminhada?",
+      "Escolha um trecho sombreado junto aos caminhos do jardim, fora da passagem entre a praça e a capela."
+    ]
+  ],
+  "praca-celso-ramos": [
+    [
+      "Como reconhecer a saída em direção à Beira-Mar?",
+      "Localize a avenida a partir do limite do jardim e siga pela calçada até o cruzamento sinalizado mais próximo."
+    ],
+    [
+      "É uma boa parada para quem viaja com carrinho de bebê?",
+      "Faça um circuito curto pelos caminhos mais largos e confira as rampas nas esquinas antes de atravessar para a orla."
+    ]
+  ],
+  "mirante-do-morro-da-cruz": [
+    [
+      "Como decidir se vale subir em dia nublado?",
+      "Observe o alto do morro a partir do Centro. Se o topo estiver encoberto, faça primeiro o roteiro da praça e reavalie a visibilidade mais tarde."
+    ],
+    [
+      "Como localizar a Hercílio Luz entre as outras pontes?",
+      "Procure as duas torres e a curva dos cabos sobre o canal. Depois acompanhe o tabuleiro até a cabeceira do Parque da Luz."
+    ]
+  ],
+  "parque-de-coqueiros": [
+    [
+      "Qual margem aparece do outro lado da água?",
+      "Do continente você olha para a ilha. Use os prédios do Centro como referência para acompanhar a curva da costa."
+    ],
+    [
+      "Como dividir o passeio entre quem quer caminhar e quem quer descansar?",
+      "Marquem um ponto fixo na entrada do parque. Quem seguir pela orla pode voltar ao mesmo lugar antes de o grupo partir para Itaguaçu."
+    ]
+  ],
+  "praia-de-itaguacu": [
+    [
+      "Como perceber o efeito da maré nas pedras?",
+      "Compare a parte escura e úmida dos blocos com a parte seca. Em outra hora do dia, repare na largura da faixa que ficou exposta."
+    ],
+    [
+      "Como combinar a parada com uma refeição?",
+      "Percorra primeiro a calçada junto à água e escolha um restaurante na região de Coqueiros na volta. Evite trocar de vaga a cada parada."
+    ]
+  ],
+  "praia-do-bom-abrigo": [
+    [
+      "O que distingue o Bom Abrigo de Itaguaçu?",
+      "Aqui o desenho da enseada e as casas próximas da água chamam mais atenção. Em Itaguaçu, os grandes blocos de pedra dominam a paisagem."
+    ],
+    [
+      "Como reencontrar o grupo depois da caminhada?",
+      "Escolha antes uma esquina na Rua Theófilo de Almeida e salve o ponto no celular. A praia tem mais de um ângulo de acesso."
+    ]
+  ],
+  "praia-das-palmeiras": [
+    [
+      "Que vista vale comparar com a de Itaguaçu?",
+      "Do alto da Rua das Palmeiras, procure a linha da costa e a margem da ilha. Em Itaguaçu, compare a mesma paisagem perto do nível da água."
+    ],
+    [
+      "Como planejar a visita se alguém evita descidas?",
+      "Faça a parada no trecho alto e combine o transporte na própria rua. Assim o grupo evita descer até a areia e subir de volta."
+    ]
+  ],
+  "jardim-botanico-de-florianopolis": [
+    [
+      "O que procurar nos troncos das árvores?",
+      "Procure plantas que usam os galhos como suporte. Observe como recebem luz em diferentes alturas sem retirar folhas nem flores."
+    ],
+    [
+      "Como tornar o passeio interessante para crianças?",
+      "Escolham três formatos de folha para desenhar e comparem a sombra de árvores diferentes. Usem as placas para descobrir os nomes."
+    ]
+  ],
+  "parque-ecologico-corrego-grande": [
+    [
+      "Como observar os animais sem assustá-los?",
+      "Diminua o passo nos trechos de sombra e escute antes de se aproximar. Mantenha distância e deixe os alimentos guardados."
+    ],
+    [
+      "Que percurso escolher depois de chuva?",
+      "Pergunte na entrada quais caminhos estão liberados e prefira trechos firmes. Se houver lama, volte pelo mesmo caminho sem abrir atalhos na vegetação."
+    ]
+  ],
+  "centro-integrado-de-cultura-cic": [
+    [
+      "Como combinar uma exposição e uma sessão de cinema?",
+      "Comece pelo horário fixo da sessão e reserve o intervalo anterior para uma única exposição. Verifique onde fica a sala antes de entrar na galeria."
+    ],
+    [
+      "Onde marcar encontro quando o grupo vai a eventos diferentes?",
+      "Combine o reencontro no acesso da Avenida Irineu Bornhausen e envie a todos o nome da sala de cada atividade."
+    ]
+  ],
+  "praia-do-cacupe": [
+    [
+      "Para que lado olhar no fim da tarde?",
+      "Olhe para a margem continental da Baía Norte e procure um trecho público com vista aberta entre as árvores."
+    ],
+    [
+      "Dá para percorrer toda a margem pela areia?",
+      "Planeje paradas separadas pelos acessos públicos. A faixa de areia varia com a maré e pode desaparecer entre os trechos."
+    ]
+  ],
+  "ponta-do-sambaqui": [
+    [
+      "Como diferenciar a ponta do restante de Sambaqui?",
+      "Acompanhe a mudança de direção da margem. Na ponta, o campo de visão sobre a baía se abre para mais de um lado."
+    ],
+    [
+      "Onde observar os barcos sem interferir no trabalho local?",
+      "Fique na margem pública, fora dos pontos de embarque. Evite passar entre canoas, cabos e equipamentos de pesca."
+    ]
+  ],
+  "projeto-tamar": [
+    [
+      "Como ajudar as crianças a reconhecer as tartarugas?",
+      "Escolham uma espécie nos painéis e procurem a forma do casco e da cabeça nos tanques. Comparem o que viram antes de passar ao próximo."
+    ],
+    [
+      "Como acompanhar uma atividade educativa?",
+      "Na chegada, pergunte à equipe quais atividades estão previstas para aquele turno e onde começam. Use o intervalo para percorrer os painéis."
+    ]
+  ],
+  "fortaleza-de-sao-jose-da-ponta-grossa": [
+    [
+      "Qual a relação entre a fortaleza e a Praia do Forte?",
+      "A fortaleza ocupa o terreno elevado acima da praia. Dos pátios, a abertura da baía ajuda a entender a escolha do local para vigiar a entrada."
+    ],
+    [
+      "Como organizar a visita com alguém que tem dificuldade em rampas?",
+      "Antes de subir, consulte a equipe sobre os trechos acessíveis e os desníveis entre pátios. Escolha os ambientes de acordo com esse percurso."
+    ]
+  ],
+  "praia-da-joaquina": [
+    [
+      "Como dividir o tempo entre as dunas e a praia?",
+      "Separe um bloco para as dunas e outro para a orla. Se quiser praticar sandboard, consulte a disponibilidade antes de descer para a areia."
+    ],
+    [
+      "De onde acompanhar os surfistas?",
+      "Fique na areia seca, perto do setor onde as ondas se formam em sequência. Observe algumas séries antes de escolher o melhor ângulo."
+    ]
+  ],
+  "praia-brava": [
+    [
+      "Como comparar a Brava com a Lagoinha do Norte?",
+      "Na Brava, reserve tempo para acompanhar a arrebentação. Para ver uma enseada menor, com barcos perto da margem, siga até a Lagoinha do Norte."
+    ],
+    [
+      "Que ponto usar para reencontrar o grupo?",
+      "Escolham a mesma saída para a Avenida Tom Traugott Wildi e registrem o nome da passagem. Os edifícios vistos da praia podem parecer semelhantes."
+    ],
+    [
+      "Como escolher um trecho para entrar no mar?",
+      "Procure um posto de guarda-vidas, confira as bandeiras e pergunte pelas condições daquele trecho. As correntes podem variar ao longo da mesma praia."
+    ],
+    [
+      "O que fazer quando o vento levanta muita areia?",
+      "Reduza a distância até a saída, guarde a câmera em uma bolsa fechada e evite abrir o equipamento ao vento. Deixe a caminhada longa para um período mais calmo."
+    ]
+  ],
+  "praia-da-armacao": [
+    [
+      "O que significa armação neste contexto?",
+      "Era o nome dado às instalações ligadas à caça e ao processamento de baleias. O nome da vila preserva essa parte da história local."
+    ],
+    [
+      "Onde dividir o grupo antes de seguir para o Matadeiro?",
+      "Combinem o reencontro na igreja da Armação. Quem ficar na vila pode explorar o entorno da praça enquanto os demais atravessam o canal."
+    ],
+    [
+      "Que cuidados tomar ao fotografar a comunidade?",
+      "Faça as fotos a partir das áreas públicas e peça autorização para retratos. Deixe as passagens entre as casas, os barcos e a água livres."
+    ],
+    [
+      "Como organizar o passeio com crianças?",
+      "Escolham um barco à vista e observem de onde ele parte e como chega à margem. Façam a pausa longe dos cabos e das áreas de trabalho."
+    ]
+  ],
+  "praia-da-barra-da-lagoa": [
+    [
+      "De que lado do canal fica a praia mais extensa?",
+      "Fique do lado da Rua Amaro Coelho para caminhar na direção do Moçambique. A ponte leva à enseada menor da Prainha."
+    ],
+    [
+      "Como observar as embarcações de perto?",
+      "Escolha um ponto na margem com vista para a curva do canal. Deixe os locais de atracação livres para o embarque."
+    ],
+    [
+      "Que cuidados tomar ao fotografar a comunidade?",
+      "Faça as fotos a partir das áreas públicas e peça autorização para retratos. Deixe as passagens entre as casas, os barcos e a água livres."
+    ],
+    [
+      "Como organizar o passeio com crianças?",
+      "Escolham um barco à vista e observem de onde ele parte e como chega à margem. Façam a pausa longe dos cabos e das áreas de trabalho."
+    ]
+  ],
+  "praia-da-cachoeira-do-bom-jesus": [
+    [
+      "Como decidir em que direção caminhar?",
+      "Siga para Canasvieiras se quiser terminar perto de lojas ou para Ponta das Canas se preferir ver a costa mudar de direção."
+    ],
+    [
+      "Como voltar ao acesso da Rua do Paraíso?",
+      "Antes de sair, fotografe a passagem vista da areia. Use a imagem junto com o ponto salvo no mapa para reconhecer a saída."
+    ],
+    [
+      "Como escolher a maré para caminhar com crianças?",
+      "Consulte a tábua de marés de Florianópolis e prefira um intervalo com areia livre na ida e na volta. Escolha um trecho próximo de uma saída pública."
+    ],
+    [
+      "Como conferir a qualidade da água antes do banho?",
+      "Consulte o mapa de balneabilidade do IMA de Santa Catarina e selecione o ponto de coleta mais próximo do acesso escolhido. Confira também a data da amostra."
+    ]
+  ],
+  "praia-da-daniela": [
+    [
+      "O que é o Pontal da Daniela?",
+      "É a parte alongada da costa que avança na baía. Na caminhada, observe como as casas dão lugar a uma faixa de vegetação mais contínua."
+    ],
+    [
+      "Como chegar à areia sem pisar na restinga?",
+      "Procure as aberturas públicas a partir das ruas do bairro. Volte pelo mesmo corredor mesmo que a vegetação pareça baixa e fácil de atravessar."
+    ],
+    [
+      "Como escolher a maré para caminhar com crianças?",
+      "Consulte a tábua de marés de Florianópolis e prefira um intervalo com areia livre na ida e na volta. Escolha um trecho próximo de uma saída pública."
+    ],
+    [
+      "Como conferir a qualidade da água antes do banho?",
+      "Consulte o mapa de balneabilidade do IMA de Santa Catarina e selecione o ponto de coleta mais próximo do acesso escolhido. Confira também a data da amostra."
+    ]
+  ],
+  "praia-da-galheta": [
+    [
+      "Como reconhecer a saída para a Mole?",
+      "Ao chegar à Galheta, olhe para trás e registre o início do caminho junto ao costão. Volte pela mesma passagem demarcada."
+    ],
+    [
+      "Como preservar a privacidade de quem está na praia?",
+      "Enquadre os morros e o mar quando o trecho estiver livre. Evite fotografar pessoas identificáveis sem consentimento."
+    ],
+    [
+      "Como planejar a volta pela trilha?",
+      "Anote a duração da ida e separe uma margem para as subidas, as pausas e a caminhada até o transporte. Se o ritmo cair, reduza o tempo na areia."
+    ],
+    [
+      "O que fazer se chover antes da saída?",
+      "Consulte as condições do caminho no acesso e respeite os bloqueios. Se o piso estiver escorregadio, adie a travessia e fique no bairro de partida."
+    ]
+  ],
+  "praia-da-lagoinha-de-ponta-das-canas": [
+    [
+      "Que passeio cabe depois da Lagoinha?",
+      "Volte à vila de Ponta das Canas para comer ou siga por estrada até a Brava para comparar o desenho das duas enseadas."
+    ],
+    [
+      "Onde estender a toalha perto dos barcos?",
+      "Escolha areia livre, afastada das cordas e do caminho das canoas. Observe por onde os pescadores puxam as embarcações antes de se instalar."
+    ],
+    [
+      "Como escolher a maré para caminhar com crianças?",
+      "Consulte a tábua de marés de Florianópolis e prefira um intervalo com areia livre na ida e na volta. Escolha um trecho próximo de uma saída pública."
+    ],
+    [
+      "Como conferir a qualidade da água antes do banho?",
+      "Consulte o mapa de balneabilidade do IMA de Santa Catarina e selecione o ponto de coleta mais próximo do acesso escolhido. Confira também a data da amostra."
+    ]
+  ],
+  "praia-da-lagoinha-do-leste": [
+    [
+      "Qual ponto de partida usar para voltar ao mesmo bairro?",
+      "Entre pela trilha do Pântano do Sul e retorne por ela. A saída pelo Matadeiro termina em outro ponto e muda a logística de transporte."
+    ],
+    [
+      "É preciso subir outro morro para ver a lagoa?",
+      "A margem pode ser apreciada da própria praia. Deixe uma subida adicional para outro roteiro se já tiver gasto boa parte do tempo na ida."
+    ],
+    [
+      "Quais itens separar antes de sair do Pântano?",
+      "Leve água e lanche para o dia, calçado com boa aderência e um mapa que funcione sem sinal. Guarde espaço para trazer de volta todos os resíduos."
+    ],
+    [
+      "O que fazer se chover antes da saída?",
+      "Consulte as condições do caminho no acesso e respeite os bloqueios. Se o piso estiver escorregadio, adie a travessia e fique no bairro de partida."
+    ]
+  ],
+  "praia-da-solidao": [
+    [
+      "Onde termina o passeio curto da Solidão?",
+      "Use a ponte sobre o Rio das Pacas como limite. A continuação para o Saquinho acrescenta uma caminhada pela encosta."
+    ],
+    [
+      "Qual praia combinar sem acrescentar outra trilha?",
+      "Faça uma parada nos Açores no caminho de volta pela estrada. A faixa extensa de areia contrasta com a enseada curta da Solidão."
+    ],
+    [
+      "Como escolher a maré para caminhar com crianças?",
+      "Consulte a tábua de marés de Florianópolis e prefira um intervalo com areia livre na ida e na volta. Escolha um trecho próximo de uma saída pública."
+    ],
+    [
+      "Como conferir a qualidade da água antes do banho?",
+      "Consulte o mapa de balneabilidade do IMA de Santa Catarina e selecione o ponto de coleta mais próximo do acesso escolhido. Confira também a data da amostra."
+    ]
+  ],
+  "praia-de-canajure": [
+    [
+      "É possível percorrer as seis faixas de areia de uma vez?",
+      "A maré muda o espaço disponível entre as pedras. Escolha um trecho acessível e volte se a passagem exigir subir nos blocos."
+    ],
+    [
+      "Como diferenciar Canajurê das praias vizinhas?",
+      "Procure a pequena sucessão de recantos entre Jurerê e Canasvieiras. Os costões dividem a areia em trechos bem menores que os dos dois balneários."
+    ],
+    [
+      "Como planejar a volta pela trilha?",
+      "Anote a duração da ida e separe uma margem para as subidas, as pausas e a caminhada até o transporte. Se o ritmo cair, reduza o tempo na areia."
+    ],
+    [
+      "O que fazer se chover antes da saída?",
+      "Consulte as condições do caminho no acesso e respeite os bloqueios. Se o piso estiver escorregadio, adie a travessia e fique no bairro de partida."
+    ]
+  ],
+  "praia-de-canasvieiras": [
+    [
+      "Qual trecho escolher para caminhar longe das filas de embarque?",
+      "Deixe o trapiche para trás e siga pela areia na direção de Cachoeira do Bom Jesus. Marque a rua de saída antes de começar."
+    ],
+    [
+      "Onde encontrar quem chega pelo comércio?",
+      "Combine o encontro no fim da Avenida das Nações, junto à orla. Depois sigam juntos para o ponto de embarque indicado no bilhete."
+    ],
+    [
+      "Como escolher a maré para caminhar com crianças?",
+      "Consulte a tábua de marés de Florianópolis e prefira um intervalo com areia livre na ida e na volta. Escolha um trecho próximo de uma saída pública."
+    ],
+    [
+      "Como conferir a qualidade da água antes do banho?",
+      "Consulte o mapa de balneabilidade do IMA de Santa Catarina e selecione o ponto de coleta mais próximo do acesso escolhido. Confira também a data da amostra."
+    ]
+  ],
+  "praia-de-jurere": [
+    [
+      "Como comparar Jurerê Tradicional e Internacional a pé?",
+      "Faça a ida pela areia e a volta pelas ruas públicas paralelas. Repare na largura das avenidas e na passagem entre áreas residenciais e comerciais."
+    ],
+    [
+      "Qual passeio combina com interesse em história?",
+      "Reserve outro turno para a Fortaleza de São José da Ponta Grossa. Consulte a hora da última entrada antes de decidir quanto tempo passar na praia."
+    ],
+    [
+      "Como escolher a maré para caminhar com crianças?",
+      "Consulte a tábua de marés de Florianópolis e prefira um intervalo com areia livre na ida e na volta. Escolha um trecho próximo de uma saída pública."
+    ],
+    [
+      "Como conferir a qualidade da água antes do banho?",
+      "Consulte o mapa de balneabilidade do IMA de Santa Catarina e selecione o ponto de coleta mais próximo do acesso escolhido. Confira também a data da amostra."
+    ]
+  ],
+  "praia-de-ponta-das-canas": [
+    [
+      "Como reconhecer a área de pesca?",
+      "Observe os cabos, os barcos junto à margem e os corredores usados para puxar as canoas. Circule pela parte livre da areia."
+    ],
+    [
+      "Qual é a diferença em relação à Brava?",
+      "Ponta das Canas se abre para a baía e tem presença de barcos de pesca. A Brava fica do lado oceânico, entre morros mais fechados."
+    ],
+    [
+      "Como observar a ponta com a maré alta?",
+      "Fique perto da vila e acompanhe com os olhos o contorno da vegetação. Se faltar areia para passar, retorne pelo mesmo acesso."
+    ],
+    [
+      "Como organizar o passeio com crianças?",
+      "Escolham um barco à vista e observem de onde ele parte e como chega à margem. Façam a pausa longe dos cabos e das áreas de trabalho."
+    ]
+  ],
+  "praia-de-santo-antonio-de-lisboa": [
+    [
+      "Como combinar a vila com Sambaqui?",
+      "Faça o trecho entre as comunidades por estrada. Se a prioridade for a luz nas fachadas, deixe Santo Antônio para a última parada da tarde."
+    ],
+    [
+      "O que procurar nas casas antigas?",
+      "Observe os contornos das aberturas, as cores e a distância entre as portas e a rua. Compare casas vizinhas a partir da calçada."
+    ],
+    [
+      "Que cuidados tomar ao fotografar a comunidade?",
+      "Faça as fotos a partir das áreas públicas e peça autorização para retratos. Deixe as passagens entre as casas, os barcos e a água livres."
+    ],
+    [
+      "Como organizar o passeio com crianças?",
+      "Escolham um barco à vista e observem de onde ele parte e como chega à margem. Façam a pausa longe dos cabos e das áreas de trabalho."
+    ]
+  ],
+  "praia-do-campeche": [
+    [
+      "Qual acesso usar para encontrar o grupo no trecho central?",
+      "Marquem a chegada da Avenida Pequeno Príncipe à praia. A entrada pela Lagoa Pequena fica em outro setor da extensa faixa de areia."
+    ],
+    [
+      "Como evitar a área de manobras das pipas de kitesurfe?",
+      "Observe onde os praticantes montam o equipamento e escolha um trecho fora das linhas e dos pontos de decolagem."
+    ],
+    [
+      "Como escolher um trecho para entrar no mar?",
+      "Procure um posto de guarda-vidas, confira as bandeiras e pergunte pelas condições daquele trecho. As correntes podem variar ao longo da mesma praia."
+    ],
+    [
+      "O que fazer quando o vento levanta muita areia?",
+      "Reduza a distância até a saída, guarde a câmera em uma bolsa fechada e evite abrir o equipamento ao vento. Deixe a caminhada longa para um período mais calmo."
+    ]
+  ],
+  "praia-do-forte": [
+    [
+      "Qual visita fazer primeiro, praia ou fortaleza?",
+      "Confira o horário de entrada da fortaleza. Se o tempo estiver justo, faça primeiro a parte histórica e deixe a praia para depois da descida."
+    ],
+    [
+      "Qual referência usar para voltar a Jurerê?",
+      "Identifique a bifurcação na chegada e registre o caminho da subida. Volte pela via de acesso em vez de tentar contornar o costão."
+    ],
+    [
+      "Como escolher a maré para caminhar com crianças?",
+      "Consulte a tábua de marés de Florianópolis e prefira um intervalo com areia livre na ida e na volta. Escolha um trecho próximo de uma saída pública."
+    ],
+    [
+      "Como conferir a qualidade da água antes do banho?",
+      "Consulte o mapa de balneabilidade do IMA de Santa Catarina e selecione o ponto de coleta mais próximo do acesso escolhido. Confira também a data da amostra."
+    ]
+  ],
+  "praia-do-gravata": [
+    [
+      "Como calcular o tempo da trilha até a praia?",
+      "Conte cerca de 1,25 km por sentido e acrescente tempo para as paradas na encosta. A volta inclui recuperar a altura perdida na descida."
+    ],
+    [
+      "Onde observar os gravatás?",
+      "Procure as folhas dispostas em roseta ao longo do caminho. Observe da trilha e evite afastar a vegetação para conseguir uma foto."
+    ],
+    [
+      "Como planejar a volta pela trilha?",
+      "Anote a duração da ida e separe uma margem para as subidas, as pausas e a caminhada até o transporte. Se o ritmo cair, reduza o tempo na areia."
+    ],
+    [
+      "O que fazer se chover antes da saída?",
+      "Consulte as condições do caminho no acesso e respeite os bloqueios. Se o piso estiver escorregadio, adie a travessia e fique no bairro de partida."
+    ]
+  ],
+  "praia-do-matadeiro": [
+    [
+      "O que é o sangradouro da Lagoa do Peri?",
+      "É o curso de água que escoa da lagoa em direção ao mar. A ponte sobre ele marca a passagem entre a Armação e o Matadeiro."
+    ],
+    [
+      "Preciso seguir até a Lagoinha do Leste?",
+      "Para conhecer o Matadeiro, basta fazer o percurso da ponte até a enseada. A trilha para a Lagoinha exige outro planejamento e muito mais tempo."
+    ],
+    [
+      "Como fazer a travessia com pouca bagagem?",
+      "Prefira uma mochila que deixe as mãos livres. Leve água e calçado confortável para o caminho entre a ponte e a areia."
+    ],
+    [
+      "O que combinar se o grupo se separar?",
+      "Definam uma hora de retorno e um ponto fora da passagem, do lado de onde sairá o transporte. Salvem a rua de embarque antes de cruzar o canal."
+    ]
+  ],
+  "praia-do-mocambique": [
+    [
+      "A que horas fecha o portão da praia?",
+      "O acesso pelo portão funciona das 6h às 22h. Planeje a caminhada para reencontrar a saída ainda com luz natural."
+    ],
+    [
+      "Como reconhecer a saída na volta?",
+      "Salve o ponto em que o caminho da mata chega à areia e fotografe a sinalização. A orla é longa e tem poucas construções como referência."
+    ],
+    [
+      "Como escolher um trecho para entrar no mar?",
+      "Procure um posto de guarda-vidas, confira as bandeiras e pergunte pelas condições daquele trecho. As correntes podem variar ao longo da mesma praia."
+    ],
+    [
+      "O que fazer quando o vento levanta muita areia?",
+      "Reduza a distância até a saída, guarde a câmera em uma bolsa fechada e evite abrir o equipamento ao vento. Deixe a caminhada longa para um período mais calmo."
+    ]
+  ],
+  "praia-do-morro-das-pedras": [
+    [
+      "Qual direção escolher para uma caminhada mais longa?",
+      "Siga pela areia no sentido do Campeche, afastando-se do costão. Determine a hora de voltar antes de perder de vista o acesso."
+    ],
+    [
+      "Como encaixar uma parada na Lagoa do Peri?",
+      "Retorne à estrada e continue em direção à Armação. Trate o acesso à lagoa como uma parada separada do trecho de praia."
+    ],
+    [
+      "Como escolher um trecho para entrar no mar?",
+      "Procure um posto de guarda-vidas, confira as bandeiras e pergunte pelas condições daquele trecho. As correntes podem variar ao longo da mesma praia."
+    ],
+    [
+      "O que fazer quando o vento levanta muita areia?",
+      "Reduza a distância até a saída, guarde a câmera em uma bolsa fechada e evite abrir o equipamento ao vento. Deixe a caminhada longa para um período mais calmo."
+    ]
+  ],
+  "praia-do-pantano-sul": [
+    [
+      "Como ver as redes e canoas sem atrapalhar a pesca?",
+      "Observe da lateral dos ranchos e deixe livre a linha entre os barcos e a água. Peça permissão antes de fotografar o trabalho de perto."
+    ],
+    [
+      "Onde começar a trilha para a Lagoinha do Leste?",
+      "Procure a Rua Manoel Pedro Oliveira. A entrada da praia pela Rua Manoel Vidal serve melhor para conhecer a vila e os restaurantes."
+    ],
+    [
+      "Como escolher peixe para dividir na mesa?",
+      "Pergunte quais peixes estão disponíveis, se o preço é por peso ou por prato e quantas pessoas a porção serve. Confira os acompanhamentos antes de pedir."
+    ],
+    [
+      "Como organizar o passeio com crianças?",
+      "Escolham um barco à vista e observem de onde ele parte e como chega à margem. Façam a pausa longe dos cabos e das áreas de trabalho."
+    ]
+  ],
+  "praia-do-ribeirao-da-ilha": [
+    [
+      "Como escolher um restaurante para provar ostras?",
+      "Pergunte pela origem, pelo preparo e pelo tamanho da porção. Para comparar receitas, veja se a casa oferece porções menores."
+    ],
+    [
+      "Como combinar a Freguesia com Naufragados?",
+      "Passe primeiro pela Freguesia a caminho da Caieira e deixe a refeição para a volta. Reserve a maior parte do dia para a trilha."
+    ],
+    [
+      "Que cuidados tomar ao fotografar a comunidade?",
+      "Faça as fotos a partir das áreas públicas e peça autorização para retratos. Deixe as passagens entre as casas, os barcos e a água livres."
+    ],
+    [
+      "Como organizar o passeio com crianças?",
+      "Escolham um barco à vista e observem de onde ele parte e como chega à margem. Façam a pausa longe dos cabos e das áreas de trabalho."
+    ]
+  ],
+  "praia-do-santinho": [
+    [
+      "Em que lado ficam as inscrições rupestres?",
+      "Procure a sinalização do sítio no setor sul. Se estiver junto às dunas do norte, reserve tempo para percorrer a extensão da praia."
+    ],
+    [
+      "O que combinar com a visita às gravuras?",
+      "Depois de observar o costão, caminhe na direção das dunas para comparar a rocha exposta com o relevo de areia. Use apenas as passagens liberadas."
+    ],
+    [
+      "Como escolher um trecho para entrar no mar?",
+      "Procure um posto de guarda-vidas, confira as bandeiras e pergunte pelas condições daquele trecho. As correntes podem variar ao longo da mesma praia."
+    ],
+    [
+      "O que fazer quando o vento levanta muita areia?",
+      "Reduza a distância até a saída, guarde a câmera em uma bolsa fechada e evite abrir o equipamento ao vento. Deixe a caminhada longa para um período mais calmo."
+    ]
+  ],
+  "praia-do-saquinho": [
+    [
+      "Onde termina o trecho de carro?",
+      "Organize o desembarque na Solidão, perto do caminho após a ponte do Rio das Pacas. O acesso final ao Saquinho é a pé."
+    ],
+    [
+      "Como atravessar o trecho junto às casas?",
+      "Siga pelo caminho público, sem usar quintais como atalhos. Faça pausas nos trechos largos para manter livre a passagem dos moradores."
+    ],
+    [
+      "Como planejar a volta pela trilha?",
+      "Anote a duração da ida e separe uma margem para as subidas, as pausas e a caminhada até o transporte. Se o ritmo cair, reduza o tempo na areia."
+    ],
+    [
+      "O que fazer se chover antes da saída?",
+      "Consulte as condições do caminho no acesso e respeite os bloqueios. Se o piso estiver escorregadio, adie a travessia e fique no bairro de partida."
+    ]
+  ],
+  "praia-dos-acores": [
+    [
+      "Como reconhecer o lado do Pântano do Sul?",
+      "Procure a concentração de barcos e as casas da vila na mesma curva de areia. Esse é o sentido para quem pretende terminar perto dos restaurantes."
+    ],
+    [
+      "Como fazer um passeio curto a partir da Rua das Esmeraldas?",
+      "Caminhe só até abrir a vista para as ilhas e retorne ao mesmo acesso. A ida completa à vila é opcional."
+    ],
+    [
+      "Como escolher um trecho para entrar no mar?",
+      "Procure um posto de guarda-vidas, confira as bandeiras e pergunte pelas condições daquele trecho. As correntes podem variar ao longo da mesma praia."
+    ],
+    [
+      "O que fazer quando o vento levanta muita areia?",
+      "Reduza a distância até a saída, guarde a câmera em uma bolsa fechada e evite abrir o equipamento ao vento. Deixe a caminhada longa para um período mais calmo."
+    ]
+  ],
+  "praia-dos-ingleses": [
+    [
+      "O que significa Zinga nas referências locais?",
+      "É um apelido usado para os Ingleses. Para chamar transporte, informe o nome oficial da praia e a rua do encontro."
+    ],
+    [
+      "Como chegar ao Santinho depois de visitar os Ingleses?",
+      "Use o acesso viário pelo setor sul, na direção da Estrada Vereador Onildo Lemos. Evite improvisar uma travessia pelas dunas."
+    ],
+    [
+      "Como escolher um trecho para entrar no mar?",
+      "Procure um posto de guarda-vidas, confira as bandeiras e pergunte pelas condições daquele trecho. As correntes podem variar ao longo da mesma praia."
+    ],
+    [
+      "O que fazer quando o vento levanta muita areia?",
+      "Reduza a distância até a saída, guarde a câmera em uma bolsa fechada e evite abrir o equipamento ao vento. Deixe a caminhada longa para um período mais calmo."
+    ]
+  ],
+  "praia-dos-naufragados": [
+    [
+      "Quanto tempo separar só para o caminho na mata?",
+      "Conte cerca de uma hora na ida e reserve pelo menos o mesmo tempo na volta, além das pausas. Ajuste o ritmo ao trecho de subida."
+    ],
+    [
+      "A visita à praia inclui o farol?",
+      "O roteiro básico termina na areia. Para se aproximar do farol, confira os caminhos autorizados e a hora de retorno antes de prolongar a caminhada."
+    ],
+    [
+      "O que fazer se encontrar animais na mata?",
+      "Observe do caminho e mantenha o lanche fechado. Deixe os animais passarem sem tentar tocá-los ou oferecer comida."
+    ],
+    [
+      "O que fazer se chover antes da saída?",
+      "Consulte as condições do caminho no acesso e respeite os bloqueios. Se o piso estiver escorregadio, adie a travessia e fique no bairro de partida."
+    ]
+  ],
+  "praia-mole": [
+    [
+      "Como observar os parapentes sem entrar na área de pouso?",
+      "Procure um ponto na areia seca fora do espaço usado pelos pilotos. Mantenha livre o trecho sinalizado para as manobras."
+    ],
+    [
+      "Por que a caminhada aqui pode cansar mais?",
+      "Os pés afundam na areia fofa. Comece com um trecho curto e avalie o esforço antes de seguir até o canto norte."
+    ],
+    [
+      "Como escolher um trecho para entrar no mar?",
+      "Procure um posto de guarda-vidas, confira as bandeiras e pergunte pelas condições daquele trecho. As correntes podem variar ao longo da mesma praia."
+    ],
+    [
+      "O que fazer quando o vento levanta muita areia?",
+      "Reduza a distância até a saída, guarde a câmera em uma bolsa fechada e evite abrir o equipamento ao vento. Deixe a caminhada longa para um período mais calmo."
+    ]
+  ],
+  "prainha-da-barra-da-lagoa": [
+    [
+      "Como evitar se perder nas vielas depois da ponte?",
+      "Siga a sinalização para a Prainha e observe o caminho de volta a cada mudança de direção. Respeite os portões das casas."
+    ],
+    [
+      "Onde esperar por quem ficou do outro lado do canal?",
+      "Combinem antes da travessia em qual cabeceira da ponte será o reencontro. Escolham um ponto fora do fluxo de pedestres."
+    ],
+    [
+      "Como fazer a travessia com pouca bagagem?",
+      "Prefira uma mochila que deixe as mãos livres. Leve água e calçado confortável para o caminho entre a ponte e a areia."
+    ],
+    [
+      "Como decidir entre as duas praias em dia de movimento?",
+      "Observe o espaço disponível ao chegar. Se a pequena enseada estiver cheia, volte pela ponte e procure um trecho mais amplo na praia principal."
+    ]
+  ],
+  "lagoa-da-conceicao": [
+    [
+      "Como escolher em qual parada do barco descer?",
+      "Informe o destino na Costa da Lagoa à equipe do terminal e anote o número da parada. Confirme o ponto de embarque da volta antes de descer."
+    ],
+    [
+      "O que dá para fazer sem embarcar?",
+      "Percorra a margem junto ao Centrinho, observe a saída dos barcos e volte pelas ruas dos cafés. É um passeio fácil de encurtar conforme o tempo disponível."
+    ],
+    [
+      "Quanto tempo deixar entre o barco e um compromisso no Centro?",
+      "Some a espera no terminal, a travessia e a viagem de volta ao Centro. Se houver horário marcado, escolha uma saída anterior à última que serviria para o seu roteiro."
+    ],
+    [
+      "Como combinar a lagoa com uma praia oceânica?",
+      "Dedique a manhã ao Centrinho e siga pela estrada para a Mole ou a Joaquina. Se incluir a Costa da Lagoa de barco, deixe a praia para outro dia."
+    ]
+  ]
+}
