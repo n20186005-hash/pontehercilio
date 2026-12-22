@@ -1,6 +1,75 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
 import {withSiteName} from "../data/site";
+
+const cloudflareDataUrl = 'https://developers.cloudflare.com/web-analytics/data-origin-and-collection/';
+const googlePrivacyUrl = 'https://policies.google.com/privacy';
+const viatorPrivacyUrl = 'https://www.viator.com/support/privacyPolicy';
+const viatorPrivacyPtUrl = 'https://www.viator.com/pt-BR/support/privacyPolicy';
 ---
+
 <BaseLayout title={withSiteName("Política de privacidade")} description="Política de privacidade do guia independente da Ponte Hercílio Luz." path="/privacidade/">
-<section class="container-shell pt-36 pb-24"><p class="eyebrow">Documentos do site</p><h1 class="mt-4 font-[Georgia] text-5xl">Política de privacidade</h1><p class="mt-4 text-sm text-slate-400">Atualizado em 23 de outubro de 2026</p><div class="prose-legal mt-10 max-w-3xl"><h2>Dados e serviços externos</h2><p>A hospedagem recebe dados técnicos da conexão, como endereço IP, navegador e URL solicitada, para entregar e proteger o site. Ao consultar a previsão, o navegador contata a API Open-Meteo. O mapa incorporado contata o Google Maps; esses serviços seguem suas próprias políticas.</p><h2>Google Analytics e escolha</h2><p>O Google Analytics 4, identificador G-HXM22WWPKP, é ativado por uma escolha de análise disponível no armazenamento local. Nas configurações de cookies, você pode retirar essa escolha. A retirada bloqueia a análise imediatamente nesta página, inclusive se o navegador impedir a gravação. Se a gravação falhar, outra página ou visita pode ainda ler uma permissão anterior; o controle informa essa limitação. Uma nova ativação exige gravação e leitura de confirmação.</p><h2>Hospedagem e medição independente</h2><p>A hospedagem Cloudflare pode fornecer segurança, registros técnicos e medição de desempenho, inclusive por beacon configurado na hospedagem. O controle de Google Analytics não administra esses serviços independentes. A presença de um script não demonstra, por si, envio bem-sucedido de dados. Consulte a documentação de origem e coleta da Cloudflare para o funcionamento desse serviço.</p><h2>Armazenamento local</h2><p>O site guarda a escolha de análise no localStorage. A previsão utiliza cache local de até 30 minutos; indisponibilidade do armazenamento não impede a consulta de rede. O service worker guarda recursos locais e páginas consultadas para uso offline. Cópias offline podem estar desatualizadas. Você pode limpar esses dados nas configurações do navegador.</p><h2>Limites e direitos</h2><p>Não há formulário de cadastro ou compra neste guia. Fotografias são servidas pelo próprio site e têm créditos vinculados por arquivo. Consulte as políticas de cada fornecedor para retenção e tratamento dos dados de seus serviços. Direitos e solicitações de privacidade dependem da legislação aplicável e do responsável por cada tratamento.</p><p><a class="text-[#efbd8d] underline" href="/cookies/">Configurações de cookies</a> · <a class="text-[#efbd8d] underline" href="/creditos/">Créditos das fotografias</a></p><p><a href="https://developers.cloudflare.com/web-analytics/data-origin-and-collection/" class="underline">Cloudflare — origem e coleta de dados</a> · <a href="https://open-meteo.com/en/terms" class="underline">Open-Meteo — termos e privacidade</a> · <a href="https://policies.google.com/privacy" class="underline">Google — privacidade</a></p></div></section></BaseLayout>
+  <section class="container-shell pt-36 pb-24" aria-labelledby="privacidade">
+    <p class="eyebrow">Documentos do site</p>
+    <h1 id="privacidade" class="mt-4 font-[Georgia] text-5xl">Política de privacidade</h1>
+    <p class="mt-4 text-sm text-slate-400">Atualizado em 22 de dezembro de 2026 · <a href="#privacy-en" lang="en" class="text-[#efbd8d] underline">Read in English</a></p>
+
+    <div class="prose-legal mt-10 max-w-3xl">
+      <h2>Dados e serviços externos</h2>
+      <p>A hospedagem recebe dados técnicos da conexão, como endereço IP, navegador e URL solicitada, para entregar e proteger o site. O mapa incorporado contata o Google Maps. A previsão oficial só é aberta quando você segue o link para o site da Defesa Civil de Santa Catarina. Este guia não consulta nem armazena a previsão. Cada serviço externo segue suas próprias políticas.</p>
+
+      <h2>Link patrocinado e reservas</h2>
+      <p>Este guia pode receber uma comissão se você reservar um passeio pelo link patrocinado da Viator. Ao abrir esse link, você acessa o site da Viator. A Viator pode receber dados técnicos da conexão e parâmetros de atribuição de afiliado e usar cookies ou tecnologias semelhantes de acordo com sua política. Dados de reserva e pagamento são informados no site da Viator.</p>
+
+      <h2>Google Analytics e escolha</h2>
+      <p>O Google Analytics 4, identificador G-HXM22WWPKP, é ativado por uma escolha de análise disponível no armazenamento local. Nas configurações de cookies, você pode retirar essa escolha. A retirada bloqueia a análise imediatamente nesta página, inclusive se o navegador impedir a gravação. Se a gravação falhar, outra página ou visita pode ainda ler uma permissão anterior. O controle informa essa limitação. Uma nova ativação exige gravação e leitura de confirmação.</p>
+
+      <h2>Hospedagem e medição independente</h2>
+      <p>A hospedagem Cloudflare pode fornecer segurança, registros técnicos e medição de desempenho, inclusive por beacon configurado na hospedagem. O controle de Google Analytics não administra esses serviços independentes. A presença de um script não demonstra, por si, envio bem-sucedido de dados. Consulte a documentação de origem e coleta da Cloudflare para o funcionamento desse serviço.</p>
+
+      <h2>Armazenamento local</h2>
+      <p>O site guarda a escolha de análise no localStorage. O service worker guarda recursos locais e páginas consultadas para uso offline. Cópias offline podem estar desatualizadas. Você pode limpar esses dados nas configurações do navegador.</p>
+
+      <h2>Limites e direitos</h2>
+      <p>Não há formulário de cadastro ou compra neste guia. Fotografias são servidas pelo próprio site e têm créditos vinculados por arquivo. Consulte as políticas de cada fornecedor para retenção e tratamento dos dados de seus serviços. Direitos e solicitações de privacidade dependem da legislação aplicável e do responsável por cada tratamento.</p>
+      <p><a class="text-[#efbd8d] underline" href="/cookies/">Configurações de cookies</a> · <a class="text-[#efbd8d] underline" href="/creditos/">Créditos das fotografias</a></p>
+      <p><a href={cloudflareDataUrl} class="underline">Cloudflare — origem e coleta de dados</a> · <a href={googlePrivacyUrl} class="underline">Google — privacidade</a> · <a href={viatorPrivacyPtUrl} class="underline">Viator — privacidade</a></p>
+    </div>
+
+    <section id="privacy-en" lang="en" class="mt-16 max-w-3xl border-t border-white/10 pt-12" aria-labelledby="privacy-title-en">
+      <h2 id="privacy-title-en" class="font-[Georgia] text-4xl text-white">Privacy policy</h2>
+      <p class="mt-4 text-sm text-slate-400">Updated December 22, 2026 · <a href="#privacidade" lang="pt-BR" class="text-[#efbd8d] underline">Ler em português</a></p>
+
+      <div class="prose-legal mt-6">
+        <h3 class="privacy-subheading">Data and external services</h3>
+        <p>The hosting provider receives connection data such as your IP address, browser and requested URL to deliver and protect the site. The embedded map contacts Google Maps. The official weather forecast opens only when you follow the link to the Santa Catarina Civil Defense website. This guide does not fetch or store the forecast. Each external service follows its own policies.</p>
+
+        <h3 class="privacy-subheading">Sponsored link and bookings</h3>
+        <p>This guide may earn a commission if you book a tour through the sponsored Viator link. Opening that link takes you to Viator. Viator may receive connection data and affiliate attribution parameters and may use cookies or similar technologies under its privacy policy. You provide booking and payment details on Viator’s site.</p>
+
+        <h3 class="privacy-subheading">Google Analytics and your choice</h3>
+        <p>Google Analytics 4, measurement ID G-HXM22WWPKP, is enabled by an analytics preference in local storage. You can withdraw that preference in cookie settings. Withdrawal blocks analytics on the current page immediately, including when the browser prevents saving your choice. If saving fails, another page or visit may still read a previous permission. The settings control explains this limitation. Enabling analytics again requires saving your choice and reading it back for confirmation.</p>
+
+        <h3 class="privacy-subheading">Hosting and independent measurement</h3>
+        <p>Cloudflare may provide security, technical logs and performance measurement as part of hosting, including through a beacon configured on the hosting service. The Google Analytics control does not manage these independent services. The presence of a script alone does not establish that it sent data successfully. See Cloudflare’s data origin and collection documentation for details.</p>
+
+        <h3 class="privacy-subheading">Local storage</h3>
+        <p>The site stores your analytics preference in localStorage. The service worker saves local resources and visited pages for offline use. Offline copies may be out of date. You can clear this data in your browser settings.</p>
+
+        <h3 class="privacy-subheading">Scope and rights</h3>
+        <p>This guide has no signup or purchase form. The site serves its own photographs and provides credits for each file. See each provider’s policy for information on data processing and retention. Privacy rights and requests depend on applicable law and the entity responsible for processing the data.</p>
+        <p><a class="text-[#efbd8d] underline" href="/cookies/">Cookie settings</a> · <a class="text-[#efbd8d] underline" href="/creditos/">Photo credits</a></p>
+        <p><a href={cloudflareDataUrl} class="underline">Cloudflare data origin and collection</a> · <a href={googlePrivacyUrl} class="underline">Google privacy policy</a> · <a href={viatorPrivacyUrl} class="underline">Viator privacy policy</a></p>
+      </div>
+    </section>
+  </section>
+</BaseLayout>
+
+<style>
+  .privacy-subheading {
+    margin-top: 2.2rem;
+    color: white;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.75rem;
+  }
+</style>

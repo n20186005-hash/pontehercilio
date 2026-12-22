@@ -1,6 +1,6 @@
 /* Guia Ponte Hercílio Luz — service worker para navegação offline básica.
    Cache local exclusivo deste domínio; o visitante pode limpá-lo pelo navegador. */
-const CACHE = 'pontehercilio-v2';
+const CACHE = 'pontehercilio-v3';
 const PRECACHE = ['/', '/privacidade/', '/termos/', '/cookies/', '/site.webmanifest'];
 
 self.addEventListener('install', (event) => {
@@ -26,7 +26,7 @@ self.addEventListener('fetch', (event) => {
   if (request.method !== 'GET') return;
 
   const url = new URL(request.url);
-  if (url.origin !== self.location.origin) return; // não cacheia terceiros (GA4, Open-Meteo, Google Maps)
+  if (url.origin !== self.location.origin) return;
 
   // Navegação: network-first com fallback para a cópia offline da home.
   if (request.mode === 'navigate') {

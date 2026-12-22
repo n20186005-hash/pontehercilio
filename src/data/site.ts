@@ -31,6 +31,7 @@ export const GEO = {
 };
 
 export const MAPS_URL = 'https://maps.app.goo.gl/NTxFSZTyTbenYDZo6';
+export const WEATHER_FORECAST_URL = 'https://defesacivil.sc.gov.br/categoria/boletins-para-os-proximos-5-dias/';
 
 /** Avaliação pública usada como referência (consulta ao Google Maps em 23 de outubro de 2026). */
 export const RATING = { value: '4.8', count: '24611' };
